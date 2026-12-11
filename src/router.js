@@ -22,6 +22,7 @@ export const isConnected = (client, name) => client.connected.some((c) => c === 
 
 export function groupOf(registry, toolName) {
   for (const [g, members] of Object.entries(registry.groups)) if (members.includes(toolName)) return g;
+  for (const [g, members] of Object.entries(registry.groups)) if (members.some((m) => m.split(' + ').includes(toolName))) return g;
   return null;
 }
 
@@ -65,7 +66,8 @@ export function audit(logPath, event) {
 export function systemFor(registry, client, output) {
   const primary = output.system.split(/ \/ | \+ /)[0].trim();
   const g = groupOf(registry, primary);
-  let sys = g && client.choices[g] ? client.choices[g] : primary;
-  if (!Object.values(BUILT_IN).includes(sys) && !isConnected(client, sys)) sys = output.fallback.split(' (')[0];
+  const choice = g && client.choices[g];
+  let sys = choice && !choice.split(' + ').includes(primary) ? choice : primary;
+  if (!Object.values(BUILT_IN).includes(sys) && !isConnected(client, sys)) sys = /^None/.test(output.fallback) ? `${sys} (not connected)` : output.fallback.split(' (')[0];
   return sys;
 }

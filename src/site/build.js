@@ -1,6 +1,8 @@
 // Static site for GitHub Pages: every agent, every output (rendered inside a mockup of its system),
 // the tool router matrix, the estimate, the risk register and the data catalogue.
-import { mkdirSync, writeFileSync, rmSync, readFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, rmSync, readFileSync, readdirSync } from 'node:fs';
+import { loadClient, DATA } from '../registry.js';
+import { resolveTools, systemFor } from '../router.js';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createPlatform } from '../platform.js';
@@ -8,7 +10,8 @@ import { esc, toSvg, dashboardSvg, wireframeSvg } from '../render.js';
 import { slug } from '../registry.js';
 import { rating, score } from '../lite/risk-register.js';
 
-const CSS = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'style.css'), 'utf8');
+const HERE = dirname(fileURLToPath(import.meta.url));
+const CSS = readFileSync(join(HERE, 'style.css'), 'utf8');
 const CAT = {
   tracker: ['#2F4F86', ['Backlog', 'Board', 'Releases', 'Reports']], wiki: ['#1F5F7A', ['Overview', 'Requirements', 'Architecture', 'Decisions']],
   office: ['#2E5C9A', ['Home', 'Insert', 'Review', 'View']], chat: ['#3F2D4F', ['# atlas-delivery', '# atlas-incidents', '# general']],
@@ -36,9 +39,9 @@ const statusCol = (h) => /status|state|priority|severity|result|outcome|rag|heal
 
 function page(title, body, depth = 0, active = '') {
   const up = '../'.repeat(depth);
-  const nav = [['index.html', 'Home'], ['agents.html', 'Agents'], ['outputs.html', 'Outputs'], ['router.html', 'Tool router'], ['estimate.html', 'Estimate'], ['risk.html', 'Risk register'], ['catalog.html', 'Data catalogue']]
+  const nav = [['index.html', 'Home'], ['try.html', 'Try it'], ['agents.html', 'Agents'], ['outputs.html', 'Outputs'], ['router.html', 'Tool router'], ['estimate.html', 'Estimate'], ['risk.html', 'Risk register'], ['catalog.html', 'Data catalogue']]
     .map(([h, t]) => `<a href="${up}${h}" class="${active === h ? 'on' : ''}">${t}</a>`).join('');
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Muster Hub</title><link rel="stylesheet" href="${up}style.css"></head>
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Muster Hub</title><link rel="stylesheet" href="${up}style.css"><link rel="icon" href="${up}favicon.svg"></head>
 <body><header class="top"><a class="brand" href="${up}index.html">Muster Hub</a><nav>${nav}</nav></header><main>${body}</main>
 <footer>Muster Hub · generic placeholder content for Example Co · mockups show the type of system, not real product screens</footer></body></html>`;
 }
@@ -70,6 +73,7 @@ export function buildSite({ clientId = 'example-co', outDir }) {
   const { registry: r, client } = p;
   writeFileSync(join(outDir, 'style.css'), CSS);
   writeFileSync(join(outDir, '.nojekyll'), '');
+  writeFileSync(join(outDir, 'favicon.svg'), '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0E4D57"/><text x="16" y="23" font-family="Georgia,serif" font-size="20" font-weight="bold" fill="#fff" text-anchor="middle">M</text></svg>');
   let pages = 0; const put = (rel, html) => { const f = join(outDir, rel); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, html); pages++; };
 
   // outputs
@@ -126,11 +130,32 @@ ${t.unavailable.length ? `<p class="warn">Not connected, no fallback: ${t.unavai
 <h2>Lineage</h2><div class="svg">${c.lineageSvg()}</div><h2>Assets</h2><table><thead><tr><th>Asset</th><th>Kind</th><th>Owner</th><th>Columns</th><th>Description</th></tr></thead><tbody>${c.assets.map((a) => `<tr><td>${esc(a.name)}</td><td>${esc(a.kind)}</td><td>${esc(a.owner || '—')}</td><td>${a.columns.map((x) => esc(x.name)).join(', ')}</td><td>${esc(a.description || '—')}</td></tr>`).join('')}</tbody></table>
 <h2>Glossary</h2><ul>${c.glossary.map((g) => `<li><b>${esc(g.term)}</b> — ${esc(g.definition)}${g.owner ? ` (owner: ${esc(g.owner)})` : ''}</li>`).join('')}</ul>`, 0, 'catalog.html'));
 
+
+  // interactive console
+  const clients = readdirSync(join(DATA, 'clients')).filter((f) => f.endsWith('.json')).map((f) => loadClient(f.slice(0, -5)));
+  const bundle = {
+    clients: clients.map((c) => ({ id: c.id, name: c.name, writeAccess: c.writeAccess })),
+    agents: r.agents.map(({ id, roleFamily, ppnPriority, sfiaSkills, why }) => ({ id, roleFamily, ppnPriority, sfiaSkills, why })),
+    outputs: r.outputs, samples: r.samples,
+    tools: Object.fromEntries(clients.map((c) => [c.id, Object.fromEntries(r.agents.map((a) => [a.id, resolveTools(r, c, a.id)]))])),
+    system: Object.fromEntries(clients.map((c) => [c.id, Object.fromEntries(r.outputs.map((o) => [o.id, systemFor(r, c, o)]))])),
+  };
+  writeFileSync(join(outDir, 'app-data.js'), 'window.MUSTER=' + JSON.stringify(bundle) + ';');
+  writeFileSync(join(outDir, 'render.browser.js'), readFileSync(join(HERE, '..', 'render.js'), 'utf8').replace("import { slug } from './registry.js';", "const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');"));
+  writeFileSync(join(outDir, 'app.js'), readFileSync(join(HERE, 'app.js'), 'utf8'));
+  put('try.html', page('Try it', `<div class="tryhead"><div><h1>Try Muster Hub</h1><p class="lead">Ask for something, watch Muster route it to an agent, edit the draft, take it through review and download the files. Nothing leaves your browser.</p></div>
+<div class="trybtns"><label>Client <select id="clientSel"></select></label><button id="tourBtn" class="act primary">▶ Play guided demo</button><button id="resetBtn" class="act">Reset</button></div></div>
+<ol id="steps" class="stepbar"></ol><div id="caption" class="caption" hidden></div>
+<div class="trygrid"><div class="col"><section class="panel"><h2>1. Ask Muster</h2><input id="ask" placeholder="e.g. We need user stories for the order export feature" autocomplete="off"><div id="suggestions"></div><select id="agentSel"></select></section>
+<section class="panel" id="agent"></section><section class="panel"><h2>Audit log</h2><div id="log" class="log"></div></section></div>
+<div class="col wide"><section id="work"></section></div></div>
+<script src="app-data.js"></script><script type="module" src="app.js"></script>`, 0, 'try.html'));
+
   // home
   const types = [...new Set(r.outputs.map((o) => o.type))];
   put('index.html', page('Home', `<h1>Muster Hub</h1><p class="lead">The tools and outputs platform for Muster's ${r.agents.length} SFIA 9 role agents: which tools each agent may use for a client, what each agent produces, and every output rendered and published.</p>
 <div class="kpis"><div><b>${r.agents.length}</b>agents</div><div><b>${r.outputs.length}</b>outputs</div><div><b>${r.tools.length}</b>tools catalogued</div><div><b>${fams.length}</b>role families</div></div>
-<div class="cards">${[['agents.html', 'Agents', 'Every agent with its SFIA skills, tools and outputs'], ['outputs.html', 'Outputs', 'All 345 outputs, each shown in its system'], ['router.html', 'Tool router', `Which tools each agent gets for ${client.name}`], ['estimate.html', 'Estimate', 'Build effort and cost'], ['risk.html', 'Risk register', 'Essential Eight risks, controls and evidence'], ['catalog.html', 'Data catalogue', 'Assets, lineage and glossary']].map(([h, t, d]) => `<a class="card big" href="${h}"><b>${t}</b><span>${d}</span></a>`).join('')}</div>
+<p><a class="act primary big" href="try.html">▶ Try the interactive console</a></p><div class="cards">${[['agents.html', 'Agents', 'Every agent with its SFIA skills, tools and outputs'], ['outputs.html', 'Outputs', 'All 345 outputs, each shown in its system'], ['router.html', 'Tool router', `Which tools each agent gets for ${client.name}`], ['estimate.html', 'Estimate', 'Build effort and cost'], ['risk.html', 'Risk register', 'Essential Eight risks, controls and evidence'], ['catalog.html', 'Data catalogue', 'Assets, lineage and glossary']].map(([h, t, d]) => `<a class="card big" href="${h}"><b>${t}</b><span>${d}</span></a>`).join('')}</div>
 <h2>Outputs by type</h2><div class="cards">${types.map((t) => `<div class="card"><b>${t}</b><span>${r.outputs.filter((o) => o.type === t).length} outputs</span></div>`).join('')}</div>`, 0, 'index.html'));
   return pages;
 }

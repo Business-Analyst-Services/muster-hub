@@ -15,6 +15,10 @@ It also includes two lite tools for clients without the paid products:
 
 > All content is generic placeholder material for a fictional client, Example Co. Output pages show the *type* of system each output comes from, not real product screens.
 
+## Try it
+
+The published site has an interactive console at `try.html`: ask Muster for something in plain words, see which agent and tools it picks for the client, edit the draft, take it through review to publication and download the files. **▶ Play guided demo** walks through the whole flow. A second demo client (`northside-gov`) shows how tool choices change per client. It runs entirely in the browser.
+
 ## Quick start
 
 ```bash

@@ -1,0 +1,19 @@
+{
+  "id": "northside-gov",
+  "name": "Northside Department (demo)",
+  "choices": {
+    "tracker": "Azure DevOps",
+    "wiki": "Microsoft 365",
+    "code": "GitHub",
+    "diagram": "Visio",
+    "bi": "Power BI",
+    "grc": "Muster Risk Register",
+    "catalog": "Microsoft Purview",
+    "crm": "Salesforce",
+    "itsm": "ServiceNow",
+    "office": "Microsoft 365"
+  },
+  "connected": ["Azure DevOps", "Microsoft 365", "GitHub", "Visio", "Power BI", "Microsoft Purview", "ServiceNow", "Teams", "Azure", "Terraform", "Playwright", "Sentry", "Datadog", "Fetch", "SFIA (build)", "Workday"],
+  "writeAccess": ["Azure DevOps"],
+  "agents": "all"
+}
