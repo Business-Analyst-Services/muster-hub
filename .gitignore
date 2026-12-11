@@ -1,7 +1,7 @@
 node_modules/
-store/
-.muster-store/
-dist/
-site/
+/store/
+/.muster-store/
+/dist/
+/site/
 *.log
 .env
