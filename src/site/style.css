@@ -88,3 +88,12 @@ button.tool{border:1px solid transparent;cursor:pointer;font:inherit;font-size:1
 .vers{margin-top:10px;font-size:13px;color:var(--muted)}.vers div{padding:2px 0}
 @media (max-width:900px){.trygrid{grid-template-columns:1fr}}
 .agenthead .pill{align-self:flex-start;white-space:nowrap}
+
+/* rich documents */
+.meta-t{width:auto;min-width:340px;margin:4px 0 14px;font-size:13px}.meta-t th{width:130px;text-transform:none;font-size:12px}
+.callout{border-radius:8px;padding:10px 14px;margin:10px 0;border-left:0;font-size:14px}
+.callout.info{background:#E8F1FB;color:#1F3B5C}.callout.warn{background:#FFF4D6;color:#5C4400}.callout.ok{background:#E4F4E8;color:#1E6B34}.callout.bad{background:#FBE4E1;color:#7A2219}
+.gherkin{background:#F7F9FA;border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0;font:13px/1.6 Consolas,Menlo,monospace}
+.gherkin b{color:#6D5BA8}.gherkin .sc b{color:#0E4D57}.gherkin .g{padding-left:18px}
+.doc h3{color:#1F5F7A;margin:16px 0 6px;font-size:17px}.doc table{margin:6px 0 10px}
+.tile em{font-style:normal;font-size:12px}.tile em.up{color:#1E6B34}.tile em.dn{color:#9B2C22}

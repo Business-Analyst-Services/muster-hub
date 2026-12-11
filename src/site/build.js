@@ -6,7 +6,7 @@ import { resolveTools, systemFor } from '../router.js';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createPlatform } from '../platform.js';
-import { esc, toSvg, dashboardSvg, wireframeSvg } from '../render.js';
+import { esc, toSvg, dashboardSvg, wireframeSvg, docHtml } from '../render.js';
 import { slug } from '../registry.js';
 import { rating, score } from '../lite/risk-register.js';
 
@@ -39,7 +39,7 @@ const statusCol = (h) => /status|state|priority|severity|result|outcome|rag|heal
 
 function page(title, body, depth = 0, active = '') {
   const up = '../'.repeat(depth);
-  const nav = [['index.html', 'Home'], ['try.html', 'Try it'], ['agents.html', 'Agents'], ['outputs.html', 'Outputs'], ['router.html', 'Tool router'], ['estimate.html', 'Estimate'], ['risk.html', 'Risk register'], ['catalog.html', 'Data catalogue']]
+  const nav = [['index.html', 'Home'], ['try.html', 'Try it'], ['outputs.html', 'Outputs']]
     .map(([h, t]) => `<a href="${up}${h}" class="${active === h ? 'on' : ''}">${t}</a>`).join('');
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Muster Hub</title><link rel="stylesheet" href="${up}style.css"><link rel="icon" href="${up}favicon.svg"></head>
 <body><header class="top"><a class="brand" href="${up}index.html">Muster Hub</a><nav>${nav}</nav></header><main>${body}</main>
@@ -48,6 +48,7 @@ function page(title, body, depth = 0, active = '') {
 
 function contentHtml(output, sample) {
   switch (sample.kind) {
+    case 'doc': return docHtml(sample, { output });
     case 'bullets': return sample.sections.map((s) => `<h3>${esc(s.heading)}</h3><ul>${s.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`).join('');
     case 'table': return `<div class="scroll"><table><thead><tr>${sample.columns.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${sample.rows.map((r) => `<tr>${sample.columns.map((c, i) => `<td>${statusCol(c) ? pill(r[i] ?? '') : esc(r[i] ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     case 'flow': return `<div class="svg">${toSvg(sample.steps)}</div>`;
@@ -98,10 +99,10 @@ export function buildSite({ clientId = 'example-co', outDir }) {
 <div class="meta">${pill(a.ppnPriority)} <span>SFIA 9: ${a.sfiaSkills.map(esc).join(', ') || '—'}</span><span>${outs.length} outputs · ${outs.reduce((s, o) => s + o.buildDays, 0)} days</span></div>
 <h2>Tools for ${esc(client.name)}</h2><div class="tools">${t.tools.map((x) => `<span class="tool ${x.builtIn ? 'built' : ''}">${esc(x.name)} <small>${x.access}</small></span>`).join('')}</div>
 ${t.unavailable.length ? `<p class="warn">Not connected, no fallback: ${t.unavailable.map(esc).join(', ')}</p>` : ''}${t.notes.length ? `<ul class="notes">${t.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
-<h2>Outputs</h2><table><thead><tr><th>Output</th><th>Type</th><th>System</th><th>Size</th></tr></thead><tbody>${outs.map((o) => `<tr><td><a href="../outputs/${a.id}/${slug(o.name)}.html">${esc(o.name)}</a></td><td>${esc(o.type)}</td><td>${esc(o.system)}</td><td>${o.size}</td></tr>`).join('')}</tbody></table>`, 1, 'agents.html'));
+<h2>Outputs</h2><table><thead><tr><th>Output</th><th>Type</th><th>System</th><th>Size</th></tr></thead><tbody>${outs.map((o) => `<tr><td><a href="../outputs/${a.id}/${slug(o.name)}.html">${esc(o.name)}</a></td><td>${esc(o.type)}</td><td>${esc(o.system)}</td><td>${o.size}</td></tr>`).join('')}</tbody></table>`, 1, 'outputs.html'));
   }
-  put('agents.html', page('Agents', `<h1>Agents</h1><p>${r.agents.length} SFIA 9 role agents in ${fams.length} role families.</p>${fams.map((f) => `<h2>${esc(f)}</h2><div class="cards">${r.agents.filter((a) => a.roleFamily === f).map((a) => `<a class="card" href="agents/${a.id}.html"><b>${esc(a.id)}</b><span>${r.byAgent(a.id).length} outputs</span>${pill(a.ppnPriority)}</a>`).join('')}</div>`).join('')}`, 0, 'agents.html'));
-  put('outputs.html', page('Outputs', `<h1>All outputs</h1><input id="q" placeholder="Filter by output, agent, system or type" oninput="for(const tr of document.querySelectorAll('tbody tr'))tr.hidden=!tr.textContent.toLowerCase().includes(this.value.toLowerCase())">
+  put('agents.html', page('Agents', `<h1>Agents</h1><p>${r.agents.length} SFIA 9 role agents in ${fams.length} role families.</p>${fams.map((f) => `<h2>${esc(f)}</h2><div class="cards">${r.agents.filter((a) => a.roleFamily === f).map((a) => `<a class="card" href="agents/${a.id}.html"><b>${esc(a.id)}</b><span>${r.byAgent(a.id).length} outputs</span>${pill(a.ppnPriority)}</a>`).join('')}</div>`).join('')}`, 0, 'outputs.html'));
+  put('outputs.html', page('Outputs', `<h1>All outputs</h1><p class="small">Browse by <a href="agents.html">agent</a>, or filter below.</p><input id="q" placeholder="Filter by output, agent, system or type" oninput="for(const tr of document.querySelectorAll('tbody tr'))tr.hidden=!tr.textContent.toLowerCase().includes(this.value.toLowerCase())">
 <table><thead><tr><th>Output</th><th>Agent</th><th>Type</th><th>System</th><th>Size</th></tr></thead><tbody>${rows.map(({ o, system, href }) => `<tr><td><a href="${href}">${esc(o.name)}</a></td><td>${esc(o.agent)}</td><td>${esc(o.type)}</td><td>${esc(system)}</td><td>${o.size}</td></tr>`).join('')}</tbody></table>`, 0, 'outputs.html'));
 
   // router matrix
@@ -155,7 +156,7 @@ ${t.unavailable.length ? `<p class="warn">Not connected, no fallback: ${t.unavai
   const types = [...new Set(r.outputs.map((o) => o.type))];
   put('index.html', page('Home', `<h1>Muster Hub</h1><p class="lead">The tools and outputs platform for Muster's ${r.agents.length} SFIA 9 role agents: which tools each agent may use for a client, what each agent produces, and every output rendered and published.</p>
 <div class="kpis"><div><b>${r.agents.length}</b>agents</div><div><b>${r.outputs.length}</b>outputs</div><div><b>${r.tools.length}</b>tools catalogued</div><div><b>${fams.length}</b>role families</div></div>
-<p><a class="act primary big" href="try.html">▶ Try the interactive console</a></p><div class="cards">${[['agents.html', 'Agents', 'Every agent with its SFIA skills, tools and outputs'], ['outputs.html', 'Outputs', 'All 345 outputs, each shown in its system'], ['router.html', 'Tool router', `Which tools each agent gets for ${client.name}`], ['estimate.html', 'Estimate', 'Build effort and cost'], ['risk.html', 'Risk register', 'Essential Eight risks, controls and evidence'], ['catalog.html', 'Data catalogue', 'Assets, lineage and glossary']].map(([h, t, d]) => `<a class="card big" href="${h}"><b>${t}</b><span>${d}</span></a>`).join('')}</div>
-<h2>Outputs by type</h2><div class="cards">${types.map((t) => `<div class="card"><b>${t}</b><span>${r.outputs.filter((o) => o.type === t).length} outputs</span></div>`).join('')}</div>`, 0, 'index.html'));
+<div class="cards"><a class="card big" href="try.html"><b>Try it</b><span>Ask for something and watch Muster produce it</span></a><a class="card big" href="outputs.html"><b>Outputs</b><span>All ${r.outputs.length} outputs from ${r.agents.length} agents</span></a></div>
+<h2>Platform details</h2><p class="small"><a href="agents.html">Agents</a> · <a href="router.html">Tool router</a> · <a href="estimate.html">Estimate</a> · <a href="risk.html">Risk register</a> · <a href="catalog.html">Data catalogue</a></p>`, 0, 'index.html'));
   return pages;
 }

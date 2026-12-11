@@ -33,7 +33,21 @@ const Output = z.object({
   buildDays: z.number().positive(),
 });
 
+const Block = z.discriminatedUnion('t', [
+  z.object({ t: z.literal('h'), text: z.string() }),
+  z.object({ t: z.literal('p'), text: z.string() }),
+  z.object({ t: z.literal('ul'), items: z.array(z.string()).min(1) }),
+  z.object({ t: z.literal('ol'), items: z.array(z.string()).min(1) }),
+  z.object({ t: z.literal('table'), columns: z.array(z.string()).min(1), rows: z.array(z.array(z.string())) }),
+  z.object({ t: z.literal('callout'), tone: z.enum(['info', 'warn', 'ok', 'bad']).default('info'), text: z.string() }),
+  z.object({ t: z.literal('gherkin'), scenario: z.string(), given: z.array(z.string()), when: z.array(z.string()), then: z.array(z.string()) }),
+  z.object({ t: z.literal('flow'), steps: z.array(z.string()).min(2) }),
+  z.object({ t: z.literal('kpis'), tiles: z.array(z.object({ label: z.string(), value: z.string(), delta: z.string().optional() })).min(1) }),
+  z.object({ t: z.literal('code'), language: z.string(), code: z.string() }),
+]);
+
 const Sample = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('doc'), meta: z.array(z.object({ k: z.string(), v: z.string() })).default([]), blocks: z.array(Block).min(1) }),
   z.object({ kind: z.literal('bullets'), sections: z.array(z.object({ heading: z.string(), points: z.array(z.string()) })).min(1) }),
   z.object({ kind: z.literal('table'), columns: z.array(z.string()).min(1), rows: z.array(z.array(z.string())) }),
   z.object({ kind: z.literal('flow'), steps: z.array(z.string()).min(2) }),

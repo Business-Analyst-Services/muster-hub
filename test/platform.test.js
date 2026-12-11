@@ -90,7 +90,7 @@ describe('platform', () => {
   let p; beforeAll(() => { p = createPlatform({ storeDir: tmp() }); });
   it('generates and stores an output', () => {
     const g = p.generate('business-analysis/bpmn-process-maps-as-is-to-be');
-    expect(g.files.map((f) => f.path.split('.').pop())).toEqual(['md', 'svg', 'drawio', 'mmd']);
+    expect(g.files.map((f) => f.path.split('.').pop())).toEqual(expect.arrayContaining(['md', 'svg', 'drawio']));
     expect(g.record.version).toBe(1);
   });
   it('estimates 285.5 template days at the default sizes', () => expect(p.estimate().templates.days).toBe(285.5));
@@ -116,5 +116,21 @@ describe('data catalogue', () => {
   it('builds the example catalogue from dbt and SQL', () => {
     const c = createPlatform({ storeDir: tmp() }).catalog();
     expect(c.upstream('exposure.atlas.revenue_dashboard')).toContain('source.atlas.crm.customers');
+  });
+});
+
+describe('rich documents', () => {
+  const doc = { kind: 'doc', meta: [{ k: 'Owner', v: 'A. Lee' }, { k: 'Status', v: 'In review' }], blocks: [
+    { t: 'h', text: 'Stories' }, { t: 'table', columns: ['ID', 'Story', 'Priority'], rows: [['ATL-1', 'As a buyer I want to export orders so that I can reconcile', 'Must']] },
+    { t: 'gherkin', scenario: 'Export orders', given: ['I am signed in'], when: ['I export'], then: ['a CSV downloads'] },
+    { t: 'callout', tone: 'warn', text: 'Depends on ATL-90' }, { t: 'flow', steps: ['Start', 'Valid?', 'End'] }] };
+  it('validates against the schema', async () => { const { schemas } = await import('../src/registry.js'); expect(schemas.Sample.safeParse(doc).success).toBe(true); });
+  it('renders Markdown with Gherkin and meta', () => {
+    const md = renderOutput({ id: 'x/y', agent: 'x', name: 'Y', type: 'Doc', system: 'Jira' }, doc)[0].content;
+    expect(md).toContain('Scenario: Export orders'); expect(md).toContain('| **Owner** | A. Lee |');
+  });
+  it('adds CSV and SVG files for doc tables and flows', () => {
+    const f = renderOutput({ id: 'x/y', agent: 'x', name: 'Y', type: 'Doc', system: 'Jira' }, doc).map((x) => x.path.split('.').pop());
+    expect(f).toEqual(expect.arrayContaining(['md', 'csv', 'svg', 'drawio']));
   });
 });

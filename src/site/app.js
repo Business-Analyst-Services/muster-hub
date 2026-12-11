@@ -1,5 +1,5 @@
 // Muster Hub "Try it" console. Runs entirely in the browser from window.MUSTER (built by build.js).
-import { toMarkdown, toCsv, toSvg, toDrawio, toMermaid, dashboardSvg, wireframeSvg, extFor, esc } from './render.browser.js';
+import { toMarkdown, toCsv, toSvg, toDrawio, toMermaid, dashboardSvg, wireframeSvg, extFor, esc, docHtml } from './render.browser.js';
 
 const D = window.MUSTER;
 const $ = (s, el = document) => el.querySelector(s);
@@ -90,6 +90,7 @@ function actionButtons(st) {
 const ce = (locked) => (locked ? '' : 'contenteditable="true"');
 function editor(c, locked) {
   switch (c.kind) {
+    case 'doc': return docHtml(c, { editable: !locked }) + (locked ? '' : c.blocks.map((b, i) => b.t === 'table' ? `<button class="mini" data-add="row" data-b="${i}">+ row in table ${i + 1}</button>` : '').join(''));
     case 'bullets': return c.sections.map((s, i) => `<div class="sec" data-i="${i}"><h4 ${ce(locked)} data-f="heading">${esc(s.heading)}</h4><ul>${s.points.map((p) => `<li ${ce(locked)}>${esc(p)}</li>`).join('')}</ul>${locked ? '' : `<button class="mini" data-add="point" data-i="${i}">+ point</button>`}</div>`).join('') + (locked ? '' : '<button class="mini" data-add="section">+ section</button>');
     case 'table': return `<div class="scroll"><table><thead><tr>${c.columns.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${c.rows.map((r) => `<tr>${c.columns.map((_, j) => `<td ${ce(locked)}>${esc(r[j] ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${locked ? '' : '<button class="mini" data-add="row">+ row</button>'}`;
     case 'flow': return `<ol class="steps">${c.steps.map((s) => `<li ${ce(locked)}>${esc(s)}</li>`).join('')}</ol>${locked ? '' : '<button class="mini" data-add="step">+ step</button>'}`;
@@ -103,6 +104,14 @@ function readEditor() {
   const w = W(); const c = structuredClone(w.content); const ed = $('#editor');
   const txt = (el) => el.innerText.replace(/\n+$/, '').trim();
   switch (c.kind) {
+    case 'doc':
+      ed.querySelectorAll('[data-m]').forEach((tr) => { c.meta[tr.dataset.m].v = txt(tr.querySelector('td')); });
+      ed.querySelectorAll('[data-b]').forEach((el) => { const b = c.blocks[el.dataset.b];
+        if (['h', 'p', 'callout'].includes(b.t)) b.text = txt(el);
+        if (b.t === 'ul' || b.t === 'ol') b.items = [...el.querySelectorAll('li')].map(txt).filter(Boolean);
+        if (b.t === 'table') b.rows = [...el.querySelectorAll('tbody tr')].map((tr) => [...tr.children].map(txt));
+        if (b.t === 'gherkin') { b.scenario = txt(el.querySelector('[data-f=scenario]')); ['given', 'when', 'then'].forEach((k) => { b[k] = [...el.querySelectorAll(`[data-k=${k}]`)].map(txt); }); } });
+      break;
     case 'bullets': c.sections = [...ed.querySelectorAll('.sec')].map((s) => ({ heading: txt(s.querySelector('h4')), points: [...s.querySelectorAll('li')].map(txt).filter(Boolean) })); break;
     case 'table': c.rows = [...ed.querySelectorAll('tbody tr')].map((tr) => [...tr.children].map(txt)); break;
     case 'flow': c.steps = [...ed.querySelectorAll('li')].map(txt).filter(Boolean); break;
@@ -124,6 +133,9 @@ function files(o, c) {
   if (c.kind === 'kpis') f.push({ path: base + '.svg', content: dashboardSvg(o, c), type: 'image/svg+xml' });
   if (c.kind === 'wireframe') f.push({ path: base + '.svg', content: wireframeSvg(o, c), type: 'image/svg+xml' });
   if (c.kind === 'code') f.push({ path: `${base}.${extFor(c.language)}`, content: c.code, type: 'text/plain' });
+  if (c.kind === 'doc') { const t = c.blocks.find((b) => b.t === 'table'); if (t) f.push({ path: base + '.csv', content: toCsv(t), type: 'text/csv' });
+    const fl = c.blocks.find((b) => b.t === 'flow'); if (fl) f.push({ path: base + '.svg', content: toSvg(fl.steps, o.name), type: 'image/svg+xml' }, { path: base + '.drawio', content: toDrawio(fl.steps, o.name), type: 'application/xml' });
+    const cd = c.blocks.find((b) => b.t === 'code'); if (cd) f.push({ path: `${base}.${extFor(cd.language)}`, content: cd.code, type: 'text/plain' }); }
   return f;
 }
 function act(a) {
@@ -155,7 +167,7 @@ async function tour() {
   await say(`3. The tool router gives the agent only ${C().name}'s tools, read-only by default. Built-in Muster tools (amber) stand in where the client has none.`, 3800);
   pickOutput(best.id, 'drafted from the template'); document.querySelector('#work').scrollIntoView({ behavior: 'smooth', block: 'start' });
   await say('4. The agent drafts the output in the client’s system. Anyone can edit it while it is a draft.', 3200);
-  const cell = $('#editor td, #editor li'); if (cell) { cell.focus(); cell.textContent = cell.textContent + ' (edited by A. Lee)'; readEditor(); }
+  const cell = $('#editor td[contenteditable], #editor li[contenteditable], #editor p[contenteditable]'); if (cell) { cell.focus(); cell.textContent = cell.textContent + ' (edited by A. Lee)'; readEditor(); }
   act('save'); await say('Edits are saved as new versions.', 2000);
   act('submit'); await say('5. It goes to review. The draft is locked so the reviewer sees exactly what will ship.', 3000);
   act('approve'); await sleep(900); act('publish');
@@ -180,7 +192,7 @@ function init() {
     else if (t.dataset.tool) { const k = 'writes:' + S.client; const w = store.get(k, C().writeAccess); const n = t.dataset.tool; const next = w.includes(n) ? w.filter((x) => x !== n) : [...w, n]; store.set(k, next); log(`${n}: ${next.includes(n) ? 'write access granted' : 'set back to read-only'} for ${C().name}`); renderAgent(); }
     else if (t.dataset.file) { const o = D.outputs.find((x) => x.id === S.output); const f = files(o, W().content)[Number(t.dataset.file)]; const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([f.content], { type: f.type })); a.download = f.path; a.click(); log(`Downloaded ${f.path}`); }
     else if (t.dataset.add) { readEditor(); const c = W().content;
-      if (t.dataset.add === 'row') c.rows.push(c.columns.map(() => '')); if (t.dataset.add === 'point') c.sections[t.dataset.i].points.push('New point'); if (t.dataset.add === 'section') c.sections.push({ heading: 'New section', points: ['New point'] });
+      if (t.dataset.add === 'row') (c.kind === 'doc' ? c.blocks[t.dataset.b] : c).rows.push((c.kind === 'doc' ? c.blocks[t.dataset.b] : c).columns.map(() => '')); if (t.dataset.add === 'point') c.sections[t.dataset.i].points.push('New point'); if (t.dataset.add === 'section') c.sections.push({ heading: 'New section', points: ['New point'] });
       if (t.dataset.add === 'step') c.steps.push('New step'); if (t.dataset.add === 'component') c.components.push('New component'); save(); renderWork(); }
   });
   document.addEventListener('input', (e) => { if (e.target.closest('#editor')) readEditor(); });
