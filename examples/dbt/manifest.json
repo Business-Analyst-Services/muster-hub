@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "source.atlas.crm.customers": {"unique_id": "source.atlas.crm.customers", "name": "crm_customers", "schema": "raw", "database": "atlas", "description": "Customer records loaded nightly from the CRM", "meta": {"owner": "A. Lee"}, "columns": {"customer_id": {"name": "customer_id", "data_type": "bigint", "description": "CRM customer key"}, "email": {"name": "email", "data_type": "text", "description": "Primary email (PII)"}}},
+    "source.atlas.shop.orders": {"unique_id": "source.atlas.shop.orders", "name": "shop_orders", "schema": "raw", "database": "atlas", "description": "Orders from the web shop", "meta": {"owner": "J. Patel"}, "columns": {"order_id": {"name": "order_id", "data_type": "bigint"}, "customer_id": {"name": "customer_id", "data_type": "bigint"}, "gross_amount": {"name": "gross_amount", "data_type": "numeric"}}}
+  },
+  "nodes": {
+    "model.atlas.stg_customers": {"unique_id": "model.atlas.stg_customers", "resource_type": "model", "name": "stg_customers", "schema": "staging", "database": "atlas", "description": "Cleaned customers", "depends_on": {"nodes": ["source.atlas.crm.customers"]}, "columns": {"customer_id": {"name": "customer_id", "description": "Customer key"}}},
+    "model.atlas.stg_orders": {"unique_id": "model.atlas.stg_orders", "resource_type": "model", "name": "stg_orders", "schema": "staging", "database": "atlas", "description": "Cleaned orders", "depends_on": {"nodes": ["source.atlas.shop.orders"]}, "columns": {}},
+    "model.atlas.fct_orders": {"unique_id": "model.atlas.fct_orders", "resource_type": "model", "name": "fct_orders", "schema": "marts", "database": "atlas", "description": "One row per order with net revenue", "config": {"meta": {"owner": "M. Chen"}}, "depends_on": {"nodes": ["model.atlas.stg_orders", "model.atlas.stg_customers"]}, "columns": {"order_id": {"name": "order_id"}, "net_revenue": {"name": "net_revenue", "description": "Revenue after discounts, ex GST"}}}
+  },
+  "exposures": {
+    "exposure.atlas.revenue_dashboard": {"unique_id": "exposure.atlas.revenue_dashboard", "name": "revenue_dashboard", "description": "Executive revenue dashboard", "owner": {"name": "K. Ng"}, "depends_on": {"nodes": ["model.atlas.fct_orders"]}}
+  }
+}

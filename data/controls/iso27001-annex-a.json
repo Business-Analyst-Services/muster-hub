@@ -1,0 +1,384 @@
+{
+ "framework": "ISO/IEC 27001:2022 Annex A",
+ "note": "Control titles are ISO copyright and are not included. Add the titles from your licensed copy; ids are listed so risks can be linked.",
+ "themes": {
+  "A.5": "Organisational controls (37)",
+  "A.6": "People controls (8)",
+  "A.7": "Physical controls (14)",
+  "A.8": "Technological controls (34)"
+ },
+ "controls": [
+  {
+   "id": "A.5.1",
+   "name": null
+  },
+  {
+   "id": "A.5.2",
+   "name": null
+  },
+  {
+   "id": "A.5.3",
+   "name": null
+  },
+  {
+   "id": "A.5.4",
+   "name": null
+  },
+  {
+   "id": "A.5.5",
+   "name": null
+  },
+  {
+   "id": "A.5.6",
+   "name": null
+  },
+  {
+   "id": "A.5.7",
+   "name": null
+  },
+  {
+   "id": "A.5.8",
+   "name": null
+  },
+  {
+   "id": "A.5.9",
+   "name": null
+  },
+  {
+   "id": "A.5.10",
+   "name": null
+  },
+  {
+   "id": "A.5.11",
+   "name": null
+  },
+  {
+   "id": "A.5.12",
+   "name": null
+  },
+  {
+   "id": "A.5.13",
+   "name": null
+  },
+  {
+   "id": "A.5.14",
+   "name": null
+  },
+  {
+   "id": "A.5.15",
+   "name": null
+  },
+  {
+   "id": "A.5.16",
+   "name": null
+  },
+  {
+   "id": "A.5.17",
+   "name": null
+  },
+  {
+   "id": "A.5.18",
+   "name": null
+  },
+  {
+   "id": "A.5.19",
+   "name": null
+  },
+  {
+   "id": "A.5.20",
+   "name": null
+  },
+  {
+   "id": "A.5.21",
+   "name": null
+  },
+  {
+   "id": "A.5.22",
+   "name": null
+  },
+  {
+   "id": "A.5.23",
+   "name": null
+  },
+  {
+   "id": "A.5.24",
+   "name": null
+  },
+  {
+   "id": "A.5.25",
+   "name": null
+  },
+  {
+   "id": "A.5.26",
+   "name": null
+  },
+  {
+   "id": "A.5.27",
+   "name": null
+  },
+  {
+   "id": "A.5.28",
+   "name": null
+  },
+  {
+   "id": "A.5.29",
+   "name": null
+  },
+  {
+   "id": "A.5.30",
+   "name": null
+  },
+  {
+   "id": "A.5.31",
+   "name": null
+  },
+  {
+   "id": "A.5.32",
+   "name": null
+  },
+  {
+   "id": "A.5.33",
+   "name": null
+  },
+  {
+   "id": "A.5.34",
+   "name": null
+  },
+  {
+   "id": "A.5.35",
+   "name": null
+  },
+  {
+   "id": "A.5.36",
+   "name": null
+  },
+  {
+   "id": "A.5.37",
+   "name": null
+  },
+  {
+   "id": "A.6.1",
+   "name": null
+  },
+  {
+   "id": "A.6.2",
+   "name": null
+  },
+  {
+   "id": "A.6.3",
+   "name": null
+  },
+  {
+   "id": "A.6.4",
+   "name": null
+  },
+  {
+   "id": "A.6.5",
+   "name": null
+  },
+  {
+   "id": "A.6.6",
+   "name": null
+  },
+  {
+   "id": "A.6.7",
+   "name": null
+  },
+  {
+   "id": "A.6.8",
+   "name": null
+  },
+  {
+   "id": "A.7.1",
+   "name": null
+  },
+  {
+   "id": "A.7.2",
+   "name": null
+  },
+  {
+   "id": "A.7.3",
+   "name": null
+  },
+  {
+   "id": "A.7.4",
+   "name": null
+  },
+  {
+   "id": "A.7.5",
+   "name": null
+  },
+  {
+   "id": "A.7.6",
+   "name": null
+  },
+  {
+   "id": "A.7.7",
+   "name": null
+  },
+  {
+   "id": "A.7.8",
+   "name": null
+  },
+  {
+   "id": "A.7.9",
+   "name": null
+  },
+  {
+   "id": "A.7.10",
+   "name": null
+  },
+  {
+   "id": "A.7.11",
+   "name": null
+  },
+  {
+   "id": "A.7.12",
+   "name": null
+  },
+  {
+   "id": "A.7.13",
+   "name": null
+  },
+  {
+   "id": "A.7.14",
+   "name": null
+  },
+  {
+   "id": "A.8.1",
+   "name": null
+  },
+  {
+   "id": "A.8.2",
+   "name": null
+  },
+  {
+   "id": "A.8.3",
+   "name": null
+  },
+  {
+   "id": "A.8.4",
+   "name": null
+  },
+  {
+   "id": "A.8.5",
+   "name": null
+  },
+  {
+   "id": "A.8.6",
+   "name": null
+  },
+  {
+   "id": "A.8.7",
+   "name": null
+  },
+  {
+   "id": "A.8.8",
+   "name": null
+  },
+  {
+   "id": "A.8.9",
+   "name": null
+  },
+  {
+   "id": "A.8.10",
+   "name": null
+  },
+  {
+   "id": "A.8.11",
+   "name": null
+  },
+  {
+   "id": "A.8.12",
+   "name": null
+  },
+  {
+   "id": "A.8.13",
+   "name": null
+  },
+  {
+   "id": "A.8.14",
+   "name": null
+  },
+  {
+   "id": "A.8.15",
+   "name": null
+  },
+  {
+   "id": "A.8.16",
+   "name": null
+  },
+  {
+   "id": "A.8.17",
+   "name": null
+  },
+  {
+   "id": "A.8.18",
+   "name": null
+  },
+  {
+   "id": "A.8.19",
+   "name": null
+  },
+  {
+   "id": "A.8.20",
+   "name": null
+  },
+  {
+   "id": "A.8.21",
+   "name": null
+  },
+  {
+   "id": "A.8.22",
+   "name": null
+  },
+  {
+   "id": "A.8.23",
+   "name": null
+  },
+  {
+   "id": "A.8.24",
+   "name": null
+  },
+  {
+   "id": "A.8.25",
+   "name": null
+  },
+  {
+   "id": "A.8.26",
+   "name": null
+  },
+  {
+   "id": "A.8.27",
+   "name": null
+  },
+  {
+   "id": "A.8.28",
+   "name": null
+  },
+  {
+   "id": "A.8.29",
+   "name": null
+  },
+  {
+   "id": "A.8.30",
+   "name": null
+  },
+  {
+   "id": "A.8.31",
+   "name": null
+  },
+  {
+   "id": "A.8.32",
+   "name": null
+  },
+  {
+   "id": "A.8.33",
+   "name": null
+  },
+  {
+   "id": "A.8.34",
+   "name": null
+  }
+ ]
+}

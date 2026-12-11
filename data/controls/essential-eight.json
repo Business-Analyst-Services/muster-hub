@@ -1,0 +1,44 @@
+{
+ "framework": "ACSC Essential Eight",
+ "source": "https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/essential-eight",
+ "maturityLevels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "controls": [
+  {
+   "id": "E8-1",
+   "name": "Patch applications"
+  },
+  {
+   "id": "E8-2",
+   "name": "Patch operating systems"
+  },
+  {
+   "id": "E8-3",
+   "name": "Multi-factor authentication"
+  },
+  {
+   "id": "E8-4",
+   "name": "Restrict administrative privileges"
+  },
+  {
+   "id": "E8-5",
+   "name": "Application control"
+  },
+  {
+   "id": "E8-6",
+   "name": "Restrict Microsoft Office macros"
+  },
+  {
+   "id": "E8-7",
+   "name": "User application hardening"
+  },
+  {
+   "id": "E8-8",
+   "name": "Regular backups"
+  }
+ ]
+}

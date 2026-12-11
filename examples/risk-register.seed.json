@@ -1,0 +1,13 @@
+{
+  "risks": [
+    {"title": "Unpatched VPN appliance exposed to the internet", "owner": "J. Patel", "likelihood": 4, "impact": 5, "controls": ["E8-1", "E8-2"], "actions": [{"text": "Apply vendor patch and verify", "owner": "J. Patel", "due": "2026-12-20"}]},
+    {"title": "Shared admin accounts on the order platform", "owner": "M. Chen", "likelihood": 3, "impact": 4, "controls": ["E8-4", "E8-3"]},
+    {"title": "Office macros enabled for all staff", "owner": "A. Lee", "likelihood": 3, "impact": 3, "controls": ["E8-6"]},
+    {"title": "Backups not restore-tested this year", "owner": "K. Ng", "likelihood": 2, "impact": 5, "controls": ["E8-8"], "treatment": "mitigate"}
+  ],
+  "evidence": [
+    {"control": "E8-3", "title": "MFA policy export", "url": "https://example.com/evidence/mfa-policy", "collectedBy": "A. Lee"},
+    {"control": "E8-8", "title": "Backup job report", "url": "https://example.com/evidence/backup-report", "collectedBy": "K. Ng"}
+  ],
+  "maturity": {"E8-1": 1, "E8-2": 1, "E8-3": 2, "E8-4": 1, "E8-5": 0, "E8-6": 1, "E8-7": 1, "E8-8": 2}
+}

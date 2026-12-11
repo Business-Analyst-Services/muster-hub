@@ -1,0 +1,7 @@
+node_modules/
+store/
+.muster-store/
+dist/
+site/
+*.log
+.env

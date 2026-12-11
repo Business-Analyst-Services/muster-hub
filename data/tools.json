@@ -1,0 +1,420 @@
+{
+ "tools": [
+  {
+   "name": "AWS",
+   "category": "cloud",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Atlan",
+   "category": "catalog",
+   "alternativesGroup": "catalog",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Azure",
+   "category": "cloud",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Azure DevOps",
+   "category": "tracker",
+   "alternativesGroup": "tracker",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Burp Suite",
+   "category": "pentest",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "CVE/NVD",
+   "category": "vuln-intel",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Canva",
+   "category": "design",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Clerk",
+   "category": "auth",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Cloudflare",
+   "category": "edge",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Context7",
+   "category": "docs",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "CrowdStrike",
+   "category": "edr",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Databricks",
+   "category": "warehouse",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Datadog",
+   "category": "observability",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Drata",
+   "category": "grc",
+   "alternativesGroup": "grc",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Fetch",
+   "category": "web",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Figma",
+   "category": "design",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Git",
+   "category": "code",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "GitHub",
+   "category": "code",
+   "alternativesGroup": "code",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "GitLab",
+   "category": "code",
+   "alternativesGroup": "code",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Google Analytics",
+   "category": "analytics",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Google Drive",
+   "category": "office",
+   "alternativesGroup": "office",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Grafana",
+   "category": "observability",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "HubSpot",
+   "category": "crm",
+   "alternativesGroup": "crm",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Hugging Face",
+   "category": "ml",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Jira + Confluence",
+   "category": "tracker+wiki",
+   "alternativesGroup": "tracker",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Jupyter",
+   "category": "notebook",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Kubernetes",
+   "category": "containers",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "LMS",
+   "category": "learning",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Linear",
+   "category": "tracker",
+   "alternativesGroup": "tracker",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Lucid",
+   "category": "diagram",
+   "alternativesGroup": "diagram",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Microsoft 365",
+   "category": "office",
+   "alternativesGroup": "office",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Microsoft Purview",
+   "category": "catalog",
+   "alternativesGroup": "catalog",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Miro",
+   "category": "whiteboard",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Neon",
+   "category": "database",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Notion",
+   "category": "wiki",
+   "alternativesGroup": "wiki",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "PagerDuty",
+   "category": "on-call",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Playwright",
+   "category": "testing",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "PostgreSQL (read-only)",
+   "category": "database",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Postman",
+   "category": "api-testing",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Power BI",
+   "category": "bi",
+   "alternativesGroup": "bi",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Resend",
+   "category": "email",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "SFIA (build)",
+   "category": "skills",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Salesforce",
+   "category": "crm",
+   "alternativesGroup": "crm",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Semgrep",
+   "category": "sast",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Sentry",
+   "category": "observability",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "ServiceNow",
+   "category": "itsm",
+   "alternativesGroup": "itsm",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Slack",
+   "category": "chat",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Snowflake",
+   "category": "warehouse",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Snyk",
+   "category": "sca",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "SonarQube",
+   "category": "code-quality",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Splunk",
+   "category": "siem",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Stripe",
+   "category": "payments",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Tableau",
+   "category": "bi",
+   "alternativesGroup": "bi",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Terraform",
+   "category": "iac",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Vanta",
+   "category": "grc",
+   "alternativesGroup": "grc",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Vercel",
+   "category": "hosting",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Visio",
+   "category": "diagram",
+   "alternativesGroup": "diagram",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Workday",
+   "category": "hris",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Xero",
+   "category": "accounting",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "Zendesk",
+   "category": "itsm",
+   "alternativesGroup": "itsm",
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "dbt",
+   "category": "transform",
+   "alternativesGroup": null,
+   "defaultAccess": "read-only"
+  },
+  {
+   "name": "draw.io",
+   "category": "diagram",
+   "alternativesGroup": "diagram",
+   "defaultAccess": "read-only"
+  }
+ ],
+ "alternativeGroups": {
+  "tracker": [
+   "Jira + Confluence",
+   "Azure DevOps",
+   "Linear"
+  ],
+  "wiki": [
+   "Confluence",
+   "Notion"
+  ],
+  "code": [
+   "GitHub",
+   "GitLab"
+  ],
+  "diagram": [
+   "Lucid",
+   "Visio",
+   "draw.io"
+  ],
+  "bi": [
+   "Power BI",
+   "Tableau"
+  ],
+  "grc": [
+   "Vanta",
+   "Drata"
+  ],
+  "catalog": [
+   "Atlan",
+   "Microsoft Purview"
+  ],
+  "crm": [
+   "Salesforce",
+   "HubSpot"
+  ],
+  "itsm": [
+   "ServiceNow",
+   "Zendesk"
+  ],
+  "office": [
+   "Microsoft 365",
+   "Google Drive"
+  ]
+ }
+}

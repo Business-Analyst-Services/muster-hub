@@ -1,0 +1,7629 @@
+{
+ "agile-product-management/prioritised-product-backlog": {
+  "kind": "table",
+  "columns": [
+   "Rank",
+   "Key",
+   "Story",
+   "Value",
+   "Estimate"
+  ],
+  "rows": [
+   [
+    "1",
+    "ATL-101",
+    "As a customer I want to save my cart",
+    "High",
+    "5"
+   ],
+   [
+    "2",
+    "ATL-108",
+    "As an admin I want to export orders to CSV",
+    "High",
+    "3"
+   ],
+   [
+    "3",
+    "ATL-112",
+    "As a customer I want order SMS alerts",
+    "Medium",
+    "8"
+   ],
+   [
+    "4",
+    "ATL-120",
+    "As a user I want dark mode",
+    "Low",
+    "2"
+   ]
+  ]
+ },
+ "agile-product-management/sprint-goals": {
+  "kind": "table",
+  "columns": [
+   "Sprint",
+   "Goal",
+   "Key stories",
+   "Status"
+  ],
+  "rows": [
+   [
+    "Sprint 14",
+    "Customers can save and restore carts",
+    "ATL-101, ATL-102",
+    "Done"
+   ],
+   [
+    "Sprint 15",
+    "Admins can export orders",
+    "ATL-108, ATL-109",
+    "In progress"
+   ],
+   [
+    "Sprint 16",
+    "Launch order SMS alerts beta",
+    "ATL-112",
+    "Planned"
+   ]
+  ]
+ },
+ "agile-product-management/discovery-board": {
+  "kind": "wireframe",
+  "components": [
+   "Problem statement banner",
+   "Opportunity solution tree",
+   "Assumptions grid: risk vs evidence",
+   "Experiment cards with owners",
+   "Interview insights cluster",
+   "Decision log sticky column"
+  ]
+ },
+ "agile-product-management/design-review-notes": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Reviewed",
+    "points": [
+     "Checkout v3 frames in Figma, Project Atlas file",
+     "Attendees: A. Lee, J. Patel, M. Chen"
+    ]
+   },
+   {
+    "heading": "Decisions",
+    "points": [
+     "Single-page checkout approved for build",
+     "Use existing button component, not new variant"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "J. Patel to add error states by Friday",
+     "M. Chen to confirm copy for delivery options"
+    ]
+   }
+  ]
+ },
+ "agile-product-management/outcome-metrics-summary": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Feature adoption",
+    "value": "27%"
+   },
+   {
+    "label": "Task completion",
+    "value": "88%"
+   },
+   {
+    "label": "Retention (D30)",
+    "value": "46%"
+   },
+   {
+    "label": "NPS",
+    "value": "+32"
+   }
+  ],
+  "note": "Saved carts adopted by 27% of users in first month; target 30%"
+ },
+ "delivery-management/delivery-plan": {
+  "kind": "table",
+  "columns": [
+   "Epic",
+   "Sprint",
+   "Owner",
+   "Status"
+  ],
+  "rows": [
+   [
+    "Customer login rebuild",
+    "Sprint 4-5",
+    "A. Lee",
+    "In progress"
+   ],
+   [
+    "Order history API",
+    "Sprint 5-6",
+    "J. Patel",
+    "To do"
+   ],
+   [
+    "CRM sync",
+    "Sprint 6-7",
+    "M. Chen",
+    "Blocked"
+   ]
+  ]
+ },
+ "delivery-management/flow-metrics-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Cycle time (median)",
+    "value": "4.2 days"
+   },
+   {
+    "label": "Throughput / sprint",
+    "value": "23 items"
+   },
+   {
+    "label": "WIP",
+    "value": "11"
+   },
+   {
+    "label": "PR review time",
+    "value": "9 hrs"
+   }
+  ],
+  "note": "Cycle time down 15% since WIP limits; reviews are the bottleneck"
+ },
+ "delivery-management/release-readiness-checklist": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Quality",
+    "points": [
+     "All P1/P2 defects closed; regression suite green"
+    ]
+   },
+   {
+    "heading": "Operations",
+    "points": [
+     "Runbook approved; on-call roster confirmed",
+     "Rollback tested in staging"
+    ]
+   },
+   {
+    "heading": "Go/No-go",
+    "points": [
+     "Sign-off by A. Lee (PO) and J. Patel (Ops)"
+    ]
+   }
+  ]
+ },
+ "delivery-management/delivery-status-update": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Status: Amber",
+    "points": [
+     "Project Atlas Release 2 at risk by one week"
+    ]
+   },
+   {
+    "heading": "Progress",
+    "points": [
+     "Login rebuild done; order history 70% complete"
+    ]
+   },
+   {
+    "heading": "Blockers",
+    "points": [
+     "CRM sandbox access pending from vendor"
+    ]
+   },
+   {
+    "heading": "Asks",
+    "points": [
+     "M. Chen to escalate vendor access by Friday"
+    ]
+   }
+  ]
+ },
+ "agile-change-agents/ceremony-agendas-and-notes": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Sprint planning - Sprint 14",
+    "points": [
+     "Sprint goal: dispute status tracker ready for beta",
+     "Committed 34 points; capacity 36 (J. Patel on leave Thu)"
+    ]
+   },
+   {
+    "heading": "Daily stand-up notes",
+    "points": [
+     "Blocker: API contract for billing pending - A. Lee chasing"
+    ]
+   },
+   {
+    "heading": "Review and retro",
+    "points": [
+     "Demo dispute form to finance stakeholders Fri 2pm"
+    ]
+   }
+  ]
+ },
+ "agile-change-agents/retrospective-board-and-actions": {
+  "kind": "wireframe",
+  "components": [
+   "Retro title: Project Atlas Sprint 14",
+   "Went well column",
+   "To improve column",
+   "Dot-vote results summary",
+   "Action items with owners and dates",
+   "Previous actions check-in"
+  ]
+ },
+ "agile-change-agents/team-working-agreement": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "How we work",
+    "points": [
+     "Core hours 10am-3pm AEST; stand-up at 9:30am daily",
+     "Definition of Done includes tests, review and updated docs"
+    ]
+   },
+   {
+    "heading": "Communication",
+    "points": [
+     "Use the team channel for async updates; @here for urgent only",
+     "Decisions logged on the Confluence team page"
+    ]
+   },
+   {
+    "heading": "Review",
+    "points": [
+     "Agreement revisited every quarter at retro"
+    ]
+   }
+  ]
+ },
+ "agile-change-agents/team-updates": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Highlights",
+    "points": [
+     "Sprint 14 goal met: dispute tracker in beta",
+     "Velocity 34 pts, steady over last 3 sprints"
+    ]
+   },
+   {
+    "heading": "Upcoming",
+    "points": [
+     "Sprint 15 planning Mon 10am; backlog refinement Wed"
+    ]
+   },
+   {
+    "heading": "Help needed",
+    "points": [
+     "Billing API contract sign-off from A. Lee's team"
+    ]
+   }
+  ]
+ },
+ "application-development/feature-code-and-pull-request": {
+  "kind": "code",
+  "language": "typescript",
+  "code": "// PR #142: Project Atlas - add order export endpoint\nimport { Router } from \"express\";\nimport { exportOrders } from \"../services/orders\";\n\nconst router = Router();\n\nrouter.get(\"/orders/export\", async (req, res) => {\n  const { from, to } = req.query as Record<string, string>;\n  if (!from || !to) {\n    return res.status(400).json({ error: \"from and to required\" });\n  }\n  const csv = await exportOrders(new Date(from), new Date(to));\n  res.type(\"text/csv\").send(csv);\n});\n\nexport default router;"
+ },
+ "application-development/technical-design-note": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Context",
+    "points": [
+     "Project Atlas needs CSV order export for Example Co finance team"
+    ]
+   },
+   {
+    "heading": "Design",
+    "points": [
+     "New /orders/export endpoint streams rows from read replica",
+     "Date range capped at 90 days to bound query cost"
+    ]
+   },
+   {
+    "heading": "Decisions & risks",
+    "points": [
+     "Reuse existing auth middleware; no new roles",
+     "Risk: large exports may time out; add async job in v2"
+    ]
+   }
+  ]
+ },
+ "application-development/api-specification-openapi": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Overview",
+    "points": [
+     "OpenAPI 3.1 spec for Project Atlas Orders API v1",
+     "Base URL: https://api.example.co/atlas/v1"
+    ]
+   },
+   {
+    "heading": "Endpoints",
+    "points": [
+     "GET /orders - list orders, paginated by cursor",
+     "GET /orders/{id} - fetch single order",
+     "POST /orders - create order, returns 201 with Location header"
+    ]
+   },
+   {
+    "heading": "Security",
+    "points": [
+     "OAuth2 client credentials; scope orders:read / orders:write"
+    ]
+   }
+  ]
+ },
+ "application-development/automated-browser-tests": {
+  "kind": "table",
+  "columns": [
+   "Test ID",
+   "Scenario",
+   "Browser",
+   "Result"
+  ],
+  "rows": [
+   [
+    "PW-001",
+    "User logs in with valid credentials",
+    "Chromium",
+    "Pass"
+   ],
+   [
+    "PW-002",
+    "Export orders CSV for 30-day range",
+    "Firefox",
+    "Pass"
+   ],
+   [
+    "PW-003",
+    "Checkout shows error on expired card",
+    "WebKit",
+    "Fail"
+   ],
+   [
+    "PW-004",
+    "Search filters orders by status",
+    "Chromium",
+    "Pass"
+   ]
+  ]
+ },
+ "application-development/code-quality-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Quality gate",
+    "points": [
+     "Project Atlas main branch: Passed (A rating)",
+     "Coverage on new code 82% vs 80% target"
+    ]
+   },
+   {
+    "heading": "Issues",
+    "points": [
+     "3 new code smells in orders service",
+     "1 security hotspot: unvalidated redirect in login flow"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "A. Lee to review hotspot before Friday release"
+    ]
+   }
+  ]
+ },
+ "application-development/error-triage-summary": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Top errors (7 days)",
+    "points": [
+     "TypeError in checkout summary: 1,240 events, 312 users",
+     "Timeout on /orders/export: 88 events after release 2.4.1"
+    ]
+   },
+   {
+    "heading": "Triage",
+    "points": [
+     "Checkout error: P1, assigned to A. Lee",
+     "Export timeout: P2, linked to async job ticket ATL-210"
+    ]
+   },
+   {
+    "heading": "Next steps",
+    "points": [
+     "Hotfix checkout null check; monitor regression for 48h"
+    ]
+   }
+  ]
+ },
+ "application-platform-management/release-plan": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Release item",
+   "Version",
+   "Target date"
+  ],
+  "rows": [
+   [
+    "REL-21",
+    "Order export async jobs",
+    "2.5.0",
+    "04 Jun"
+   ],
+   [
+    "REL-22",
+    "Checkout null-check hotfix",
+    "2.4.2",
+    "22 May"
+   ],
+   [
+    "REL-23",
+    "Search XSS remediation",
+    "2.4.2",
+    "22 May"
+   ],
+   [
+    "REL-24",
+    "Node 20 runtime upgrade",
+    "2.6.0",
+    "02 Jul"
+   ]
+  ]
+ },
+ "application-platform-management/change-records": {
+  "kind": "table",
+  "columns": [
+   "Change",
+   "Description",
+   "Type",
+   "Risk",
+   "State"
+  ],
+  "rows": [
+   [
+    "CHG0041",
+    "Deploy Atlas 2.4.2 hotfix",
+    "Normal",
+    "Low",
+    "Approved"
+   ],
+   [
+    "CHG0042",
+    "Node 20 upgrade on app tier",
+    "Normal",
+    "Medium",
+    "Assess"
+   ],
+   [
+    "CHG0043",
+    "Emergency cert renewal",
+    "Emergency",
+    "Low",
+    "Closed"
+   ]
+  ]
+ },
+ "application-platform-management/application-health-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Availability (30d)",
+    "value": "99.94%"
+   },
+   {
+    "label": "p95 latency",
+    "value": "420 ms"
+   },
+   {
+    "label": "Error rate",
+    "value": "0.31%"
+   },
+   {
+    "label": "Apdex",
+    "value": "0.93"
+   }
+  ],
+  "note": "Latency spike Tue 14:00 tied to export jobs; within SLO overall"
+ },
+ "application-platform-management/error-trend-summary": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Trend",
+    "points": [
+     "Total errors down 22% week on week after 2.4.2 hotfix",
+     "New: 140 ValidationErrors in profile update"
+    ]
+   },
+   {
+    "heading": "Top recurring issues",
+    "points": [
+     "Export timeouts persist at ~12/day",
+     "Third-party pricing API 503s during peak"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Prioritise async export job in release 2.5.0"
+    ]
+   }
+  ]
+ },
+ "application-platform-management/platform-roadmap": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Now (Q3)",
+    "points": [
+     "Async export jobs and Node 20 upgrade"
+    ]
+   },
+   {
+    "heading": "Next (Q4)",
+    "points": [
+     "Move Atlas to managed Postgres",
+     "Introduce feature flags for safer releases"
+    ]
+   },
+   {
+    "heading": "Later (2027)",
+    "points": [
+     "Multi-region failover",
+     "Self-service API keys for partners"
+    ]
+   }
+  ]
+ },
+ "application-support/incident-diagnosis-notes": {
+  "kind": "table",
+  "columns": [
+   "Incident",
+   "Symptom",
+   "Probable cause",
+   "Next step"
+  ],
+  "rows": [
+   [
+    "INC0012345",
+    "Checkout 502 errors",
+    "Orders API pod OOM after deploy",
+    "Roll back to v2.3.1"
+   ],
+   [
+    "INC0012351",
+    "Slow order search",
+    "Missing index on order_date",
+    "Raise change to add index"
+   ],
+   [
+    "INC0012360",
+    "Login failures",
+    "Expired IdP certificate",
+    "Renew cert with Identity team"
+   ]
+  ]
+ },
+ "application-support/error-investigation-summary": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Error",
+    "points": [
+     "TypeError: cannot read 'total' of undefined in cart.js",
+     "1,240 events, 310 users since 09:00"
+    ]
+   },
+   {
+    "heading": "Root cause",
+    "points": [
+     "Empty cart returned null after v2.4 API change"
+    ]
+   },
+   {
+    "heading": "Fix",
+    "points": [
+     "Null check added; PR #482 merged",
+     "Monitor Sentry issue ATL-WEB-91 for 24h"
+    ]
+   }
+  ]
+ },
+ "application-support/customer-ticket-responses": {
+  "kind": "table",
+  "columns": [
+   "Ticket",
+   "Customer",
+   "Issue",
+   "Response summary"
+  ],
+  "rows": [
+   [
+    "#48211",
+    "A. Lee",
+    "Order not received",
+    "Shared tracking link; ETA 2 days"
+   ],
+   [
+    "#48217",
+    "J. Patel",
+    "Charged twice",
+    "Duplicate refunded; 3-5 days"
+   ],
+   [
+    "#48230",
+    "M. Chen",
+    "Cannot reset password",
+    "Sent reset link; cleared lockout"
+   ]
+  ]
+ },
+ "application-support/known-error-knowledge-article": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Symptom",
+    "points": [
+     "Order export to CSV times out for over 10k rows"
+    ]
+   },
+   {
+    "heading": "Workaround",
+    "points": [
+     "Filter export by date range under 30 days"
+    ]
+   },
+   {
+    "heading": "Resolution",
+    "points": [
+     "Fixed in Project Atlas v2.5 with async export",
+     "KB article owner: A. Lee"
+    ]
+   }
+  ]
+ },
+ "application-support/monitoring-check": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "API uptime (30d)",
+    "value": "99.95%"
+   },
+   {
+    "label": "p95 latency",
+    "value": "420 ms"
+   },
+   {
+    "label": "Error rate",
+    "value": "0.3%"
+   },
+   {
+    "label": "Open alerts",
+    "value": "2"
+   }
+  ],
+  "note": "Synthetic checkout check passing in all regions; 2 low alerts"
+ },
+ "data-architecture/conceptual-logical-data-model": {
+  "kind": "flow",
+  "steps": [
+   "Customer",
+   "places Order",
+   "Order contains Line Item",
+   "Line Item refs Product",
+   "Order billed by Invoice",
+   "Invoice settled by Payment"
+  ]
+ },
+ "data-architecture/physical-schema-and-migration-script": {
+  "kind": "code",
+  "language": "sql",
+  "code": "-- Project Atlas: migration V012 create orders\nCREATE TABLE sales.orders (\n  order_id     BIGSERIAL PRIMARY KEY,\n  customer_id  BIGINT NOT NULL\n    REFERENCES sales.customers(customer_id),\n  order_date   DATE NOT NULL DEFAULT CURRENT_DATE,\n  status       VARCHAR(20) NOT NULL DEFAULT 'OPEN',\n  total_amount NUMERIC(12,2) NOT NULL CHECK (total_amount >= 0),\n  created_at   TIMESTAMPTZ NOT NULL DEFAULT now()\n);\nCREATE INDEX ix_orders_customer ON sales.orders(customer_id);\nCREATE INDEX ix_orders_date ON sales.orders(order_date);\nCOMMENT ON TABLE sales.orders IS 'One row per customer order';"
+ },
+ "data-architecture/data-dictionary": {
+  "kind": "table",
+  "columns": [
+   "Field",
+   "Table",
+   "Type",
+   "Definition",
+   "Owner"
+  ],
+  "rows": [
+   [
+    "customer_id",
+    "dim_customer",
+    "BIGINT",
+    "Unique Example Co customer key",
+    "A. Lee"
+   ],
+   [
+    "order_date",
+    "fct_orders",
+    "DATE",
+    "Date order was placed (AEST)",
+    "J. Patel"
+   ],
+   [
+    "net_revenue",
+    "fct_orders",
+    "NUMERIC(12,2)",
+    "Revenue after discounts, ex GST",
+    "M. Chen"
+   ],
+   [
+    "is_active",
+    "dim_customer",
+    "BOOLEAN",
+    "Purchased in last 12 months",
+    "A. Lee"
+   ]
+  ]
+ },
+ "data-architecture/data-lineage-map": {
+  "kind": "flow",
+  "steps": [
+   "CRM source",
+   "stg_customers",
+   "int_customer_orders",
+   "fct_orders",
+   "Revenue dashboard"
+  ]
+ },
+ "data-architecture/data-architecture-decision-record": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Context",
+    "points": [
+     "Project Atlas needs one governed store for sales and customer data",
+     "Current marts duplicated across three teams"
+    ]
+   },
+   {
+    "heading": "Decision",
+    "points": [
+     "Adopt Snowflake as warehouse with dbt for transformations",
+     "Dimensional model for reporting; raw layer kept 90 days"
+    ]
+   },
+   {
+    "heading": "Consequences",
+    "points": [
+     "Legacy marts retired by Q3; reports repointed",
+     "Data engineers need dbt training (owner: A. Lee)"
+    ]
+   }
+  ]
+ },
+ "solution-architecture/solution-architecture-document": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Context",
+    "points": [
+     "Project Atlas replaces Example Co's legacy order portal",
+     "Scope: web channel, order API, CRM sync"
+    ]
+   },
+   {
+    "heading": "Architecture",
+    "points": [
+     "Containerised services on managed Kubernetes",
+     "Event bus decouples orders from fulfilment"
+    ]
+   },
+   {
+    "heading": "Key risks",
+    "points": [
+     "CRM API rate limits during peak trading"
+    ]
+   }
+  ]
+ },
+ "solution-architecture/c4-context-and-container-diagrams": {
+  "kind": "flow",
+  "steps": [
+   "Customer (person)",
+   "Web app (React)",
+   "API gateway",
+   "Order service",
+   "Event bus",
+   "CRM (external system)"
+  ]
+ },
+ "solution-architecture/architecture-decision-records": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "ADR-007: Use managed Postgres",
+    "points": [
+     "Status: Accepted, 12 Mar, owner A. Lee"
+    ]
+   },
+   {
+    "heading": "Context",
+    "points": [
+     "Self-managed DB patching consumes 2 days per month"
+    ]
+   },
+   {
+    "heading": "Decision",
+    "points": [
+     "Adopt managed Postgres with multi-AZ failover"
+    ]
+   },
+   {
+    "heading": "Consequences",
+    "points": [
+     "Lower ops effort; vendor lock-in accepted"
+    ]
+   }
+  ]
+ },
+ "solution-architecture/options-analysis-with-cloud-costings": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Option A: AWS serverless",
+    "points": [
+     "Est. $4.2k/month at 1M requests/day",
+     "Fastest to deliver; cold start risk"
+    ]
+   },
+   {
+    "heading": "Option B: Azure App Service",
+    "points": [
+     "Est. $5.1k/month incl. reserved instances",
+     "Aligns with existing Example Co tenancy"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Option A, subject to latency spike test"
+    ]
+   }
+  ]
+ },
+ "solution-architecture/non-functional-requirements-list": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "NFR",
+   "Category",
+   "Target"
+  ],
+  "rows": [
+   [
+    "ATL-101",
+    "Page load under load",
+    "Performance",
+    "p95 < 2s at 500 users"
+   ],
+   [
+    "ATL-102",
+    "Service availability",
+    "Reliability",
+    "99.9% monthly"
+   ],
+   [
+    "ATL-103",
+    "Data encrypted at rest",
+    "Security",
+    "AES-256, KMS managed"
+   ]
+  ]
+ },
+ "technical-architecture/technical-architecture-document": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Context and drivers",
+    "points": [
+     "Project Atlas replaces legacy order system at Example Co",
+     "Drivers: 99.9% availability, AU data residency, 3x peak load"
+    ]
+   },
+   {
+    "heading": "Solution overview",
+    "points": [
+     "React web app, Node API on Kubernetes, PostgreSQL, event bus",
+     "Integration via REST APIs and async events to billing and CRM"
+    ]
+   },
+   {
+    "heading": "Key decisions",
+    "points": [
+     "ADR-004: managed PostgreSQL over self-hosted",
+     "ADR-007: event-driven integration for order status updates"
+    ]
+   }
+  ]
+ },
+ "technical-architecture/infrastructure-diagrams": {
+  "kind": "flow",
+  "steps": [
+   "Users / CDN",
+   "Load balancer",
+   "Kubernetes cluster",
+   "Atlas API pods",
+   "PostgreSQL (multi-AZ)",
+   "Backup vault"
+  ]
+ },
+ "technical-architecture/infrastructure-as-code-reference-modules": {
+  "kind": "code",
+  "language": "hcl",
+  "code": "variable \"env\" { type = string }\n\nmodule \"eks_reference\" {\n  source          = \"git::https://git.example.co/tf/eks.git?ref=v2.1\"\n  cluster_name    = \"atlas-${var.env}\"\n  cluster_version = \"1.29\"\n  node_groups = {\n    general = { instance_types = [\"m6i.large\"], min = 2, max = 6 }\n  }\n  tags = {\n    cost_centre = \"CC-1042\"\n    owner       = \"platform-team\"\n  }\n}"
+ },
+ "technical-architecture/platform-standards": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Compute and runtime",
+    "points": [
+     "All services run on approved Kubernetes clusters",
+     "Container images must come from the internal registry and be signed"
+    ]
+   },
+   {
+    "heading": "Observability",
+    "points": [
+     "Every service exposes /health and emits structured JSON logs",
+     "Golden signals dashboards required before go-live"
+    ]
+   },
+   {
+    "heading": "Security",
+    "points": [
+     "Secrets stored in vault only; no plaintext env files",
+     "TLS 1.2+ enforced for all internal and external traffic"
+    ]
+   }
+  ]
+ },
+ "technical-architecture/container-platform-design": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Cluster topology",
+    "points": [
+     "Two EKS clusters (prod, non-prod) across 3 availability zones",
+     "Namespaces per team; Project Atlas in atlas-prod namespace"
+    ]
+   },
+   {
+    "heading": "Platform services",
+    "points": [
+     "Ingress via NGINX controller; cert-manager for TLS",
+     "GitOps deployment with Argo CD from the platform repo"
+    ]
+   },
+   {
+    "heading": "Policies",
+    "points": [
+     "Resource quotas and limit ranges enforced per namespace",
+     "Pod security standard: restricted; network policies default deny"
+    ]
+   }
+  ]
+ },
+ "architecture-practice-management/architecture-standards-and-principles": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Principles",
+    "points": [
+     "Reuse before buy, buy before build",
+     "API-first integration for all new systems"
+    ]
+   },
+   {
+    "heading": "Standards",
+    "points": [
+     "Approved languages: TypeScript, Python, Java",
+     "Deploy to approved cloud landing zone only"
+    ]
+   },
+   {
+    "heading": "Exceptions",
+    "points": [
+     "Raised to ARB with time-boxed waiver"
+    ]
+   }
+  ]
+ },
+ "architecture-practice-management/architecture-review-board-pack": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Agenda",
+    "points": [
+     "Project Atlas order service design review",
+     "Waiver request: legacy FTP integration"
+    ]
+   },
+   {
+    "heading": "Decisions sought",
+    "points": [
+     "Approve event bus pattern for order events"
+    ]
+   },
+   {
+    "heading": "Pre-reads",
+    "points": [
+     "Solution architecture v0.9, ADR-007"
+    ]
+   }
+  ]
+ },
+ "architecture-practice-management/reference-architecture-diagrams": {
+  "kind": "flow",
+  "steps": [
+   "Users",
+   "Edge / WAF",
+   "API gateway",
+   "Microservices",
+   "Message broker",
+   "Data platform"
+  ]
+ },
+ "architecture-practice-management/architecture-review-board": {
+  "kind": "wireframe",
+  "components": [
+   "Board title: ARB 14 March",
+   "Agenda frame with timeboxes",
+   "Design under review: Project Atlas",
+   "Sticky notes: concerns and questions",
+   "Decision log table",
+   "Actions with owners"
+  ]
+ },
+ "enterprise-architecture/business-capability-map": {
+  "kind": "flow",
+  "steps": [
+   "Customer Management",
+   "Order Management",
+   "Billing and Invoicing",
+   "Inventory Management",
+   "Fulfilment and Logistics",
+   "Finance and Reporting"
+  ]
+ },
+ "enterprise-architecture/target-state-roadmap": {
+  "kind": "flow",
+  "steps": [
+   "Now: stabilise ERP",
+   "Q2: launch Atlas portal",
+   "Q3: retire legacy CRM",
+   "Q4: unify data platform",
+   "Next year: API marketplace"
+  ]
+ },
+ "enterprise-architecture/application-portfolio-assessment": {
+  "kind": "table",
+  "columns": [
+   "Application",
+   "Business fit",
+   "Technical fit",
+   "Disposition"
+  ],
+  "rows": [
+   [
+    "Legacy CRM",
+    "Medium",
+    "Low",
+    "Retire"
+   ],
+   [
+    "Order Portal (Atlas)",
+    "High",
+    "High",
+    "Invest"
+   ],
+   [
+    "Finance Ledger",
+    "High",
+    "Medium",
+    "Tolerate"
+   ],
+   [
+    "Reporting Tool",
+    "Low",
+    "Low",
+    "Replace"
+   ]
+  ]
+ },
+ "enterprise-architecture/enterprise-standards": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Integration",
+    "points": [
+     "All new services expose REST APIs documented in OpenAPI"
+    ]
+   },
+   {
+    "heading": "Hosting",
+    "points": [
+     "Cloud-first; workloads run in approved Example Co accounts"
+    ]
+   },
+   {
+    "heading": "Data",
+    "points": [
+     "Customer data classified and stored in-region only"
+    ]
+   }
+  ]
+ },
+ "enterprise-architecture/executive-briefing": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Decision required",
+    "points": [
+     "Approve funding for Project Atlas phase 2"
+    ]
+   },
+   {
+    "heading": "Why now",
+    "points": [
+     "Legacy CRM support ends next year",
+     "Manual order handling costs ~2 FTE per year"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Proceed with phase 2; review benefits at 6 months"
+    ]
+   }
+  ]
+ },
+ "network-architecture/network-design-document": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Requirements",
+    "points": [
+     "Connect Sydney and Melbourne offices to AWS with 99.95% uptime",
+     "Segregate prod, non-prod and corporate traffic"
+    ]
+   },
+   {
+    "heading": "Design",
+    "points": [
+     "Hub-and-spoke with Transit Gateway; dual site-to-site VPNs",
+     "IP plan 10.0.0.0/8 split per region and environment"
+    ]
+   },
+   {
+    "heading": "Security",
+    "points": [
+     "Inspection VPC with firewall for north-south traffic"
+    ]
+   }
+  ]
+ },
+ "network-architecture/network-topology-diagrams": {
+  "kind": "flow",
+  "steps": [
+   "Branch offices",
+   "SD-WAN edge",
+   "Site-to-site VPN",
+   "Transit Gateway",
+   "Inspection VPC",
+   "Atlas prod VPC"
+  ]
+ },
+ "network-architecture/network-infrastructure-as-code": {
+  "kind": "code",
+  "language": "hcl",
+  "code": "resource \"aws_ec2_transit_gateway\" \"hub\" {\n  description = \"Example Co Atlas hub\"\n  tags        = { Name = \"atlas-tgw\" }\n}\n\nresource \"aws_ec2_transit_gateway_vpc_attachment\" \"prod\" {\n  transit_gateway_id = aws_ec2_transit_gateway.hub.id\n  vpc_id             = module.atlas_vpc.vpc_id\n  subnet_ids         = module.atlas_vpc.tgw_subnet_ids\n}\n\nresource \"aws_customer_gateway\" \"sydney\" {\n  bgp_asn    = 65010\n  ip_address = \"203.0.113.10\"\n  type       = \"ipsec.1\"\n}"
+ },
+ "network-architecture/edge-and-dns-design": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "DNS",
+    "points": [
+     "atlas.example.co proxied via Cloudflare; DNSSEC enabled",
+     "Internal zones remain on private resolvers"
+    ]
+   },
+   {
+    "heading": "Edge protection",
+    "points": [
+     "WAF managed rules plus rate limit 100 req/min on /login",
+     "Full (strict) TLS mode with origin certificates"
+    ]
+   },
+   {
+    "heading": "Caching",
+    "points": [
+     "Static assets cached 7 days; API paths bypass cache"
+    ]
+   }
+  ]
+ },
+ "network-architecture/cloud-networking-options": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Option A: AWS Transit Gateway",
+    "points": [
+     "Native multi-VPC routing; est. $1.8k/month",
+     "Best fit with existing Atlas workloads on AWS"
+    ]
+   },
+   {
+    "heading": "Option B: Azure Virtual WAN",
+    "points": [
+     "Strong branch connectivity; adds second cloud skill set"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Option A, revisit if Azure footprint exceeds 30% of workloads"
+    ]
+   }
+  ]
+ },
+ "av-installation-engineer/installation-work-orders": {
+  "kind": "table",
+  "columns": [
+   "Work order",
+   "Site",
+   "Task",
+   "Technician",
+   "Status"
+  ],
+  "rows": [
+   [
+    "WO-7001",
+    "Level 3 Boardroom",
+    "Install 86in display and codec",
+    "A. Lee",
+    "Scheduled"
+   ],
+   [
+    "WO-7002",
+    "Training Room B",
+    "Ceiling mics and DSP",
+    "M. Chen",
+    "In progress"
+   ],
+   [
+    "WO-7003",
+    "Reception",
+    "Digital signage player",
+    "R. Singh",
+    "Complete"
+   ]
+  ]
+ },
+ "av-installation-engineer/commissioning-checklist": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Video and display",
+    "points": [
+     "Display powers on via control panel; correct input selected",
+     "Camera presets 1-3 framed and saved"
+    ]
+   },
+   {
+    "heading": "Audio",
+    "points": [
+     "Ceiling mics pass echo cancellation test",
+     "Speaker levels balanced at 70 dB SPL at seat"
+    ]
+   },
+   {
+    "heading": "Handover",
+    "points": [
+     "As-built drawings and passwords lodged with Example Co IT"
+    ]
+   }
+  ]
+ },
+ "av-installation-engineer/vendor-manual-references": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Sources consulted",
+    "points": [
+     "Display vendor installation guide, wall mount section",
+     "DSP vendor configuration manual v5.2"
+    ]
+   },
+   {
+    "heading": "Key requirements",
+    "points": [
+     "Mount must support 60 kg with 4x M8 anchors",
+     "DSP firmware must be 5.2 or later before tuning"
+    ]
+   }
+  ]
+ },
+ "av-support-engineer/support-ticket-resolution-notes": {
+  "kind": "table",
+  "columns": [
+   "Ticket",
+   "Issue",
+   "Resolution",
+   "Time spent"
+  ],
+  "rows": [
+   [
+    "RITM10231",
+    "Boardroom display no signal",
+    "Reseated HDMI; updated firmware",
+    "35 min"
+   ],
+   [
+    "RITM10245",
+    "Teams room mic not detected",
+    "Reset USB hub; re-paired console",
+    "20 min"
+   ],
+   [
+    "RITM10252",
+    "Projector colour cast",
+    "Replaced VGA adapter with HDMI",
+    "15 min"
+   ]
+  ]
+ },
+ "av-support-engineer/troubleshooting-guide": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Display issues",
+    "points": [
+     "No signal: check input source, then cable, then reboot display",
+     "Flicker: swap HDMI cable, confirm 60Hz output"
+    ]
+   },
+   {
+    "heading": "Audio issues",
+    "points": [
+     "Mic not detected: check USB hub power, re-select in Teams"
+    ]
+   },
+   {
+    "heading": "Escalation",
+    "points": [
+     "Unresolved after 20 min: log P3 ticket to AV team (A. Lee)"
+    ]
+   }
+  ]
+ },
+ "av-support-engineer/vendor-manual-references": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Room controller",
+    "points": [
+     "Model TC-10 manual sec 4.2: factory reset procedure",
+     "Firmware 2.3 release notes: fixes HDMI handshake issue"
+    ]
+   },
+   {
+    "heading": "Display panels",
+    "points": [
+     "Panel manual p.38: RS-232 control codes for power on/off"
+    ]
+   },
+   {
+    "heading": "Ceiling microphones",
+    "points": [
+     "Installation guide p.12: PoE power requirements"
+    ]
+   }
+  ]
+ },
+ "av-systems-designer/av-system-design-drawings": {
+  "kind": "flow",
+  "steps": [
+   "Lectern & laptop inputs",
+   "HDMI over HDBaseT TX",
+   "Matrix switcher",
+   "DSP audio processor",
+   "Amplifier & speakers",
+   "Projector & display"
+  ]
+ },
+ "av-systems-designer/equipment-schedule": {
+  "kind": "table",
+  "columns": [
+   "Tag",
+   "Equipment",
+   "Model",
+   "Qty",
+   "Location"
+  ],
+  "rows": [
+   [
+    "DSP-01",
+    "Audio DSP",
+    "Generic 12x8 DSP",
+    "1",
+    "Rack R1"
+   ],
+   [
+    "DISP-01",
+    "86-inch display",
+    "4K commercial panel",
+    "2",
+    "Boardroom"
+   ],
+   [
+    "MIC-01",
+    "Ceiling beamforming mic",
+    "Array mic",
+    "2",
+    "Boardroom ceiling"
+   ],
+   [
+    "CAM-01",
+    "PTZ camera",
+    "1080p 12x zoom",
+    "1",
+    "Front wall"
+   ]
+  ]
+ },
+ "av-systems-designer/design-documents": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Design intent",
+    "points": [
+     "Hybrid boardroom for 16 seats, Example Co level 3"
+    ]
+   },
+   {
+    "heading": "System overview",
+    "points": [
+     "Dual displays, ceiling mics, PTZ camera, room PC",
+     "Single touch panel for room control"
+    ]
+   },
+   {
+    "heading": "Standards",
+    "points": [
+     "Cabling to AVIXA guidelines; DSP 48V PoE where possible"
+    ]
+   }
+  ]
+ },
+ "av-systems-designer/vendor-specification-checks": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Checks completed",
+    "points": [
+     "Display brightness 500 nits meets spec",
+     "PTZ camera USB 3.0 output confirmed"
+    ]
+   },
+   {
+    "heading": "Non-compliances",
+    "points": [
+     "Proposed DSP lacks Dante; vendor to substitute",
+     "Mic coverage 7x7 m vs 8x8 m required"
+    ]
+   },
+   {
+    "heading": "Action",
+    "points": [
+     "A. Lee to request revised quote by 20 June"
+    ]
+   }
+  ]
+ },
+ "business-analysis/user-stories-with-acceptance-criteria": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Story",
+   "Acceptance criteria",
+   "Points"
+  ],
+  "rows": [
+   [
+    "ATL-101",
+    "As a customer I want to reset my password",
+    "Given valid email, When I submit, Then link sent",
+    "3"
+   ],
+   [
+    "ATL-102",
+    "As an admin I want to export orders to CSV",
+    "Given filters, When I export, Then CSV downloads",
+    "5"
+   ],
+   [
+    "ATL-103",
+    "As a user I want to save a draft order",
+    "Given open cart, When I leave, Then draft is kept",
+    "2"
+   ]
+  ]
+ },
+ "business-analysis/business-requirements-document-brd": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Purpose and scope",
+    "points": [
+     "Replace manual order intake at Example Co with Project Atlas portal",
+     "In scope: online ordering, invoicing; out of scope: payroll"
+    ]
+   },
+   {
+    "heading": "Business requirements",
+    "points": [
+     "BR-01 Customers can place and track orders online",
+     "BR-02 Finance receives daily invoice summary by 7am"
+    ]
+   },
+   {
+    "heading": "Assumptions and constraints",
+    "points": [
+     "Go-live before end of Q3; budget capped at approved business case"
+    ]
+   }
+  ]
+ },
+ "business-analysis/bpmn-process-maps-as-is-to-be": {
+  "kind": "flow",
+  "steps": [
+   "Customer submits order",
+   "Validate order details",
+   "Check stock availability",
+   "Approve credit",
+   "Generate invoice",
+   "Dispatch goods"
+  ]
+ },
+ "business-analysis/stakeholder-map-and-raci": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Key stakeholders",
+    "points": [
+     "A. Lee (Sponsor): high influence, high interest",
+     "J. Patel (Finance Lead): high influence, medium interest"
+    ]
+   },
+   {
+    "heading": "RACI: requirements sign-off",
+    "points": [
+     "R: Business Analyst; A: A. Lee; C: Finance; I: Service Desk"
+    ]
+   },
+   {
+    "heading": "Engagement approach",
+    "points": [
+     "Fortnightly steering update; weekly working group for SMEs"
+    ]
+   }
+  ]
+ },
+ "business-analysis/workshop-board-and-synthesis": {
+  "kind": "wireframe",
+  "components": [
+   "Header: Project Atlas discovery workshop",
+   "Agenda and goals frame",
+   "Pain points sticky-note cluster",
+   "Dot-vote prioritisation grid",
+   "Synthesis: top 5 themes",
+   "Actions and owners parking lot"
+  ]
+ },
+ "business-analysis/traceability-matrix": {
+  "kind": "table",
+  "columns": [
+   "Requirement",
+   "User story",
+   "Test case",
+   "Status"
+  ],
+  "rows": [
+   [
+    "BR-01 Online ordering",
+    "ATL-101",
+    "TC-210",
+    "Passed"
+   ],
+   [
+    "BR-02 Invoice summary",
+    "ATL-115",
+    "TC-224",
+    "In progress"
+   ],
+   [
+    "BR-03 Order export",
+    "ATL-102",
+    "TC-231",
+    "Not run"
+   ]
+  ]
+ },
+ "business-analysis/uat-scenarios": {
+  "kind": "table",
+  "columns": [
+   "Scenario",
+   "Steps",
+   "Expected result",
+   "Tester"
+  ],
+  "rows": [
+   [
+    "UAT-01 Place standard order",
+    "Log in, add item, checkout",
+    "Order confirmation shown",
+    "A. Lee"
+   ],
+   [
+    "UAT-02 Cancel order",
+    "Open order, click cancel",
+    "Status set to Cancelled",
+    "M. Chen"
+   ],
+   [
+    "UAT-03 Refund request",
+    "Submit refund form",
+    "Finance task created",
+    "R. Singh"
+   ]
+  ]
+ },
+ "business-analysis/data-validation-query-results": {
+  "kind": "table",
+  "columns": [
+   "Check",
+   "Query target",
+   "Rows",
+   "Result"
+  ],
+  "rows": [
+   [
+    "Null customer IDs",
+    "orders.customer_id",
+    "0",
+    "Pass"
+   ],
+   [
+    "Duplicate invoices",
+    "invoices.invoice_no",
+    "3",
+    "Fail"
+   ],
+   [
+    "Orphan order lines",
+    "order_lines.order_id",
+    "0",
+    "Pass"
+   ],
+   [
+    "Future-dated orders",
+    "orders.created_at",
+    "1",
+    "Investigate"
+   ]
+  ]
+ },
+ "business-analysis-practice-management/ba-practice-standards-and-templates": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Standards",
+    "points": [
+     "Every initiative has a stakeholder map and RACI",
+     "Requirements traced to business objectives"
+    ]
+   },
+   {
+    "heading": "Templates",
+    "points": [
+     "Business case, BRD, user story and process map templates",
+     "Template owner: A. Lee; reviewed every 6 months"
+    ]
+   },
+   {
+    "heading": "Quality checks",
+    "points": [
+     "Peer review before sign-off for all BRDs"
+    ]
+   }
+  ]
+ },
+ "business-analysis-practice-management/ba-capability-assessment-sfia": {
+  "kind": "table",
+  "columns": [
+   "Analyst",
+   "SFIA skill",
+   "Current level",
+   "Target level"
+  ],
+  "rows": [
+   [
+    "A. Lee",
+    "Business situation analysis (BUSA)",
+    "4",
+    "5"
+   ],
+   [
+    "J. Patel",
+    "Requirements definition (REQM)",
+    "3",
+    "4"
+   ],
+   [
+    "M. Chen",
+    "Business modelling (BSMO)",
+    "3",
+    "4"
+   ],
+   [
+    "K. Ng",
+    "Stakeholder relationships (RLMT)",
+    "4",
+    "4"
+   ]
+  ]
+ },
+ "business-analysis-practice-management/practice-improvement-plan": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Current state",
+    "points": [
+     "Inconsistent requirements quality across 3 teams"
+    ]
+   },
+   {
+    "heading": "Initiatives",
+    "points": [
+     "Roll out standard templates by Q2",
+     "Monthly BA community of practice",
+     "SFIA-aligned development plans for all BAs"
+    ]
+   },
+   {
+    "heading": "Measures",
+    "points": [
+     "90% of BRDs pass peer review first time by Q4"
+    ]
+   }
+  ]
+ },
+ "business-analysis-practice-management/practice-workshop-board": {
+  "kind": "wireframe",
+  "components": [
+   "Frame: Practice vision statement",
+   "Columns: Start / Stop / Continue",
+   "Dot-vote area for priority ideas",
+   "Capability heatmap by SFIA skill",
+   "Action list with owners and dates"
+  ]
+ },
+ "change-management/change-impact-assessment": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Change summary",
+    "points": [
+     "Example Co finance moves to Project Atlas self-service exports"
+    ]
+   },
+   {
+    "heading": "Impacted groups",
+    "points": [
+     "Finance analysts: high - new tool and process",
+     "Team leads: medium - approve export access"
+    ]
+   },
+   {
+    "heading": "Impacts",
+    "points": [
+     "Manual report requests retired",
+     "New access request step via service portal"
+    ]
+   },
+   {
+    "heading": "Mitigations",
+    "points": [
+     "Role-based training and floor walkers in go-live week"
+    ]
+   }
+  ]
+ },
+ "change-management/communications-plan": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Objectives",
+    "points": [
+     "Build awareness of Project Atlas before go-live",
+     "Drive 80% active use within 4 weeks"
+    ]
+   },
+   {
+    "heading": "Key messages",
+    "points": [
+     "Faster month-end with self-service exports"
+    ]
+   },
+   {
+    "heading": "Channels & timing",
+    "points": [
+     "T-4 wks: exec email from CFO",
+     "T-2 wks: team briefings led by A. Lee",
+     "Go-live: intranet news and Teams FAQ"
+    ]
+   }
+  ]
+ },
+ "change-management/training-needs-analysis": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Audiences",
+    "points": [
+     "Finance analysts (45), team leads (8), service desk (12)"
+    ]
+   },
+   {
+    "heading": "Skill gaps",
+    "points": [
+     "Analysts: building filtered exports",
+     "Service desk: resolving access requests"
+    ]
+   },
+   {
+    "heading": "Recommended training",
+    "points": [
+     "60-min virtual demo for all users",
+     "Quick reference guide and sandbox practice",
+     "Service desk knowledge article walkthrough"
+    ]
+   }
+  ]
+ },
+ "change-management/change-collateral": {
+  "kind": "wireframe",
+  "components": [
+   "Poster headline: Month-end, made faster",
+   "Hero image: analyst at desk",
+   "Three benefit icons with captions",
+   "Go-live date banner",
+   "QR code to training sign-up",
+   "Example Co logo footer"
+  ]
+ },
+ "change-management/readiness-survey-results": {
+  "kind": "table",
+  "columns": [
+   "Group",
+   "Respondents",
+   "Aware (%)",
+   "Ready (%)",
+   "Top concern"
+  ],
+  "rows": [
+   [
+    "Finance analysts",
+    "38",
+    "92",
+    "64",
+    "Time to learn new tool"
+   ],
+   [
+    "Team leads",
+    "8",
+    "100",
+    "75",
+    "Approval workload"
+   ],
+   [
+    "Service desk",
+    "10",
+    "70",
+    "50",
+    "Knowledge articles not ready"
+   ]
+  ]
+ },
+ "change-management/change-tasks": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Summary",
+   "Owner",
+   "Status"
+  ],
+  "rows": [
+   [
+    "CHG-11",
+    "Finalise stakeholder map",
+    "A. Lee",
+    "Done"
+   ],
+   [
+    "CHG-12",
+    "Draft CFO go-live email",
+    "J. Patel",
+    "In progress"
+   ],
+   [
+    "CHG-13",
+    "Schedule team briefings",
+    "M. Chen",
+    "To do"
+   ],
+   [
+    "CHG-14",
+    "Run readiness survey wave 2",
+    "A. Lee",
+    "To do"
+   ]
+  ]
+ },
+ "computational-science/scientific-computing-notebook": {
+  "kind": "code",
+  "language": "python",
+  "code": "import numpy as np\nfrom scipy.integrate import solve_ivp\n\n# SIR epidemic model, Project Atlas demo\ndef sir(t, y, beta, gamma):\n    s, i, r = y\n    return [-beta*s*i, beta*s*i - gamma*i, gamma*i]\n\ny0 = [0.99, 0.01, 0.0]\nsol = solve_ivp(sir, (0, 160), y0, args=(0.3, 0.1),\n                t_eval=np.linspace(0, 160, 161))\n\npeak = sol.t[np.argmax(sol.y[1])]\nprint(f\"Infection peak at day {peak:.0f}\")\nprint(f\"Final recovered: {sol.y[2][-1]:.2%}\")"
+ },
+ "computational-science/model-or-simulation-code": {
+  "kind": "code",
+  "language": "python",
+  "code": "\"\"\"Heat diffusion in a 1D rod (explicit finite difference).\"\"\"\nimport numpy as np\n\ndef simulate(n=50, steps=500, alpha=0.01, dt=0.1, dx=1.0):\n    u = np.zeros(n)\n    u[n // 2] = 100.0  # initial hot spot\n    r = alpha * dt / dx**2\n    assert r <= 0.5, \"unstable: reduce dt\"\n    for _ in range(steps):\n        u[1:-1] = u[1:-1] + r * (u[2:] - 2*u[1:-1] + u[:-2])\n    return u\n\nif __name__ == \"__main__\":\n    print(simulate().round(2))"
+ },
+ "computational-science/pretrained-model-evaluation": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Model",
+    "points": [
+     "Open-source sentiment model, base size, from Hugging Face",
+     "Evaluated on 2,000 Example Co support tickets"
+    ]
+   },
+   {
+    "heading": "Results",
+    "points": [
+     "Accuracy 87%; F1 0.84 macro",
+     "Weak on sarcasm and mixed-language tickets"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Fine-tune on 5k labelled tickets before use"
+    ]
+   }
+  ]
+ },
+ "computational-science/compute-job-configuration": {
+  "kind": "code",
+  "language": "json",
+  "code": "{\n  \"jobName\": \"atlas-simulation-run-042\",\n  \"jobQueue\": \"atlas-hpc-queue\",\n  \"jobDefinition\": \"atlas-sim:3\",\n  \"arrayProperties\": { \"size\": 100 },\n  \"containerOverrides\": {\n    \"command\": [\"python\", \"simulate.py\", \"--steps\", \"5000\"],\n    \"resourceRequirements\": [\n      { \"type\": \"VCPU\", \"value\": \"8\" },\n      { \"type\": \"MEMORY\", \"value\": \"32768\" }\n    ]\n  },\n  \"retryStrategy\": { \"attempts\": 2 },\n  \"timeout\": { \"attemptDurationSeconds\": 7200 }\n}"
+ },
+ "computational-science/method-and-results-write-up": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Method",
+    "points": [
+     "Finite difference heat model, 100 parameter sweeps",
+     "Code and data in GitHub repo atlas-sim, tag v1.2"
+    ]
+   },
+   {
+    "heading": "Results",
+    "points": [
+     "Peak temperature within 2% of analytic solution",
+     "Runtime 14 min per sweep on 8 vCPU"
+    ]
+   },
+   {
+    "heading": "Limitations",
+    "points": [
+     "1D only; boundary losses ignored"
+    ]
+   }
+  ]
+ },
+ "data-analytics/analysis-queries": {
+  "kind": "code",
+  "language": "sql",
+  "code": "-- Monthly revenue and active customers, last 12 months\nSELECT\n  DATE_TRUNC('month', o.order_date)  AS month,\n  COUNT(DISTINCT o.customer_id)      AS active_customers,\n  SUM(o.net_revenue)                 AS revenue,\n  ROUND(SUM(o.net_revenue)\n    / NULLIF(COUNT(DISTINCT o.customer_id), 0), 2) AS rev_per_cust\nFROM analytics.fct_orders o\nWHERE o.order_date >= DATEADD(month, -12, CURRENT_DATE)\n  AND o.status <> 'CANCELLED'\nGROUP BY 1\nORDER BY 1;"
+ },
+ "data-analytics/transformation-models": {
+  "kind": "code",
+  "language": "sql",
+  "code": "-- models/marts/fct_orders.sql\n{{ config(materialized='incremental', unique_key='order_id') }}\nselect\n    o.order_id,\n    o.customer_id,\n    o.order_date,\n    o.gross_amount - coalesce(d.discount, 0) as net_revenue,\n    o.status\nfrom {{ ref('stg_orders') }} o\nleft join {{ ref('stg_discounts') }} d\n    on o.order_id = d.order_id\n{% if is_incremental() %}\nwhere o.order_date > (select max(order_date) from {{ this }})\n{% endif %}"
+ },
+ "data-analytics/dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Revenue (MTD)",
+    "value": "$1.24M"
+   },
+   {
+    "label": "Orders",
+    "value": "8,312"
+   },
+   {
+    "label": "Avg order value",
+    "value": "$149"
+   },
+   {
+    "label": "Repeat rate",
+    "value": "38%"
+   }
+  ],
+  "note": "Revenue 6% ahead of target; repeat rate flat vs last month"
+ },
+ "data-analytics/analysis-notebook": {
+  "kind": "code",
+  "language": "python",
+  "code": "import pandas as pd\nimport matplotlib.pyplot as plt\n\ndf = pd.read_csv(\"orders_project_atlas.csv\",\n                 parse_dates=[\"order_date\"])\ndf = df[df[\"status\"] != \"CANCELLED\"]\n\nmonthly = (df.set_index(\"order_date\")\n             .resample(\"M\")[\"net_revenue\"].sum())\nprint(monthly.describe())\n\ncohort = df.groupby(\"customer_segment\")[\"net_revenue\"].mean()\nprint(cohort.sort_values(ascending=False))\nmonthly.plot(title=\"Example Co monthly revenue\")\nplt.show()"
+ },
+ "data-analytics/insight-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Headline",
+    "points": [
+     "Repeat customers drive 62% of Example Co revenue",
+     "Small business segment grew 18% QoQ"
+    ]
+   },
+   {
+    "heading": "Evidence",
+    "points": [
+     "Cohort analysis of 41k orders, Jan to Sep",
+     "Churn highest in month 2 after first order"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Trial a month-2 re-engagement email",
+     "Track impact on repeat rate in Project Atlas dashboard"
+    ]
+   }
+  ]
+ },
+ "data-governance/business-glossary": {
+  "kind": "table",
+  "columns": [
+   "Term",
+   "Definition",
+   "Steward",
+   "Status"
+  ],
+  "rows": [
+   [
+    "Active Customer",
+    "Customer with an order in last 12 months",
+    "A. Lee",
+    "Approved"
+   ],
+   [
+    "Net Revenue",
+    "Gross sales less returns and discounts",
+    "J. Patel",
+    "Approved"
+   ],
+   [
+    "Churned Account",
+    "No activity for 180+ days",
+    "M. Chen",
+    "Draft"
+   ]
+  ]
+ },
+ "data-governance/data-catalogue-entries": {
+  "kind": "table",
+  "columns": [
+   "Asset",
+   "Type",
+   "Owner",
+   "Classification"
+  ],
+  "rows": [
+   [
+    "analytics.dim_customer",
+    "Table",
+    "A. Lee",
+    "Confidential"
+   ],
+   [
+    "analytics.fct_orders",
+    "Table",
+    "J. Patel",
+    "Internal"
+   ],
+   [
+    "raw.crm_contacts",
+    "Table",
+    "M. Chen",
+    "Restricted (PII)"
+   ]
+  ]
+ },
+ "data-governance/data-quality-rules-and-test-results": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "version: 2\nmodels:\n  - name: dim_customer\n    columns:\n      - name: customer_id\n        tests:\n          - unique\n          - not_null\n      - name: email\n        tests:\n          - not_null\n      - name: status\n        tests:\n          - accepted_values:\n              values: ['active', 'churned']\n# last run: 12 passed, 1 warn (status)"
+ },
+ "data-governance/data-governance-policy": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Purpose",
+    "points": [
+     "Define how Example Co data is owned, classified and used"
+    ]
+   },
+   {
+    "heading": "Roles",
+    "points": [
+     "Data owners approve access; stewards maintain quality",
+     "Governance council meets monthly, chair A. Lee"
+    ]
+   },
+   {
+    "heading": "Standards",
+    "points": [
+     "All datasets classified before production release",
+     "PII retained no longer than 7 years"
+    ]
+   }
+  ]
+ },
+ "data-governance/data-ownership-register": {
+  "kind": "table",
+  "columns": [
+   "Domain",
+   "Data owner",
+   "Data steward",
+   "Systems"
+  ],
+  "rows": [
+   [
+    "Customer",
+    "A. Lee",
+    "R. Singh",
+    "CRM, Web app"
+   ],
+   [
+    "Finance",
+    "J. Patel",
+    "K. Wong",
+    "ERP"
+   ],
+   [
+    "Product",
+    "M. Chen",
+    "T. Brown",
+    "PIM"
+   ]
+  ]
+ },
+ "data-engineering/data-pipeline-code": {
+  "kind": "code",
+  "language": "sql",
+  "code": "{{ config(materialized='incremental',\n          unique_key='order_id') }}\n\nselect\n    o.order_id,\n    o.customer_id,\n    o.order_date,\n    sum(l.quantity * l.unit_price) as order_total\nfrom {{ ref('stg_orders') }} o\njoin {{ ref('stg_order_lines') }} l\n  on o.order_id = l.order_id\n{% if is_incremental() %}\nwhere o.order_date > (select max(order_date) from {{ this }})\n{% endif %}\ngroup by 1, 2, 3"
+ },
+ "data-engineering/warehouse-objects": {
+  "kind": "code",
+  "language": "sql",
+  "code": "create or replace table analytics.fct_orders (\n    order_id      number not null,\n    customer_id   number not null,\n    order_date    date,\n    order_total   number(12,2),\n    loaded_at     timestamp_ntz default current_timestamp()\n)\ncluster by (order_date);\n\ncreate or replace secure view analytics.v_orders_recent as\nselect order_id, customer_id, order_total\nfrom analytics.fct_orders\nwhere order_date >= dateadd(day, -90, current_date());\n\ngrant select on view analytics.v_orders_recent to role analyst;"
+ },
+ "data-engineering/spark-jobs": {
+  "kind": "code",
+  "language": "python",
+  "code": "from pyspark.sql import functions as F\n\norders = spark.read.table(\"bronze.orders\")\n\nclean = (orders\n    .filter(F.col(\"order_id\").isNotNull())\n    .withColumn(\"order_date\", F.to_date(\"created_at\"))\n    .dropDuplicates([\"order_id\"]))\n\ndaily = (clean.groupBy(\"order_date\")\n    .agg(F.sum(\"total\").alias(\"revenue\"),\n         F.count(\"*\").alias(\"orders\")))\n\n(daily.write.mode(\"overwrite\")\n    .saveAsTable(\"gold.daily_orders\"))"
+ },
+ "data-engineering/pipeline-pull-requests": {
+  "kind": "code",
+  "language": "markdown",
+  "code": "## feat(pipeline): add incremental fct_orders model\n\n**Project Atlas** / ticket DATA-212\n\n### Changes\n- New incremental model `fct_orders`\n- Added unique and not_null tests on `order_id`\n- Backfill script for last 24 months\n\n### Testing\n- `dbt build --select fct_orders` passes locally\n- Row counts match source within 0.1%\n\nReviewers: @a-lee, @j-patel"
+ },
+ "data-engineering/pipeline-design-note": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Purpose",
+    "points": [
+     "Load CRM orders into warehouse for Project Atlas reporting"
+    ]
+   },
+   {
+    "heading": "Design",
+    "points": [
+     "Hourly extract to bronze, dbt to silver and gold",
+     "Incremental by order_date; late data window 3 days"
+    ]
+   },
+   {
+    "heading": "Operations",
+    "points": [
+     "Failures alert data on-call; owner A. Lee"
+    ]
+   }
+  ]
+ },
+ "data-operations/data-platform-health-dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Pipelines succeeded",
+    "value": "97.8%"
+   },
+   {
+    "label": "Freshness SLA met",
+    "value": "95%"
+   },
+   {
+    "label": "Warehouse credits",
+    "value": "1,820"
+   },
+   {
+    "label": "Failed jobs (24h)",
+    "value": "3"
+   }
+  ],
+  "note": "3 failures in CRM ingest; retry succeeded for 2"
+ },
+ "data-operations/data-pipeline-alert-rules": {
+  "kind": "table",
+  "columns": [
+   "Alert",
+   "Condition",
+   "Severity",
+   "Escalation"
+  ],
+  "rows": [
+   [
+    "Orders load failed",
+    "dbt job exit code != 0",
+    "P2",
+    "Data on-call, then A. Lee"
+   ],
+   [
+    "Stale fct_orders",
+    "No new rows in 6 hours",
+    "P2",
+    "Data on-call"
+   ],
+   [
+    "Row count drop",
+    "Daily rows down 40% vs 7d avg",
+    "P3",
+    "Slack #data-ops"
+   ],
+   [
+    "Warehouse spend",
+    "Credits over 120% of budget",
+    "P4",
+    "Email platform lead"
+   ]
+  ]
+ },
+ "data-operations/data-incident-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Impact",
+    "points": [
+     "fct_orders stale 7 hours; revenue dashboard incorrect",
+     "Detected 06:10, resolved 13:25"
+    ]
+   },
+   {
+    "heading": "Root cause",
+    "points": [
+     "CRM API token expired; ingest silently skipped"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Alert on zero-row loads",
+     "Token expiry monitor (owner: J. Patel)"
+    ]
+   }
+  ]
+ },
+ "data-operations/data-freshness-checks": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "version: 2\nsources:\n  - name: crm\n    database: raw\n    loaded_at_field: _loaded_at\n    freshness:\n      warn_after: {count: 6, period: hour}\n      error_after: {count: 12, period: hour}\n    tables:\n      - name: customers\n      - name: orders\n        freshness:\n          warn_after: {count: 2, period: hour}\n          error_after: {count: 4, period: hour}"
+ },
+ "data-operations/operations-runbook": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Daily checks",
+    "points": [
+     "Review dbt run results by 08:00",
+     "Confirm source freshness green in Grafana"
+    ]
+   },
+   {
+    "heading": "Failed load",
+    "points": [
+     "Check job logs; rerun with dbt build --select state:modified",
+     "Escalate to A. Lee after 2 failed retries"
+    ]
+   },
+   {
+    "heading": "Contacts",
+    "points": [
+     "Data on-call via PagerDuty; Slack #data-ops"
+    ]
+   }
+  ]
+ },
+ "data-science/analysis-notebook": {
+  "kind": "code",
+  "language": "python",
+  "code": "import pandas as pd\nimport matplotlib.pyplot as plt\n\norders = pd.read_parquet(\"atlas_orders.parquet\")\norders[\"month\"] = orders[\"created_at\"].dt.to_period(\"M\")\nmonthly = orders.groupby(\"month\")[\"total\"].agg([\"count\", \"sum\"])\nprint(monthly.tail(6))\n\nchurn = orders.groupby(\"customer_id\")[\"created_at\"].max()\ninactive = (pd.Timestamp(\"2026-11-30\") - churn).dt.days > 90\nprint(f\"Inactive customers: {inactive.mean():.1%}\")\n\nmonthly[\"sum\"].plot(title=\"Monthly order value\")\nplt.show()"
+ },
+ "data-science/trained-model-and-model-card": {
+  "kind": "code",
+  "language": "markdown",
+  "code": "---\nlicense: apache-2.0\ntags: [tabular-classification, churn]\n---\n# atlas-churn-classifier\n\nGradient boosted model predicting 90-day customer churn\nfor Example Co's Project Atlas order data.\n\n## Evaluation\n- ROC AUC: 0.84 on holdout set (n=12,400)\n\n## Limitations\nTrained on 2024-2026 data; retrain quarterly."
+ },
+ "data-science/feature-dataset": {
+  "kind": "table",
+  "columns": [
+   "customer_id",
+   "orders_90d",
+   "avg_order_value",
+   "days_since_last",
+   "churned"
+  ],
+  "rows": [
+   [
+    "C-1001",
+    "4",
+    "182.50",
+    "12",
+    "0"
+   ],
+   [
+    "C-1002",
+    "0",
+    "0.00",
+    "143",
+    "1"
+   ],
+   [
+    "C-1003",
+    "2",
+    "95.20",
+    "37",
+    "0"
+   ]
+  ]
+ },
+ "data-science/model-code": {
+  "kind": "code",
+  "language": "python",
+  "code": "from sklearn.ensemble import GradientBoostingClassifier\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.metrics import roc_auc_score\nimport pandas as pd\n\ndf = pd.read_parquet(\"features/churn_features.parquet\")\nX = df.drop(columns=[\"customer_id\", \"churned\"])\ny = df[\"churned\"]\nX_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.2)\n\nmodel = GradientBoostingClassifier(n_estimators=200, max_depth=3)\nmodel.fit(X_tr, y_tr)\nprint(\"AUC\", roc_auc_score(y_te, model.predict_proba(X_te)[:, 1]))"
+ },
+ "data-science/findings-summary": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Key findings",
+    "points": [
+     "18% of customers inactive for more than 90 days",
+     "Days since last order is the strongest churn predictor"
+    ]
+   },
+   {
+    "heading": "Recommendations",
+    "points": [
+     "Trigger re-engagement email at 60 days of inactivity"
+    ]
+   },
+   {
+    "heading": "Caveats",
+    "points": [
+     "Model not yet validated on new-region customers"
+    ]
+   }
+  ]
+ },
+ "machine-learning-engineering/model-training-pipeline": {
+  "kind": "code",
+  "language": "python",
+  "code": "import mlflow\nfrom pyspark.sql import functions as F\nfrom sklearn.ensemble import GradientBoostingClassifier\n\ndf = spark.table(\"atlas.features.customer_churn\")\npdf = df.filter(F.col(\"snapshot_date\") >= \"2026-01-01\").toPandas()\nX, y = pdf.drop(columns=[\"churned\"]), pdf[\"churned\"]\n\nmlflow.set_experiment(\"/Atlas/churn-model\")\nwith mlflow.start_run():\n    model = GradientBoostingClassifier(n_estimators=200, max_depth=4)\n    model.fit(X, y)\n    mlflow.log_metric(\"train_auc\", auc_score(model, X, y))\n    mlflow.sklearn.log_model(model, \"model\")"
+ },
+ "machine-learning-engineering/model-deployment-configuration": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "# SageMaker endpoint config for Atlas churn model\nEndpointConfigName: atlas-churn-v3\nProductionVariants:\n  - VariantName: primary\n    ModelName: atlas-churn-v3\n    InstanceType: ml.m5.large\n    InitialInstanceCount: 2\n    InitialVariantWeight: 1.0\nDataCaptureConfig:\n  EnableCaptureData: true\n  InitialSamplingPercentage: 20\n  DestinationS3Uri: s3://example-co-atlas/capture/\nTags:\n  - { Key: owner, Value: a.lee }"
+ },
+ "machine-learning-engineering/model-registry-entry": {
+  "kind": "table",
+  "columns": [
+   "Field",
+   "Value",
+   "Notes"
+  ],
+  "rows": [
+   [
+    "Model",
+    "example-co/atlas-churn-v3",
+    "Gradient boosting classifier"
+   ],
+   [
+    "Metrics",
+    "AUC 0.87, F1 0.71",
+    "Holdout set Nov 2026"
+   ],
+   [
+    "Intended use",
+    "Flag at-risk accounts for outreach",
+    "Not for credit decisions"
+   ],
+   [
+    "Owner",
+    "A. Lee, ML Engineering",
+    "Licence: internal only"
+   ]
+  ]
+ },
+ "machine-learning-engineering/model-monitoring-dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Prediction latency p95",
+    "value": "85 ms"
+   },
+   {
+    "label": "Feature drift (PSI)",
+    "value": "0.08"
+   },
+   {
+    "label": "Live AUC (7d)",
+    "value": "0.84"
+   },
+   {
+    "label": "Requests / day",
+    "value": "52k"
+   }
+  ],
+  "note": "Atlas churn model stable; drift below 0.1 threshold. Retrain due 15 Jan."
+ },
+ "machine-learning-engineering/ml-code-repository": {
+  "kind": "code",
+  "language": "text",
+  "code": "atlas-ml/\n  README.md\n  pyproject.toml\n  src/atlas_ml/\n    features/build_features.py\n    training/train_churn.py\n    serving/predict.py\n  tests/\n    test_features.py\n    test_predict.py\n  notebooks/eda_churn.ipynb\n  .github/workflows/ml-ci.yml\n  configs/churn_v3.yaml"
+ },
+ "performance-analysis/performance-dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Revenue vs target",
+    "value": "104%"
+   },
+   {
+    "label": "On-time delivery",
+    "value": "91%"
+   },
+   {
+    "label": "Customer NPS",
+    "value": "+42"
+   },
+   {
+    "label": "Cost to serve",
+    "value": "$18.40"
+   }
+  ],
+  "note": "Delivery dipped in April due to warehouse staffing; recovered in May"
+ },
+ "performance-analysis/kpi-definitions": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "On-time delivery",
+    "points": [
+     "Definition: orders delivered by promised date / total orders",
+     "Source: Atlas orders table; refreshed daily"
+    ]
+   },
+   {
+    "heading": "Customer NPS",
+    "points": [
+     "% promoters minus % detractors from post-order survey"
+    ]
+   },
+   {
+    "heading": "Ownership",
+    "points": [
+     "KPI owner: A. Lee; data steward: J. Patel"
+    ]
+   }
+  ]
+ },
+ "performance-analysis/digital-usage-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Active users",
+    "value": "12.6k"
+   },
+   {
+    "label": "Avg session",
+    "value": "3m 41s"
+   },
+   {
+    "label": "Mobile share",
+    "value": "58%"
+   },
+   {
+    "label": "Task completion",
+    "value": "81%"
+   }
+  ],
+  "note": "Mobile sessions up 9%; account settings page has highest exit rate"
+ },
+ "performance-analysis/performance-review-pack": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Headlines",
+    "points": [
+     "Q2 revenue 4% above target; NPS up 5 points"
+    ]
+   },
+   {
+    "heading": "Areas of concern",
+    "points": [
+     "On-time delivery below 92% target in April",
+     "Cost to serve up 6% quarter on quarter"
+    ]
+   },
+   {
+    "heading": "Decisions sought",
+    "points": [
+     "Approve additional warehouse shift funding",
+     "Endorse Q3 KPI targets"
+    ]
+   }
+  ]
+ },
+ "devops-automation-engineer/ci-cd-pipeline-definition": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "name: atlas-ci\non:\n  push:\n    branches: [main]\n  pull_request:\njobs:\n  build-test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-node@v4\n        with:\n          node-version: 20\n      - run: npm ci\n      - run: npm test -- --coverage\n      - run: docker build -t example-co/atlas:${{ github.sha }} ."
+ },
+ "devops-automation-engineer/infrastructure-as-code-modules": {
+  "kind": "code",
+  "language": "hcl",
+  "code": "module \"atlas_vpc\" {\n  source     = \"./modules/vpc\"\n  name       = \"atlas-prod\"\n  cidr_block = \"10.20.0.0/16\"\n  azs        = [\"ap-southeast-2a\", \"ap-southeast-2b\"]\n}\n\nmodule \"atlas_db\" {\n  source         = \"./modules/rds\"\n  engine_version = \"15.4\"\n  instance_class = \"db.t3.medium\"\n  subnet_ids     = module.atlas_vpc.private_subnet_ids\n  tags           = { project = \"atlas\", owner = \"a.lee\" }\n}"
+ },
+ "devops-automation-engineer/kubernetes-manifests": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "apiVersion: apps/v1\nkind: Deployment\nmetadata: { name: atlas-api, namespace: atlas }\nspec:\n  replicas: 3\n  selector:\n    matchLabels: { app: atlas-api }\n  template:\n    metadata:\n      labels: { app: atlas-api }\n    spec:\n      containers:\n        - name: api\n          image: example-co/atlas-api:1.4.2\n          ports: [{ containerPort: 8080 }]"
+ },
+ "devops-automation-engineer/pipeline-security-scan-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "Scan of atlas-api main branch: 2 high, 5 medium, 11 low findings",
+     "Quality gate status: FAILED (new code coverage 68% vs 80% target)"
+    ]
+   },
+   {
+    "heading": "High findings",
+    "points": [
+     "lodash 4.17.15 prototype pollution - upgrade to 4.17.21",
+     "Hard-coded secret detected in config/test.env - rotate and move to vault"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "A. Lee to patch dependencies by Fri; re-run pipeline scan",
+     "Add Snyk check as required status on pull requests"
+    ]
+   }
+  ]
+ },
+ "devops-automation-engineer/deployment-metrics-dora-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Deployment frequency",
+    "value": "14/wk"
+   },
+   {
+    "label": "Lead time for changes",
+    "value": "1.8 d"
+   },
+   {
+    "label": "Change failure rate",
+    "value": "6%"
+   },
+   {
+    "label": "Time to restore",
+    "value": "42 min"
+   }
+  ],
+  "note": "Project Atlas, last 30 days. Lead time improved 20% after pipeline caching."
+ },
+ "platform-engineer/platform-infrastructure-as-code": {
+  "kind": "code",
+  "language": "hcl",
+  "code": "module \"vpc\" {\n  source = \"./modules/vpc\"\n  name   = \"atlas-prod\"\n  cidr   = \"10.20.0.0/16\"\n}\n\nresource \"aws_eks_cluster\" \"atlas\" {\n  name     = \"atlas-prod\"\n  role_arn = aws_iam_role.eks.arn\n  vpc_config {\n    subnet_ids = module.vpc.private_subnet_ids\n  }\n  tags = { project = \"atlas\", owner = \"platform\" }\n}"
+ },
+ "platform-engineer/cluster-configuration": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "apiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: atlas-api\n  namespace: atlas\nspec:\n  replicas: 3\n  selector:\n    matchLabels: { app: atlas-api }\n  template:\n    metadata:\n      labels: { app: atlas-api }\n    spec:\n      containers:\n        - name: api\n          image: registry.example.com/atlas-api:1.4.2"
+ },
+ "platform-engineer/edge-dns-configuration": {
+  "kind": "code",
+  "language": "hcl",
+  "code": "resource \"cloudflare_record\" \"atlas\" {\n  zone_id = var.zone_id\n  name    = \"atlas\"\n  content = \"lb.example.com\"\n  type    = \"CNAME\"\n  proxied = true\n}\n\nresource \"cloudflare_page_rule\" \"cache_static\" {\n  zone_id = var.zone_id\n  target  = \"atlas.example.com/static/*\"\n  actions { cache_level = \"cache_everything\" }\n}"
+ },
+ "platform-engineer/platform-observability-dashboards": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "API p95 latency",
+    "value": "320 ms"
+   },
+   {
+    "label": "Error rate",
+    "value": "0.4%"
+   },
+   {
+    "label": "Pod restarts (24h)",
+    "value": "2"
+   },
+   {
+    "label": "Node CPU utilisation",
+    "value": "61%"
+   }
+  ],
+  "note": "Latency rose after 1.4.2 deploy; investigating DB pool sizing."
+ },
+ "platform-engineer/platform-runbook": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Service overview",
+    "points": [
+     "atlas-api on EKS; owners: Platform team, on-call via rota"
+    ]
+   },
+   {
+    "heading": "Common procedures",
+    "points": [
+     "Scale: kubectl scale deploy/atlas-api --replicas=5",
+     "Rollback: redeploy previous image tag via pipeline"
+    ]
+   },
+   {
+    "heading": "Escalation",
+    "points": [
+     "Sev 1: page A. Lee, then Example Co engineering manager"
+    ]
+   }
+  ]
+ },
+ "site-reliability-engineer-sre/slo-definitions-and-error-budgets": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Availability SLO",
+    "value": "99.9%"
+   },
+   {
+    "label": "Current availability",
+    "value": "99.94%"
+   },
+   {
+    "label": "Error budget remaining",
+    "value": "62%"
+   },
+   {
+    "label": "p95 latency",
+    "value": "280 ms"
+   }
+  ],
+  "note": "Atlas API, 28-day rolling window. Burn rate normal; no freeze required."
+ },
+ "site-reliability-engineer-sre/on-call-schedule-and-escalation-policy": {
+  "kind": "table",
+  "columns": [
+   "Level",
+   "Responder",
+   "Escalate after",
+   "Schedule"
+  ],
+  "rows": [
+   [
+    "L1",
+    "Primary on-call (A. Lee)",
+    "15 min",
+    "Weekly rotation"
+   ],
+   [
+    "L2",
+    "Secondary on-call (J. Patel)",
+    "30 min",
+    "Weekly rotation"
+   ],
+   [
+    "L3",
+    "Platform lead (M. Chen)",
+    "45 min",
+    "Business hours + P1"
+   ]
+  ]
+ },
+ "site-reliability-engineer-sre/post-incident-review": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Incident summary",
+    "points": [
+     "Atlas checkout errors (HTTP 500) for 37 min on 3 Dec",
+     "Impact: ~1,200 failed orders; SEV2"
+    ]
+   },
+   {
+    "heading": "Root cause",
+    "points": [
+     "DB connection pool exhausted after config change in PR #482"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Revert pool size default and add config validation test (A. Lee)",
+     "Add alert on pool saturation > 80% (J. Patel)"
+    ]
+   }
+  ]
+ },
+ "site-reliability-engineer-sre/alert-rules-and-dashboards": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Active alert rules",
+    "value": "48"
+   },
+   {
+    "label": "Alerts fired (7d)",
+    "value": "23"
+   },
+   {
+    "label": "Noisy alerts",
+    "value": "4"
+   },
+   {
+    "label": "MTTA",
+    "value": "6 min"
+   }
+  ],
+  "note": "Grafana Atlas overview; 4 noisy CPU alerts flagged for tuning."
+ },
+ "site-reliability-engineer-sre/reliability-fix-pull-requests": {
+  "kind": "code",
+  "language": "diff",
+  "code": "--- a/services/api/db.ts\n+++ b/services/api/db.ts\n@@ -12,9 +12,13 @@ export const pool = new Pool({\n   host: process.env.DB_HOST,\n-  max: 5,\n+  max: Number(process.env.DB_POOL_MAX ?? 20),\n+  idleTimeoutMillis: 30000,\n+  connectionTimeoutMillis: 5000,\n });\n+\n+pool.on(\"error\", (err) => {\n+  logger.error({ err }, \"db pool error\");\n+});"
+ },
+ "devops-practice-management/devops-standards": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Source control",
+    "points": [
+     "Trunk-based development; branches live under 2 days"
+    ]
+   },
+   {
+    "heading": "CI/CD",
+    "points": [
+     "Every merge runs tests, SAST and build",
+     "Deploy to production via pipeline only"
+    ]
+   },
+   {
+    "heading": "Observability",
+    "points": [
+     "All services emit logs, metrics and traces"
+    ]
+   }
+  ]
+ },
+ "devops-practice-management/dora-metrics-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Deployment frequency",
+    "value": "3.1/day"
+   },
+   {
+    "label": "Lead time for changes",
+    "value": "19 hrs"
+   },
+   {
+    "label": "Change failure rate",
+    "value": "8%"
+   },
+   {
+    "label": "Time to restore",
+    "value": "42 min"
+   }
+  ],
+  "note": "Elite on frequency; failure rate up 2 pts after R2 release"
+ },
+ "devops-practice-management/engineering-improvement-backlog": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Improvement",
+   "Value",
+   "Status"
+  ],
+  "rows": [
+   [
+    "ENG-31",
+    "Parallelise CI test stage",
+    "-12 min per build",
+    "In progress"
+   ],
+   [
+    "ENG-32",
+    "Adopt feature flags",
+    "Safer releases",
+    "To do"
+   ],
+   [
+    "ENG-33",
+    "Flaky test quarantine",
+    "Fewer reruns",
+    "Done"
+   ]
+  ]
+ },
+ "devops-practice-management/repository-standards-check": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "18 of 22 Project Atlas repos meet standards"
+    ]
+   },
+   {
+    "heading": "Gaps",
+    "points": [
+     "4 repos lack branch protection on main",
+     "2 repos missing CODEOWNERS file"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Owners notified; fix due within 2 sprints"
+    ]
+   }
+  ]
+ },
+ "digital-marketing/campaign-plan": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Goal",
+    "points": [
+     "Generate 300 MQLs for Example Co Atlas Analytics in Q3"
+    ]
+   },
+   {
+    "heading": "Audience & offer",
+    "points": [
+     "Finance managers at mid-size firms",
+     "Offer: month-end reporting benchmark guide"
+    ]
+   },
+   {
+    "heading": "Channels",
+    "points": [
+     "LinkedIn paid, 3-email nurture, webinar 14 Aug"
+    ]
+   },
+   {
+    "heading": "Budget & KPIs",
+    "points": [
+     "Budget $25k; target CPL under $80, MQL-SQL 20%"
+    ]
+   }
+  ]
+ },
+ "digital-marketing/funnel-performance-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Sessions",
+    "value": "48.2k"
+   },
+   {
+    "label": "Landing page CVR",
+    "value": "3.4%"
+   },
+   {
+    "label": "Form submits",
+    "value": "1,640"
+   },
+   {
+    "label": "Cost per lead",
+    "value": "$72"
+   }
+  ],
+  "note": "Conversion up 0.6 pts after new hero; mobile drop-off at form step 2"
+ },
+ "digital-marketing/campaign-creative": {
+  "kind": "wireframe",
+  "components": [
+   "LinkedIn single image 1200x627",
+   "Headline: Close the month in 1 day",
+   "Product screenshot with highlight",
+   "CTA button: Get the guide",
+   "Brand colour bar and Example Co logo"
+  ]
+ },
+ "digital-marketing/landing-page-design": {
+  "kind": "wireframe",
+  "components": [
+   "Nav bar: logo and Book a demo",
+   "Hero: headline, subhead, primary CTA",
+   "Logo strip of customer types",
+   "Three feature cards with icons",
+   "Lead form: name, email, company size",
+   "Footer with privacy links"
+  ]
+ },
+ "digital-marketing/email-sequence": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Email 1 - Day 0",
+    "points": [
+     "Subject: Your month-end benchmark guide",
+     "Deliver guide; soft CTA to webinar"
+    ]
+   },
+   {
+    "heading": "Email 2 - Day 3",
+    "points": [
+     "Subject: How finance teams cut close time by 60%",
+     "Customer story; CTA to case study"
+    ]
+   },
+   {
+    "heading": "Email 3 - Day 7",
+    "points": [
+     "Subject: See Atlas Analytics in 20 minutes",
+     "Demo invite; exit sequence on booking"
+    ]
+   }
+  ]
+ },
+ "sales-and-sales-support/opportunity-and-pipeline-updates": {
+  "kind": "table",
+  "columns": [
+   "Opportunity",
+   "Account",
+   "Stage",
+   "Amount",
+   "Close date"
+  ],
+  "rows": [
+   [
+    "Atlas rollout phase 2",
+    "Example Co",
+    "Proposal",
+    "$120,000",
+    "2027-02-28"
+   ],
+   [
+    "Analytics add-on",
+    "Northwind Pty",
+    "Negotiation",
+    "$45,000",
+    "2027-01-15"
+   ],
+   [
+    "Support renewal",
+    "Contoso Retail",
+    "Closed won",
+    "$30,000",
+    "2026-12-10"
+   ]
+  ]
+ },
+ "sales-and-sales-support/proposal-document": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Objectives",
+    "points": [
+     "Deliver Project Atlas phase 2 for Example Co by June"
+    ]
+   },
+   {
+    "heading": "Approach",
+    "points": [
+     "Three 6-week increments with demo at each",
+     "Fixed team of 5 led by A. Lee"
+    ]
+   },
+   {
+    "heading": "Commercials",
+    "points": [
+     "Fixed price $120,000 ex GST",
+     "Payment on milestone acceptance"
+    ]
+   }
+  ]
+ },
+ "sales-and-sales-support/sales-collateral-pack": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Pack contents",
+    "points": [
+     "One-page product overview",
+     "Two case studies: retail and logistics",
+     "Pricing sheet and FAQ"
+    ]
+   },
+   {
+    "heading": "Usage",
+    "points": [
+     "Customise logo slide per prospect",
+     "Latest versions in Drive folder Sales/Collateral"
+    ]
+   }
+  ]
+ },
+ "sales-and-sales-support/deal-team-updates": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Deal status",
+    "points": [
+     "Example Co phase 2 moved to Proposal stage",
+     "Decision meeting set for 20 Jan"
+    ]
+   },
+   {
+    "heading": "Asks",
+    "points": [
+     "J. Patel: confirm delivery start date",
+     "M. Chen: legal review of MSA redlines"
+    ]
+   }
+  ]
+ },
+ "bid-management/bid-response-document": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Executive summary",
+    "points": [
+     "Example Co will deliver Project Atlas in 9 months",
+     "Fixed-price phase 1 with agile phase 2"
+    ]
+   },
+   {
+    "heading": "Approach",
+    "points": [
+     "Discovery, build, transition with weekly demos"
+    ]
+   },
+   {
+    "heading": "Compliance",
+    "points": [
+     "All 42 mandatory requirements fully met"
+    ]
+   }
+  ]
+ },
+ "bid-management/bid-library-and-evidence": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Case studies",
+    "points": [
+     "Portal rebuild for a retail client, 2025",
+     "Cloud migration for a public sector agency"
+    ]
+   },
+   {
+    "heading": "Evidence",
+    "points": [
+     "ISO 27001 certificate, insurance certificates",
+     "CVs: A. Lee (lead), J. Patel (architect)"
+    ]
+   }
+  ]
+ },
+ "bid-management/opportunity-record": {
+  "kind": "table",
+  "columns": [
+   "Field",
+   "Value",
+   "Field",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Opportunity",
+    "Project Atlas tender",
+    "Stage",
+    "Proposal"
+   ],
+   [
+    "Amount",
+    "$1,850,000",
+    "Close date",
+    "30 April"
+   ],
+   [
+    "Owner",
+    "A. Lee",
+    "Win probability",
+    "40%"
+   ]
+  ]
+ },
+ "bid-management/bid-design-and-graphics": {
+  "kind": "wireframe",
+  "components": [
+   "Cover page with title and client name",
+   "Executive summary infographic",
+   "Delivery timeline graphic",
+   "Team org chart with photos",
+   "Case study tiles with outcomes",
+   "Back cover with contact details"
+  ]
+ },
+ "user-experience/wireframes-and-prototypes": {
+  "kind": "wireframe",
+  "components": [
+   "Header: Example Co logo, nav, profile",
+   "Search bar with filters",
+   "Order summary cards (3 across)",
+   "Order history table with pagination",
+   "Primary CTA: Create new order",
+   "Footer: help and legal links"
+  ]
+ },
+ "user-experience/user-journey-map": {
+  "kind": "wireframe",
+  "components": [
+   "Persona: Sam, small business owner",
+   "Stages: Discover, Sign up, Order, Help",
+   "Actions row: stickies per stage",
+   "Emotion curve: high to low to high",
+   "Pain points: red stickies at Order",
+   "Opportunities: green stickies"
+  ]
+ },
+ "user-experience/usability-test-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "5 participants tested checkout flow for Project Atlas",
+     "Task success 80%; median time 2m 40s"
+    ]
+   },
+   {
+    "heading": "Key findings",
+    "points": [
+     "3 of 5 missed promo code field below fold",
+     "Address autocomplete failed on unit numbers"
+    ]
+   },
+   {
+    "heading": "Recommendations",
+    "points": [
+     "Move promo code above order total",
+     "Fix unit parsing; retest with Playwright script"
+    ]
+   }
+  ]
+ },
+ "user-experience/behaviour-analytics-summary": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Weekly active users",
+    "value": "12,480"
+   },
+   {
+    "label": "Checkout conversion",
+    "value": "3.4%"
+   },
+   {
+    "label": "Avg session duration",
+    "value": "4m 12s"
+   },
+   {
+    "label": "Bounce rate",
+    "value": "41%"
+   }
+  ],
+  "note": "Conversion up 0.3 pts after new checkout; mobile bounce still high"
+ },
+ "accessibility/automated-wcag-audit-report": {
+  "kind": "table",
+  "columns": [
+   "Page",
+   "WCAG criterion",
+   "Severity",
+   "Issue"
+  ],
+  "rows": [
+   [
+    "/checkout",
+    "1.4.3 Contrast",
+    "Serious",
+    "Grey text 3.1:1 on white"
+   ],
+   [
+    "/login",
+    "4.1.2 Name, Role",
+    "Critical",
+    "Icon button missing label"
+   ],
+   [
+    "/orders",
+    "1.3.1 Info",
+    "Moderate",
+    "Table headers not marked up"
+   ],
+   [
+    "/home",
+    "2.4.4 Link Purpose",
+    "Minor",
+    "Multiple 'Read more' links"
+   ]
+  ]
+ },
+ "accessibility/design-accessibility-review": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Scope",
+    "points": [
+     "Project Atlas checkout and account frames in Figma"
+    ]
+   },
+   {
+    "heading": "Findings",
+    "points": [
+     "Error messages rely on red colour only",
+     "Focus order skips delivery options group",
+     "Touch targets under 44px on qty stepper"
+    ]
+   },
+   {
+    "heading": "Fixes",
+    "points": [
+     "Add icon plus text to errors",
+     "Annotate focus order; enlarge stepper to 48px"
+    ]
+   }
+  ]
+ },
+ "accessibility/accessibility-defects": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Summary",
+   "WCAG",
+   "Priority",
+   "Status"
+  ],
+  "rows": [
+   [
+    "ATL-301",
+    "Login icon button has no accessible name",
+    "4.1.2",
+    "High",
+    "To do"
+   ],
+   [
+    "ATL-302",
+    "Checkout text fails contrast",
+    "1.4.3",
+    "High",
+    "In progress"
+   ],
+   [
+    "ATL-305",
+    "Modal does not trap focus",
+    "2.4.3",
+    "Medium",
+    "To do"
+   ],
+   [
+    "ATL-309",
+    "Orders table missing th scope",
+    "1.3.1",
+    "Low",
+    "Done"
+   ]
+  ]
+ },
+ "accessibility/accessibility-statement": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Commitment",
+    "points": [
+     "Example Co aims to meet WCAG 2.2 AA across Project Atlas"
+    ]
+   },
+   {
+    "heading": "Known limitations",
+    "points": [
+     "Some PDF invoices are not yet tagged",
+     "Legacy order history page partly conformant"
+    ]
+   },
+   {
+    "heading": "Feedback",
+    "points": [
+     "Contact accessibility@example.com",
+     "We respond within 5 business days"
+    ]
+   }
+  ]
+ },
+ "interaction-design/interaction-flows": {
+  "kind": "wireframe",
+  "components": [
+   "Frame: Sign in (email + password)",
+   "Connector: Submit -> MFA prompt",
+   "Frame: Enter 6-digit code",
+   "Branch: Code invalid -> error state",
+   "Frame: Account dashboard",
+   "Annotation: lockout after 5 tries"
+  ]
+ },
+ "interaction-design/clickable-prototype": {
+  "kind": "wireframe",
+  "components": [
+   "Header with Example Co logo and nav",
+   "Search bar with filter chips",
+   "Product card grid (hotspot: card)",
+   "Product detail with Add to cart",
+   "Cart drawer with Checkout button",
+   "Order confirmation screen"
+  ]
+ },
+ "interaction-design/flow-mapping-board": {
+  "kind": "wireframe",
+  "components": [
+   "Frame: Project Atlas user flows",
+   "Swimlanes: Customer / System / Staff",
+   "Sticky notes: steps in checkout",
+   "Pain points marked in red",
+   "Opportunity cards cluster",
+   "Voting dots and next actions"
+  ]
+ },
+ "interaction-design/prototype-validation-test": {
+  "kind": "table",
+  "columns": [
+   "Test",
+   "Steps",
+   "Expected",
+   "Result"
+  ],
+  "rows": [
+   [
+    "Sign-in happy path",
+    "Enter valid creds, submit",
+    "Dashboard visible",
+    "Pass"
+   ],
+   [
+    "Invalid MFA code",
+    "Enter 000000",
+    "Error message shown",
+    "Pass"
+   ],
+   [
+    "Checkout link",
+    "Click Checkout in cart",
+    "Payment frame loads",
+    "Fail"
+   ]
+  ]
+ },
+ "technical-writing/release-notes": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "New",
+    "points": [
+     "Save draft orders and resume later",
+     "Export filtered orders to CSV"
+    ]
+   },
+   {
+    "heading": "Fixed",
+    "points": [
+     "Invoice totals now apply discount codes correctly"
+    ]
+   },
+   {
+    "heading": "Known issues",
+    "points": [
+     "Login spinner may persist on slow networks; refresh to clear"
+    ]
+   }
+  ]
+ },
+ "technical-writing/user-guide-help-pages": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Getting started",
+    "points": [
+     "Sign in with your Example Co account and open Orders"
+    ]
+   },
+   {
+    "heading": "Placing an order",
+    "points": [
+     "Add items, review cart, then select Checkout",
+     "You will receive a confirmation email with your order ID"
+    ]
+   },
+   {
+    "heading": "Troubleshooting",
+    "points": [
+     "Can't see an order? Check filters or contact the Service Desk"
+    ]
+   }
+  ]
+ },
+ "technical-writing/api-reference": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Authentication",
+    "points": [
+     "Bearer token required; obtain via POST /auth/token"
+    ]
+   },
+   {
+    "heading": "POST /api/orders",
+    "points": [
+     "Creates an order; body: customerId, items[]",
+     "Returns 201 with orderId; 400 on validation error"
+    ]
+   },
+   {
+    "heading": "GET /api/orders/{id}",
+    "points": [
+     "Returns order detail; 404 if not found"
+    ]
+   }
+  ]
+ },
+ "technical-writing/style-guide-reference-checks": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Checks run",
+    "points": [
+     "Compared Project Atlas help pages against Example Co style guide"
+    ]
+   },
+   {
+    "heading": "Findings",
+    "points": [
+     "12 instances of passive voice in task steps",
+     "Button labels not in bold in 4 pages"
+    ]
+   },
+   {
+    "heading": "Recommendations",
+    "points": [
+     "Use sentence case headings; replace 'click on' with 'select'"
+    ]
+   }
+  ]
+ },
+ "user-research/research-plan": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Objectives",
+    "points": [
+     "Understand how Example Co staff raise and track invoice disputes",
+     "Identify pain points in the current Project Atlas order flow"
+    ]
+   },
+   {
+    "heading": "Method and participants",
+    "points": [
+     "8 x 45-min remote interviews, finance and customer roles",
+     "Recruitment by A. Lee; sessions 10-14 Feb"
+    ]
+   },
+   {
+    "heading": "Outputs",
+    "points": [
+     "Affinity map, personas and insights report by 21 Feb"
+    ]
+   }
+  ]
+ },
+ "user-research/interview-guide": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Warm-up",
+    "points": [
+     "Tell me about your role and a typical week",
+     "Which tools do you use to manage orders today?"
+    ]
+   },
+   {
+    "heading": "Core questions",
+    "points": [
+     "Walk me through the last time you raised a dispute",
+     "What was frustrating or slow about that process?"
+    ]
+   },
+   {
+    "heading": "Wrap-up",
+    "points": [
+     "If you could change one thing, what would it be?",
+     "Thank participant; confirm consent for recording use"
+    ]
+   }
+  ]
+ },
+ "user-research/research-synthesis-and-personas": {
+  "kind": "wireframe",
+  "components": [
+   "Research question header",
+   "Raw interview notes by participant",
+   "Affinity clusters with theme labels",
+   "Persona cards: Finance Fiona, Ops Omar",
+   "Journey map with pain points",
+   "Top insights and opportunity areas"
+  ]
+ },
+ "user-research/insights-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Key insights",
+    "points": [
+     "Users re-key order data in 3 systems; avg 12 min per dispute",
+     "Status visibility is the top request (7 of 8 participants)"
+    ]
+   },
+   {
+    "heading": "Implications",
+    "points": [
+     "Prioritise dispute status tracker for Project Atlas MVP"
+    ]
+   },
+   {
+    "heading": "Recommendations",
+    "points": [
+     "Single dispute form pre-filled from invoice data",
+     "Proactive email updates at each status change"
+    ]
+   }
+  ]
+ },
+ "user-research/research-led-design-notes": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Evidence",
+    "points": [
+     "5 of 8 users missed the secondary action on the order page"
+    ]
+   },
+   {
+    "heading": "Design changes",
+    "points": [
+     "Promote 'Raise dispute' to primary button on invoice detail",
+     "Add inline status chip to order list rows"
+    ]
+   },
+   {
+    "heading": "To validate",
+    "points": [
+     "Prototype test with 5 users before dev handoff (A. Lee)"
+    ]
+   }
+  ]
+ },
+ "content-design/interface-copy": {
+  "kind": "wireframe",
+  "components": [
+   "Page title: Review your order",
+   "Helper text: Check items before you pay",
+   "Order summary card with edit links",
+   "Error: Enter a valid discount code",
+   "Primary button: Place order",
+   "Secondary link: Save as draft"
+  ]
+ },
+ "content-design/content-style-guide": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Voice and tone",
+    "points": [
+     "Clear, friendly and direct; avoid jargon"
+    ]
+   },
+   {
+    "heading": "Grammar and mechanics",
+    "points": [
+     "Sentence case for headings and buttons",
+     "Use 'select', not 'click on'"
+    ]
+   },
+   {
+    "heading": "Word list",
+    "points": [
+     "Sign in (not log in); email (not e-mail)"
+    ]
+   }
+  ]
+ },
+ "content-design/help-content": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "How to cancel an order",
+    "points": [
+     "Open Orders, select the order, then select Cancel order",
+     "You can cancel until the order is dispatched"
+    ]
+   },
+   {
+    "heading": "How refunds work",
+    "points": [
+     "Refunds are processed within 5 business days"
+    ]
+   },
+   {
+    "heading": "Need more help?",
+    "points": [
+     "Contact the Example Co Service Desk via the help widget"
+    ]
+   }
+  ]
+ },
+ "content-design/content-graphics": {
+  "kind": "wireframe",
+  "components": [
+   "Banner: Project Atlas is live",
+   "Hero image: portal on laptop mockup",
+   "Three feature icons with captions",
+   "Social tile 1080x1080 variant",
+   "Footer: Example Co logo and URL"
+  ]
+ },
+ "graphic-design-and-visual-communication/visual-design-and-ui-assets": {
+  "kind": "wireframe",
+  "components": [
+   "Top navigation bar with Atlas logo",
+   "Page header and primary CTA button",
+   "Order summary cards (3 across)",
+   "Data table with status chips",
+   "Icon set and colour token frames",
+   "Component variants: buttons, inputs"
+  ]
+ },
+ "graphic-design-and-visual-communication/marketing-graphics": {
+  "kind": "wireframe",
+  "components": [
+   "Headline: Meet Project Atlas",
+   "Hero product screenshot",
+   "Three benefit icons with captions",
+   "Customer quote banner",
+   "CTA button: Book a demo",
+   "Example Co logo footer"
+  ]
+ },
+ "graphic-design-and-visual-communication/brand-asset-library": {
+  "kind": "wireframe",
+  "components": [
+   "Logo lockups: primary, mono, icon",
+   "Colour palette swatches with hex codes",
+   "Typography scale specimens",
+   "Iconography library",
+   "Photography style examples",
+   "Usage do's and don'ts panel"
+  ]
+ },
+ "service-experience-design/service-blueprint": {
+  "kind": "flow",
+  "steps": [
+   "Customer submits claim",
+   "Agent reviews claim",
+   "System validates policy",
+   "Assessor approves",
+   "Payment issued",
+   "Customer notified"
+  ]
+ },
+ "service-experience-design/customer-journey-map": {
+  "kind": "wireframe",
+  "components": [
+   "Persona: Sam, small business owner",
+   "Stages: Discover, Apply, Wait, Receive",
+   "Customer actions row per stage",
+   "Emotion curve across stages",
+   "Pain points with red stickies",
+   "Opportunity ideas per stage"
+  ]
+ },
+ "service-experience-design/service-design-concepts": {
+  "kind": "wireframe",
+  "components": [
+   "Concept A: claim status tracker screen",
+   "Progress stepper with 4 stages",
+   "Notification preferences card",
+   "Concept B: chat-based claim lodgement",
+   "Annotation callouts for test feedback"
+  ]
+ },
+ "service-experience-design/service-design-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Research summary",
+    "points": [
+     "14 customer interviews and 3 staff workshops"
+    ]
+   },
+   {
+    "heading": "Key insights",
+    "points": [
+     "Customers lack visibility once a claim is lodged",
+     "Staff re-key data across 2 systems"
+    ]
+   },
+   {
+    "heading": "Recommendations",
+    "points": [
+     "Launch status tracker as MVP",
+     "Integrate intake form with core claims system"
+    ]
+   }
+  ]
+ },
+ "technology-finance/technology-budget-and-forecast": {
+  "kind": "table",
+  "columns": [
+   "Cost centre",
+   "Budget FY",
+   "Forecast",
+   "Variance"
+  ],
+  "rows": [
+   [
+    "Cloud hosting",
+    "$480,000",
+    "$512,000",
+    "-$32,000"
+   ],
+   [
+    "SaaS licences",
+    "$210,000",
+    "$198,000",
+    "+$12,000"
+   ],
+   [
+    "Contractors",
+    "$350,000",
+    "$365,000",
+    "-$15,000"
+   ]
+  ]
+ },
+ "technology-finance/cloud-cost-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Month-to-date spend",
+    "value": "$38.4k"
+   },
+   {
+    "label": "Forecast month end",
+    "value": "$46.1k"
+   },
+   {
+    "label": "Top service: EC2",
+    "value": "41%"
+   },
+   {
+    "label": "Savings identified",
+    "value": "$5.2k"
+   }
+  ],
+  "note": "Idle dev instances and unattached volumes drive most savings"
+ },
+ "technology-finance/billing-and-revenue-summary": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "MRR",
+    "value": "$124k"
+   },
+   {
+    "label": "New subscriptions",
+    "value": "312"
+   },
+   {
+    "label": "Churn rate",
+    "value": "2.4%"
+   },
+   {
+    "label": "Failed payments",
+    "value": "1.1%"
+   }
+  ],
+  "note": "MRR up 6% month on month; retries recovered 60% of failures"
+ },
+ "technology-finance/business-case-financials": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Investment",
+    "points": [
+     "Capex $1.2M over 18 months; opex $180k p.a."
+    ]
+   },
+   {
+    "heading": "Benefits",
+    "points": [
+     "$650k annual savings from portal automation",
+     "Payback in 2.3 years; NPV $1.4M at 8%"
+    ]
+   },
+   {
+    "heading": "Sensitivities",
+    "points": [
+     "10% benefit shortfall extends payback to 2.6 years"
+    ]
+   }
+  ]
+ },
+ "technology-procurement/supplier-evaluation-matrix": {
+  "kind": "table",
+  "columns": [
+   "Supplier",
+   "Price (30%)",
+   "Capability (40%)",
+   "Support (30%)",
+   "Total"
+  ],
+  "rows": [
+   [
+    "Supplier A",
+    "8",
+    "7",
+    "9",
+    "7.9"
+   ],
+   [
+    "Supplier B",
+    "9",
+    "6",
+    "7",
+    "7.2"
+   ],
+   [
+    "Supplier C",
+    "6",
+    "9",
+    "8",
+    "7.8"
+   ]
+  ]
+ },
+ "technology-procurement/procurement-plan": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Requirement",
+    "points": [
+     "Managed cloud hosting for Project Atlas, 3-year term"
+    ]
+   },
+   {
+    "heading": "Approach",
+    "points": [
+     "Open RFT via Example Co panel; 4-week response window"
+    ]
+   },
+   {
+    "heading": "Timeline",
+    "points": [
+     "RFT release 10 Jan; evaluation Feb; contract award March"
+    ]
+   }
+  ]
+ },
+ "technology-procurement/contract-summary": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Key terms",
+    "points": [
+     "Supplier A, 3-year term from 1 Mar 2027, value $480k",
+     "99.9% uptime SLA with service credits"
+    ]
+   },
+   {
+    "heading": "Obligations",
+    "points": [
+     "Supplier provides quarterly security attestation"
+    ]
+   },
+   {
+    "heading": "Exit",
+    "points": [
+     "90 days notice; data returned within 30 days"
+    ]
+   }
+  ]
+ },
+ "technology-procurement/purchase-and-contract-records": {
+  "kind": "table",
+  "columns": [
+   "Record",
+   "Type",
+   "Supplier",
+   "Value",
+   "State"
+  ],
+  "rows": [
+   [
+    "PO-55012",
+    "Purchase order",
+    "Supplier A",
+    "$40,000",
+    "Approved"
+   ],
+   [
+    "CTR-0198",
+    "Contract",
+    "Supplier C",
+    "$120,000",
+    "Active"
+   ],
+   [
+    "PO-55019",
+    "Purchase order",
+    "Supplier B",
+    "$8,500",
+    "Pending approval"
+   ]
+  ]
+ },
+ "technology-procurement/market-scan-of-suppliers": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Market overview",
+    "points": [
+     "Six suppliers offer managed cloud hosting in-region"
+    ]
+   },
+   {
+    "heading": "Shortlist",
+    "points": [
+     "Supplier A: strong SLAs, higher price",
+     "Supplier C: broad capability, smaller support team"
+    ]
+   },
+   {
+    "heading": "Next steps",
+    "points": [
+     "Issue RFI to shortlisted suppliers by 20 Dec"
+    ]
+   }
+  ]
+ },
+ "resource-management/resource-allocation-plan": {
+  "kind": "table",
+  "columns": [
+   "Person",
+   "Role",
+   "Project",
+   "Allocation",
+   "Period"
+  ],
+  "rows": [
+   [
+    "A. Lee",
+    "Business Analyst",
+    "Project Atlas",
+    "80%",
+    "Jan-Mar"
+   ],
+   [
+    "J. Patel",
+    "Developer",
+    "Project Atlas",
+    "100%",
+    "Jan-Jun"
+   ],
+   [
+    "M. Chen",
+    "Data Engineer",
+    "Project Orion",
+    "50%",
+    "Feb-Apr"
+   ],
+   [
+    "R. Singh",
+    "Tester",
+    "Project Atlas",
+    "60%",
+    "Mar-Jun"
+   ]
+  ]
+ },
+ "resource-management/skills-based-capacity-view-sfia": {
+  "kind": "table",
+  "columns": [
+   "SFIA skill",
+   "Level",
+   "Available FTE",
+   "Demand FTE",
+   "Gap"
+  ],
+  "rows": [
+   [
+    "Business analysis (BUAN)",
+    "4",
+    "3.0",
+    "4.0",
+    "-1.0"
+   ],
+   [
+    "Programming (PROG)",
+    "4",
+    "6.0",
+    "5.5",
+    "+0.5"
+   ],
+   [
+    "Testing (TEST)",
+    "3",
+    "2.0",
+    "3.0",
+    "-1.0"
+   ],
+   [
+    "Data engineering (DENG)",
+    "5",
+    "1.5",
+    "2.0",
+    "-0.5"
+   ]
+  ]
+ },
+ "resource-management/resource-requests": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Role needed",
+   "Project",
+   "Start",
+   "Status"
+  ],
+  "rows": [
+   [
+    "RES-21",
+    "Senior BA, SFIA 5",
+    "Project Atlas",
+    "2027-01-13",
+    "Open"
+   ],
+   [
+    "RES-24",
+    "Test analyst",
+    "Project Atlas",
+    "2027-02-03",
+    "Matched"
+   ],
+   [
+    "RES-27",
+    "Data engineer",
+    "Project Orion",
+    "2027-02-17",
+    "Open"
+   ]
+  ]
+ },
+ "resource-management/resourcing-update": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "This week",
+    "points": [
+     "J. Patel confirmed on Project Atlas from 13 Jan",
+     "Senior BA request RES-21 still open"
+    ]
+   },
+   {
+    "heading": "Risks",
+    "points": [
+     "Testing capacity short 1 FTE in Q1"
+    ]
+   },
+   {
+    "heading": "Asks",
+    "points": [
+     "Approve contractor for test gap by Friday"
+    ]
+   }
+  ]
+ },
+ "organisation-design/organisation-structure-chart": {
+  "kind": "flow",
+  "steps": [
+   "Chief Executive",
+   "Chief Operating Officer",
+   "Head of Technology",
+   "Delivery Manager",
+   "Atlas Squad Lead",
+   "Engineers / Analysts"
+  ]
+ },
+ "organisation-design/role-profiles-sfia-aligned": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Senior Business Analyst (SFIA level 5)",
+    "points": [
+     "Skills: REQM 5, BUAN 5, BPRE 4, RLMT 4",
+     "Leads requirements for Project Atlas; reports to Delivery Manager"
+    ]
+   },
+   {
+    "heading": "Responsibilities",
+    "points": [
+     "Plans and facilitates elicitation across business units",
+     "Ensures traceability of requirements to delivered features"
+    ]
+   },
+   {
+    "heading": "Autonomy and influence",
+    "points": [
+     "Works under broad direction; influences senior stakeholders"
+    ]
+   }
+  ]
+ },
+ "organisation-design/organisation-design-options": {
+  "kind": "wireframe",
+  "components": [
+   "Design principles header",
+   "Option 1: Functional structure",
+   "Option 2: Product-aligned squads",
+   "Option 3: Hybrid matrix",
+   "Evaluation criteria scoring grid",
+   "Preferred option and rationale"
+  ]
+ },
+ "organisation-design/headcount-data": {
+  "kind": "table",
+  "columns": [
+   "Cost centre",
+   "Role family",
+   "FTE",
+   "Vacancies",
+   "Contractors"
+  ],
+  "rows": [
+   [
+    "CC-1042 Technology",
+    "Engineering",
+    "42",
+    "3",
+    "6"
+   ],
+   [
+    "CC-1043 Technology",
+    "Business Analysis",
+    "12",
+    "1",
+    "2"
+   ],
+   [
+    "CC-2010 Operations",
+    "Service Desk",
+    "18",
+    "0",
+    "1"
+   ],
+   [
+    "CC-3001 Finance",
+    "Finance Ops",
+    "15",
+    "2",
+    "0"
+   ]
+  ]
+ },
+ "organisation-design/org-design-paper": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Case for change",
+    "points": [
+     "Duplicated roles across 3 regional teams; slow decisions",
+     "Project Atlas needs stable cross-functional squads"
+    ]
+   },
+   {
+    "heading": "Recommended design",
+    "points": [
+     "Product-aligned squads under a single Head of Technology",
+     "Net headcount neutral; 6 roles redesigned"
+    ]
+   },
+   {
+    "heading": "Next steps",
+    "points": [
+     "Consultation period 4 weeks; HR lead A. Lee"
+    ]
+   }
+  ]
+ },
+ "workforce-planning/workforce-plan": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Strategy",
+    "points": [
+     "Grow data and digital capability by 15% over 3 years"
+    ]
+   },
+   {
+    "heading": "Gaps",
+    "points": [
+     "Shortfall of 6 data engineers by FY27",
+     "High attrition risk in cloud ops roles"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Graduate program of 8 per year",
+     "Reskill 10 analysts into data engineering"
+    ]
+   }
+  ]
+ },
+ "workforce-planning/skills-supply-and-demand-model-sfia": {
+  "kind": "table",
+  "columns": [
+   "SFIA skill",
+   "Level",
+   "Demand (FTE)",
+   "Supply (FTE)",
+   "Gap"
+  ],
+  "rows": [
+   [
+    "Data engineering (DENG)",
+    "4",
+    "10",
+    "4",
+    "-6"
+   ],
+   [
+    "Cloud infrastructure (CLOP)",
+    "3",
+    "8",
+    "7",
+    "-1"
+   ],
+   [
+    "Business analysis (BUSA)",
+    "4",
+    "6",
+    "6",
+    "0"
+   ],
+   [
+    "Software development (PROG)",
+    "3",
+    "14",
+    "16",
+    "+2"
+   ]
+  ]
+ },
+ "workforce-planning/headcount-and-attrition-data": {
+  "kind": "table",
+  "columns": [
+   "Business unit",
+   "Headcount",
+   "Hires (YTD)",
+   "Leavers (YTD)",
+   "Attrition %"
+  ],
+  "rows": [
+   [
+    "Technology",
+    "412",
+    "48",
+    "39",
+    "9.5"
+   ],
+   [
+    "Finance",
+    "96",
+    "7",
+    "12",
+    "12.5"
+   ],
+   [
+    "Operations",
+    "530",
+    "62",
+    "71",
+    "13.4"
+   ]
+  ]
+ },
+ "workforce-planning/workforce-dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Total headcount",
+    "value": "1,038"
+   },
+   {
+    "label": "Attrition (12m)",
+    "value": "11.8%"
+   },
+   {
+    "label": "Open roles",
+    "value": "54"
+   },
+   {
+    "label": "Time to hire",
+    "value": "38 days"
+   }
+  ],
+  "note": "Operations attrition above 13% target; technology hiring on plan"
+ },
+ "security-risk-management-audit-and-compliance/risk-register-entries": {
+  "kind": "table",
+  "columns": [
+   "Risk ID",
+   "Risk",
+   "Likelihood",
+   "Impact",
+   "Owner"
+  ],
+  "rows": [
+   [
+    "R-014",
+    "Unpatched VPN appliance",
+    "Medium",
+    "High",
+    "A. Lee"
+   ],
+   [
+    "R-015",
+    "Shared admin credentials",
+    "High",
+    "High",
+    "J. Patel"
+   ],
+   [
+    "R-016",
+    "No offsite backup test",
+    "Low",
+    "Medium",
+    "M. Chen"
+   ]
+  ]
+ },
+ "security-risk-management-audit-and-compliance/control-evidence-pack": {
+  "kind": "table",
+  "columns": [
+   "Control",
+   "Evidence",
+   "Status",
+   "Collected"
+  ],
+  "rows": [
+   [
+    "MFA enforced",
+    "IdP policy screenshot",
+    "Passing",
+    "01 Nov"
+   ],
+   [
+    "Quarterly access review",
+    "Signed review export",
+    "Passing",
+    "15 Oct"
+   ],
+   [
+    "Encrypted laptops",
+    "MDM compliance report",
+    "Failing (2)",
+    "03 Nov"
+   ]
+  ]
+ },
+ "security-risk-management-audit-and-compliance/compliance-gap-assessment-essential-eight-iso-27001": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "Example Co at Essential Eight Maturity Level 1, target Level 2",
+     "ISO 27001 Annex A: 78 of 93 controls implemented"
+    ]
+   },
+   {
+    "heading": "Key gaps",
+    "points": [
+     "Application control not enforced on servers",
+     "Macro settings not restricted for all users"
+    ]
+   },
+   {
+    "heading": "Next steps",
+    "points": [
+     "Remediation plan to Project Atlas steering by Q2"
+    ]
+   }
+  ]
+ },
+ "security-risk-management-audit-and-compliance/security-policy-documents": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Acceptable Use Policy v2.1",
+    "points": [
+     "Applies to all Example Co staff and contractors",
+     "Owner: A. Lee, Head of Security"
+    ]
+   },
+   {
+    "heading": "Requirements",
+    "points": [
+     "Use only approved devices for company data",
+     "Report suspected incidents within 24 hours"
+    ]
+   },
+   {
+    "heading": "Review",
+    "points": [
+     "Annual review; next due 30 June"
+    ]
+   }
+  ]
+ },
+ "security-risk-management-audit-and-compliance/audit-findings-and-remediation-tickets": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Finding",
+   "Severity",
+   "Remediation",
+   "Due"
+  ],
+  "rows": [
+   [
+    "SEC-21",
+    "Stale admin accounts",
+    "High",
+    "Disable and review quarterly",
+    "15 Jan"
+   ],
+   [
+    "SEC-22",
+    "Logs kept 30 days only",
+    "Medium",
+    "Extend retention to 1 year",
+    "31 Jan"
+   ],
+   [
+    "SEC-23",
+    "No DR test evidence",
+    "Medium",
+    "Run and record DR test",
+    "28 Feb"
+   ]
+  ]
+ },
+ "penetration-testing/penetration-test-plan": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Scope",
+    "points": [
+     "Project Atlas web app and Orders API in staging",
+     "Out of scope: third-party payment provider"
+    ]
+   },
+   {
+    "heading": "Approach",
+    "points": [
+     "OWASP WSTG-based, authenticated grey-box testing",
+     "Window: 10-14 March, business hours only"
+    ]
+   },
+   {
+    "heading": "Rules of engagement",
+    "points": [
+     "No DoS; stop and notify A. Lee on critical findings"
+    ]
+   }
+  ]
+ },
+ "penetration-testing/web-application-test-results": {
+  "kind": "table",
+  "columns": [
+   "ID",
+   "Endpoint",
+   "Issue",
+   "Severity",
+   "Status"
+  ],
+  "rows": [
+   [
+    "WA-01",
+    "/login",
+    "No rate limiting on login",
+    "Medium",
+    "Open"
+   ],
+   [
+    "WA-02",
+    "/orders?id=",
+    "IDOR exposes other users' orders",
+    "High",
+    "Open"
+   ],
+   [
+    "WA-03",
+    "/search",
+    "Reflected XSS in q parameter",
+    "High",
+    "Retest"
+   ],
+   [
+    "WA-04",
+    "/profile",
+    "Missing HttpOnly on session cookie",
+    "Low",
+    "Fixed"
+   ]
+  ]
+ },
+ "penetration-testing/vulnerability-findings-with-cve-references": {
+  "kind": "table",
+  "columns": [
+   "Finding",
+   "Component",
+   "CVE",
+   "CVSS",
+   "Fix"
+  ],
+  "rows": [
+   [
+    "Outdated Log4j",
+    "Reporting service",
+    "CVE-2021-44228",
+    "10.0",
+    "Upgrade to 2.17.1"
+   ],
+   [
+    "Vulnerable lodash",
+    "Web frontend",
+    "CVE-2021-23337",
+    "7.2",
+    "Upgrade to 4.17.21"
+   ],
+   [
+    "OpenSSL DoS",
+    "API gateway",
+    "CVE-2022-0778",
+    "7.5",
+    "Patch base image"
+   ]
+  ]
+ },
+ "penetration-testing/penetration-test-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Executive summary",
+    "points": [
+     "Project Atlas: 2 high, 3 medium, 4 low findings",
+     "Overall risk rated Medium-High prior to remediation"
+    ]
+   },
+   {
+    "heading": "Key findings",
+    "points": [
+     "IDOR on order lookup allows cross-account data access",
+     "Reflected XSS in search parameter"
+    ]
+   },
+   {
+    "heading": "Recommendations",
+    "points": [
+     "Enforce object-level authorisation checks",
+     "Retest high findings before go-live"
+    ]
+   }
+  ]
+ },
+ "penetration-testing/remediation-issues": {
+  "kind": "table",
+  "columns": [
+   "Issue",
+   "Title",
+   "Severity",
+   "Assignee"
+  ],
+  "rows": [
+   [
+    "#311",
+    "Fix IDOR on GET /orders/{id}",
+    "High",
+    "A. Lee"
+   ],
+   [
+    "#312",
+    "Encode output in search results",
+    "High",
+    "J. Patel"
+   ],
+   [
+    "#313",
+    "Add login rate limiting",
+    "Medium",
+    "M. Chen"
+   ],
+   [
+    "#314",
+    "Set HttpOnly on session cookie",
+    "Low",
+    "K. Ng"
+   ]
+  ]
+ },
+ "security-architecture/threat-model": {
+  "kind": "flow",
+  "steps": [
+   "User browser",
+   "API gateway",
+   "Auth service",
+   "Orders service",
+   "Orders database",
+   "Payment provider"
+  ]
+ },
+ "security-architecture/security-architecture-document": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Overview",
+    "points": [
+     "Security architecture for Project Atlas web and API tier"
+    ]
+   },
+   {
+    "heading": "Controls",
+    "points": [
+     "SSO via OIDC; MFA for all admin roles",
+     "TLS 1.2+ everywhere; data encrypted at rest with KMS",
+     "WAF in front of API gateway"
+    ]
+   },
+   {
+    "heading": "Residual risks",
+    "points": [
+     "Third-party payment SDK reviewed annually",
+     "Owner: A. Lee, Security Architect"
+    ]
+   }
+  ]
+ },
+ "security-architecture/static-analysis-rule-set": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "rules:\n  - id: atlas-no-hardcoded-secret\n    pattern-regex: (?i)(api_key|secret)\\s*=\\s*['\"][A-Za-z0-9]{16,}\n    message: Hardcoded secret found; use secrets manager\n    languages: [python, javascript]\n    severity: ERROR\n  - id: atlas-sql-string-concat\n    patterns:\n      - pattern: cursor.execute(\"...\" + $X)\n    message: Possible SQL injection; use parameterised query\n    languages: [python]\n    severity: WARNING"
+ },
+ "security-architecture/dependency-risk-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "Snyk scan of 4 Project Atlas repos: 3 critical, 11 high"
+    ]
+   },
+   {
+    "heading": "Top risks",
+    "points": [
+     "lodash 4.17.15 prototype pollution in web app",
+     "jackson-databind deserialisation in orders API"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Upgrade flagged packages in Sprint 15",
+     "Enable Snyk PR checks on all repos"
+    ]
+   }
+  ]
+ },
+ "security-architecture/cloud-security-configuration-review": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Scope",
+    "points": [
+     "Example Co prod AWS account, Project Atlas workloads"
+    ]
+   },
+   {
+    "heading": "Findings",
+    "points": [
+     "2 S3 buckets without block public access",
+     "CloudTrail not enabled in ap-southeast-4",
+     "IAM user with unused access keys over 90 days"
+    ]
+   },
+   {
+    "heading": "Remediation",
+    "points": [
+     "Apply SCP to enforce S3 public access block",
+     "Rotate or remove stale keys (owner: J. Patel)"
+    ]
+   }
+  ]
+ },
+ "incident-management/major-incident-record": {
+  "kind": "table",
+  "columns": [
+   "Field",
+   "Value",
+   "Owner"
+  ],
+  "rows": [
+   [
+    "Number",
+    "INC0045821 (P1)",
+    "Major incident manager"
+   ],
+   [
+    "Short description",
+    "Atlas checkout unavailable",
+    "A. Lee"
+   ],
+   [
+    "State",
+    "In progress - workaround applied",
+    "Service desk"
+   ],
+   [
+    "Impacted CI",
+    "atlas-api-prod",
+    "Platform team"
+   ]
+  ]
+ },
+ "incident-management/on-call-escalation": {
+  "kind": "table",
+  "columns": [
+   "Time",
+   "Action",
+   "Responder",
+   "Status"
+  ],
+  "rows": [
+   [
+    "09:02",
+    "Triggered: Atlas API 5xx > 5%",
+    "A. Lee (L1)",
+    "Acknowledged"
+   ],
+   [
+    "09:17",
+    "Escalated to L2",
+    "J. Patel",
+    "Acknowledged"
+   ],
+   [
+    "09:35",
+    "Major incident declared",
+    "M. Chen (IC)",
+    "Resolved 10:10"
+   ]
+  ]
+ },
+ "incident-management/incident-communications": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Initial notice",
+    "points": [
+     "We are investigating checkout failures in Project Atlas",
+     "Next update in 30 minutes; incident channel #inc-atlas-0312"
+    ]
+   },
+   {
+    "heading": "Status update",
+    "points": [
+     "Cause identified (DB connection limits); fix deploying now"
+    ]
+   },
+   {
+    "heading": "Resolution",
+    "points": [
+     "Service restored 10:10 AEST; PIR to follow within 5 days"
+    ]
+   }
+  ]
+ },
+ "incident-management/log-evidence-summary": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Search scope",
+    "points": [
+     "index=atlas_prod sourcetype=api 08:45-10:15, 3 Dec"
+    ]
+   },
+   {
+    "heading": "Findings",
+    "points": [
+     "4,812 HTTP 500 errors from atlas-api, peak 09:20",
+     "'too many connections' errors begin 2 min after deploy 1.4.2"
+    ]
+   },
+   {
+    "heading": "Conclusion",
+    "points": [
+     "Logs support DB pool exhaustion as root cause"
+    ]
+   }
+  ]
+ },
+ "incident-management/post-incident-review": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "What happened",
+    "points": [
+     "P1 outage of Atlas checkout for 68 minutes",
+     "Detected by alert; customer reports followed 5 min later"
+    ]
+   },
+   {
+    "heading": "Contributing factors",
+    "points": [
+     "Config change not covered by automated tests",
+     "Runbook for DB saturation out of date"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Update runbook (A. Lee, 10 Dec); add canary release stage"
+    ]
+   }
+  ]
+ },
+ "security-leadership-strategy-and-management/security-strategy": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Strategic objectives",
+    "points": [
+     "Reduce critical exposure on internet-facing systems by 50%",
+     "Achieve ISO 27001 certification within 18 months"
+    ]
+   },
+   {
+    "heading": "Priority initiatives",
+    "points": [
+     "Roll out phishing-resistant MFA to all staff",
+     "Establish 24x7 managed detection and response"
+    ]
+   },
+   {
+    "heading": "Governance",
+    "points": [
+     "Quarterly risk review with Example Co audit committee"
+    ]
+   }
+  ]
+ },
+ "security-leadership-strategy-and-management/security-posture-board-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Controls passing",
+    "value": "92%"
+   },
+   {
+    "label": "Critical vulns open",
+    "value": "3"
+   },
+   {
+    "label": "MFA coverage",
+    "value": "98%"
+   },
+   {
+    "label": "Policies acknowledged",
+    "value": "87%"
+   }
+  ],
+  "note": "Two controls failing: offboarding SLA and vendor reviews overdue."
+ },
+ "security-leadership-strategy-and-management/threat-and-vulnerability-briefing": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Top vulnerabilities",
+    "points": [
+     "CVE-2026-1234: critical RCE in web server used by atlas-api",
+     "CVE-2026-2345: high privilege escalation in VPN client"
+    ]
+   },
+   {
+    "heading": "Exposure",
+    "points": [
+     "2 internet-facing Example Co hosts affected"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Patch by Friday; apply WAF rule as interim mitigation"
+    ]
+   }
+  ]
+ },
+ "security-leadership-strategy-and-management/security-policy-set": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Policies in set",
+    "points": [
+     "Information Security, Acceptable Use, Access Control",
+     "Incident Response, Data Classification"
+    ]
+   },
+   {
+    "heading": "Ownership",
+    "points": [
+     "Owner: CISO; reviewed annually by A. Lee"
+    ]
+   },
+   {
+    "heading": "Changes this version",
+    "points": [
+     "Added AI tool usage clause to Acceptable Use"
+    ]
+   }
+  ]
+ },
+ "security-operations/security-alert-triage-notes": {
+  "kind": "table",
+  "columns": [
+   "Alert ID",
+   "Rule",
+   "Host",
+   "Verdict",
+   "Notes"
+  ],
+  "rows": [
+   [
+    "SPL-8812",
+    "Multiple failed logins",
+    "web-atlas-02",
+    "Benign",
+    "Load test by QA team"
+   ],
+   [
+    "SPL-8813",
+    "Rare process: rundll32",
+    "ws-finance-14",
+    "Suspicious",
+    "Escalated to IR"
+   ],
+   [
+    "SPL-8814",
+    "Outbound to known bad IP",
+    "proxy-01",
+    "True positive",
+    "Blocked at firewall"
+   ]
+  ]
+ },
+ "security-operations/endpoint-investigation-summary": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "Suspicious rundll32 activity on ws-finance-14 (user A. Lee)"
+    ]
+   },
+   {
+    "heading": "Findings",
+    "points": [
+     "Malicious macro in invoice attachment spawned process",
+     "No lateral movement observed in 72h window"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Host network-contained; reimage scheduled",
+     "Reset user credentials and block sender domain"
+    ]
+   }
+  ]
+ },
+ "security-operations/security-incident-escalation": {
+  "kind": "table",
+  "columns": [
+   "Incident",
+   "Severity",
+   "Service",
+   "Responder",
+   "Status"
+  ],
+  "rows": [
+   [
+    "INC-551",
+    "SEV-1",
+    "Finance endpoints",
+    "IR on-call: J. Patel",
+    "Acknowledged"
+   ],
+   [
+    "INC-552",
+    "SEV-2",
+    "VPN gateway",
+    "Network: M. Chen",
+    "Triggered"
+   ],
+   [
+    "INC-553",
+    "SEV-3",
+    "Email filtering",
+    "SOC: K. Ng",
+    "Resolved"
+   ]
+  ]
+ },
+ "security-operations/threat-intelligence-summary": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Notable vulnerabilities",
+    "points": [
+     "CVE-2024-3400 PAN-OS command injection, actively exploited",
+     "CVE-2024-21762 FortiOS RCE, CVSS 9.8"
+    ]
+   },
+   {
+    "heading": "Exposure at Example Co",
+    "points": [
+     "No affected PAN-OS versions; 2 FortiGate units in scope"
+    ]
+   },
+   {
+    "heading": "Recommended actions",
+    "points": [
+     "Patch FortiGate units within 48 hours"
+    ]
+   }
+  ]
+ },
+ "security-operations/soc-updates": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Shift handover",
+    "points": [
+     "2 open incidents: INC-551 (SEV-1), INC-552 (SEV-2)",
+     "14 alerts triaged, 1 true positive"
+    ]
+   },
+   {
+    "heading": "Heads-up",
+    "points": [
+     "Phishing wave using invoice lures; please report suspicious mail"
+    ]
+   },
+   {
+    "heading": "Next shift",
+    "points": [
+     "J. Patel to confirm reimage of ws-finance-14"
+    ]
+   }
+  ]
+ },
+ "vulnerability-analysis/vulnerability-triage-report": {
+  "kind": "table",
+  "columns": [
+   "CVE",
+   "Component",
+   "CVSS",
+   "Priority",
+   "Action"
+  ],
+  "rows": [
+   [
+    "CVE-2026-1234",
+    "openssl 3.0.x",
+    "9.8",
+    "P1",
+    "Patch within 48 hrs"
+   ],
+   [
+    "CVE-2026-2345",
+    "log library 2.x",
+    "7.5",
+    "P2",
+    "Patch next sprint"
+   ],
+   [
+    "CVE-2026-3456",
+    "image parser",
+    "4.3",
+    "P4",
+    "Accept, monitor"
+   ]
+  ]
+ },
+ "vulnerability-analysis/dependency-vulnerability-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "Project Atlas: 3 critical, 7 high, 21 medium issues"
+    ]
+   },
+   {
+    "heading": "Critical",
+    "points": [
+     "Prototype pollution in lodash-style util, upgrade",
+     "Deserialisation flaw in XML lib, fix available"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Enable automated fix PRs for all repos"
+    ]
+   }
+  ]
+ },
+ "vulnerability-analysis/code-vulnerability-findings": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "Scan of order-service: 2 high, 5 medium findings"
+    ]
+   },
+   {
+    "heading": "High",
+    "points": [
+     "SQL built by string concat in OrderRepo.java:88",
+     "Hardcoded secret in config/dev.yml"
+    ]
+   },
+   {
+    "heading": "Next steps",
+    "points": [
+     "Fix highs before R2; add rules to CI gate"
+    ]
+   }
+  ]
+ },
+ "vulnerability-analysis/remediation-issues": {
+  "kind": "table",
+  "columns": [
+   "Issue",
+   "Title",
+   "Severity",
+   "Assignee",
+   "Due"
+  ],
+  "rows": [
+   [
+    "#412",
+    "Upgrade openssl to 3.0.15",
+    "Critical",
+    "A. Lee",
+    "14 Mar"
+   ],
+   [
+    "#413",
+    "Parameterise OrderRepo query",
+    "High",
+    "J. Patel",
+    "20 Mar"
+   ],
+   [
+    "#414",
+    "Move secret to vault",
+    "High",
+    "M. Chen",
+    "20 Mar"
+   ]
+  ]
+ },
+ "learning-development-l-d/learning-needs-analysis-sfia": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Scope",
+    "points": [
+     "40 delivery staff mapped to SFIA 9 skills"
+    ]
+   },
+   {
+    "heading": "Key gaps",
+    "points": [
+     "BUAN (business analysis) at Level 4: 6 staff short",
+     "DTAN (data analytics) needed for Project Atlas"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Prioritise BA and data upskilling in H1"
+    ]
+   }
+  ]
+ },
+ "learning-development-l-d/learning-programme-design": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Programme",
+    "points": [
+     "BA Foundations: 6 weeks, blended learning"
+    ]
+   },
+   {
+    "heading": "Outcomes",
+    "points": [
+     "Elicit and document requirements to standard",
+     "Model processes in BPMN"
+    ]
+   },
+   {
+    "heading": "Assessment",
+    "points": [
+     "Capstone using a Project Atlas case study"
+    ]
+   }
+  ]
+ },
+ "learning-development-l-d/course-modules": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Module 1: Requirements elicitation",
+    "points": [
+     "Lessons: interviews, workshops, observation",
+     "Quiz: 10 questions, 80% pass mark"
+    ]
+   },
+   {
+    "heading": "Module 2: Process modelling",
+    "points": [
+     "Hands-on BPMN exercise, 45 minutes"
+    ]
+   }
+  ]
+ },
+ "learning-development-l-d/learning-collateral": {
+  "kind": "wireframe",
+  "components": [
+   "Course banner with programme title",
+   "Module overview cards",
+   "Learning outcomes checklist",
+   "Facilitator profile: A. Lee",
+   "Schedule timeline graphic",
+   "Enrol call-to-action button"
+  ]
+ },
+ "learning-development-l-d/learning-plan": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Learner",
+    "points": [
+     "J. Patel, Business Analyst, target SFIA Level 4"
+    ]
+   },
+   {
+    "heading": "Goals",
+    "points": [
+     "Lead requirements for a Project Atlas workstream",
+     "Complete BA Foundations by June"
+    ]
+   },
+   {
+    "heading": "Support",
+    "points": [
+     "Monthly check-ins with mentor A. Lee"
+    ]
+   }
+  ]
+ },
+ "teaching/lesson-plans": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Lesson",
+    "points": [
+     "Intro to process mapping, 60 min, Week 3"
+    ]
+   },
+   {
+    "heading": "Objectives",
+    "points": [
+     "Learners draw an as-is process with swimlanes",
+     "Learners identify two improvement points"
+    ]
+   },
+   {
+    "heading": "Activities",
+    "points": [
+     "10 min demo, 30 min pair exercise, 20 min review"
+    ]
+   }
+  ]
+ },
+ "teaching/course-content": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Module 2: Requirements",
+    "points": [
+     "2.1 Eliciting needs: interviews and workshops",
+     "2.2 Writing user stories with Given/When/Then"
+    ]
+   },
+   {
+    "heading": "Assessment",
+    "points": [
+     "Quiz of 10 questions; pass mark 70%",
+     "Submit 3 user stories for Project Atlas case"
+    ]
+   }
+  ]
+ },
+ "teaching/teaching-materials": {
+  "kind": "wireframe",
+  "components": [
+   "Title slide: Module 2 Requirements",
+   "Learning objectives with 3 icons",
+   "Diagram: elicitation techniques wheel",
+   "Worked example: user story card",
+   "Activity instructions box",
+   "Summary and next steps slide"
+  ]
+ },
+ "teaching/resource-library": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Structure",
+    "points": [
+     "Folders by module: 01-Intro to 06-Capstone",
+     "Each has slides, handouts and exercises"
+    ]
+   },
+   {
+    "heading": "Highlights",
+    "points": [
+     "Project Atlas case study pack",
+     "Templates: process map, story map, RAID log"
+    ]
+   }
+  ]
+ },
+ "product-management/product-roadmap": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Epics in progress",
+    "value": "7"
+   },
+   {
+    "label": "Q1 items on track",
+    "value": "82%"
+   },
+   {
+    "label": "At risk",
+    "value": "3"
+   },
+   {
+    "label": "Next release",
+    "value": "v2.3"
+   }
+  ],
+  "note": "Now/Next/Later view for Project Atlas; 2 epics moved to Next after capacity review."
+ },
+ "product-management/product-requirements-document-prd": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Problem and goals",
+    "points": [
+     "Example Co customers cannot self-serve invoice disputes",
+     "Goal: reduce dispute call volume by 30% within two quarters"
+    ]
+   },
+   {
+    "heading": "Requirements",
+    "points": [
+     "Customer can raise a dispute against any invoice line",
+     "Dispute status visible in portal with email notifications"
+    ]
+   },
+   {
+    "heading": "Non-goals and success",
+    "points": [
+     "Out of scope: automated refunds in v1",
+     "Success metric: 60% of disputes raised via portal by Q3"
+    ]
+   }
+  ]
+ },
+ "product-management/discovery-board": {
+  "kind": "wireframe",
+  "components": [
+   "Problem statement and target user banner",
+   "Opportunity solution tree",
+   "Assumption map (desirability/viability)",
+   "Interview snapshot sticky notes",
+   "Experiment backlog with owners",
+   "Decisions and next steps lane"
+  ]
+ },
+ "product-management/usage-metrics-review": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Weekly active users",
+    "value": "12.4k"
+   },
+   {
+    "label": "Feature adoption",
+    "value": "38%"
+   },
+   {
+    "label": "Avg session length",
+    "value": "6m 12s"
+   },
+   {
+    "label": "30-day retention",
+    "value": "54%"
+   }
+  ],
+  "note": "Adoption of new dashboard up 9 pts since onboarding tour launch."
+ },
+ "product-management/stakeholder-update": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "This week",
+    "points": [
+     "Project Atlas beta released to 40 pilot users at Example Co",
+     "Dispute flow usability issues fixed (3 of 4)"
+    ]
+   },
+   {
+    "heading": "Next week",
+    "points": [
+     "Finalise pricing tiers with A. Lee and finance"
+    ]
+   },
+   {
+    "heading": "Risks and asks",
+    "points": [
+     "SSO integration slipping 1 week - need security review slot"
+    ]
+   }
+  ]
+ },
+ "service-ownership/service-performance-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Availability",
+    "value": "99.92%"
+   },
+   {
+    "label": "Incidents (P1/P2)",
+    "value": "1 / 3"
+   },
+   {
+    "label": "Mean time to restore",
+    "value": "48 min"
+   },
+   {
+    "label": "SLA met",
+    "value": "Yes"
+   }
+  ],
+  "note": "One P1 from payment provider outage; within monthly SLA"
+ },
+ "service-ownership/service-roadmap": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Now",
+    "points": [
+     "Async order export; reduce checkout latency"
+    ]
+   },
+   {
+    "heading": "Next",
+    "points": [
+     "Saved carts on mobile; SMS order alerts"
+    ]
+   },
+   {
+    "heading": "Later",
+    "points": [
+     "Self-service returns portal",
+     "Partner API for wholesale customers"
+    ]
+   }
+  ]
+ },
+ "service-ownership/change-approvals": {
+  "kind": "table",
+  "columns": [
+   "Change",
+   "Description",
+   "Risk",
+   "Decision",
+   "Approver"
+  ],
+  "rows": [
+   [
+    "CHG0040121",
+    "Add index on orders.order_date",
+    "Low",
+    "Approved",
+    "A. Lee"
+   ],
+   [
+    "CHG0040127",
+    "Upgrade API gateway",
+    "Medium",
+    "Approved with conditions",
+    "A. Lee"
+   ],
+   [
+    "CHG0040133",
+    "Change payment provider endpoint",
+    "High",
+    "Deferred to CAB",
+    "J. Patel"
+   ]
+  ]
+ },
+ "service-ownership/service-usage-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Monthly active users",
+    "value": "38,900"
+   },
+   {
+    "label": "New sign-ups",
+    "value": "2,140"
+   },
+   {
+    "label": "Orders per user",
+    "value": "1.8"
+   },
+   {
+    "label": "Mobile share",
+    "value": "64%"
+   }
+  ],
+  "note": "Mobile now 64% of usage; prioritise mobile saved carts"
+ },
+ "service-ownership/service-review-pack": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Performance",
+    "points": [
+     "Availability 99.92%; one P1 incident",
+     "Checkout p95 latency down to 420 ms"
+    ]
+   },
+   {
+    "heading": "Customers",
+    "points": [
+     "MAU 38,900, up 5%; CSAT 4.4/5"
+    ]
+   },
+   {
+    "heading": "Decisions needed",
+    "points": [
+     "Fund returns portal discovery in Q2"
+    ]
+   }
+  ]
+ },
+ "project-delivery/project-plan-and-schedule": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Task",
+   "Owner",
+   "Start",
+   "Due"
+  ],
+  "rows": [
+   [
+    "ATL-1",
+    "Discovery and requirements",
+    "A. Lee",
+    "03 Feb",
+    "21 Feb"
+   ],
+   [
+    "ATL-2",
+    "Solution design sign-off",
+    "J. Patel",
+    "24 Feb",
+    "07 Mar"
+   ],
+   [
+    "ATL-3",
+    "Build sprint 1-3",
+    "Dev team",
+    "10 Mar",
+    "18 Apr"
+   ],
+   [
+    "ATL-4",
+    "UAT and go-live",
+    "M. Chen",
+    "21 Apr",
+    "09 May"
+   ]
+  ]
+ },
+ "project-delivery/raid-log": {
+  "kind": "table",
+  "columns": [
+   "ID",
+   "Type",
+   "Description",
+   "Owner",
+   "Status"
+  ],
+  "rows": [
+   [
+    "R-01",
+    "Risk",
+    "Vendor API delivery may slip 2 weeks",
+    "A. Lee",
+    "Open"
+   ],
+   [
+    "A-01",
+    "Assumption",
+    "Finance SMEs available 2 days/week",
+    "J. Patel",
+    "Valid"
+   ],
+   [
+    "I-01",
+    "Issue",
+    "Test environment unavailable since Monday",
+    "M. Chen",
+    "In progress"
+   ],
+   [
+    "D-01",
+    "Dependency",
+    "Identity platform upgrade by March",
+    "K. Ng",
+    "Tracking"
+   ]
+  ]
+ },
+ "project-delivery/weekly-status-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Status: Amber",
+    "points": [
+     "Project Atlas on budget; schedule 1 week behind on build"
+    ]
+   },
+   {
+    "heading": "Progress this week",
+    "points": [
+     "Sprint 2 completed, 18 of 21 points delivered",
+     "Design sign-off received from Example Co finance"
+    ]
+   },
+   {
+    "heading": "Risks & asks",
+    "points": [
+     "Test environment outage; need infra support by Wednesday"
+    ]
+   },
+   {
+    "heading": "Next week",
+    "points": [
+     "Start sprint 3; begin UAT planning with M. Chen"
+    ]
+   }
+  ]
+ },
+ "project-delivery/project-closure-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Outcomes",
+    "points": [
+     "Project Atlas delivered order export and reporting to Example Co",
+     "Go-live 12 May, 1 week later than baseline"
+    ]
+   },
+   {
+    "heading": "Benefits",
+    "points": [
+     "Month-end reporting reduced from 3 days to 1 day"
+    ]
+   },
+   {
+    "heading": "Lessons learned",
+    "points": [
+     "Book test environments earlier",
+     "Engage finance SMEs from discovery"
+    ]
+   },
+   {
+    "heading": "Handover",
+    "points": [
+     "Support transferred to service desk; open defects: 4 low"
+    ]
+   }
+  ]
+ },
+ "project-delivery/planning-board": {
+  "kind": "wireframe",
+  "components": [
+   "Header: Project Atlas planning board",
+   "Swimlanes: Now / Next / Later",
+   "Sticky notes: epics with owner tags",
+   "Dependency arrows between epics",
+   "Milestone timeline strip",
+   "Parking lot for open questions"
+  ]
+ },
+ "project-delivery-practice-management/project-delivery-standards-and-templates": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Delivery lifecycle",
+    "points": [
+     "Initiate, Plan, Deliver, Close with stage gates"
+    ]
+   },
+   {
+    "heading": "Mandatory templates",
+    "points": [
+     "Project charter, RAID log, status report, closure report"
+    ]
+   },
+   {
+    "heading": "Tailoring",
+    "points": [
+     "Small projects (<$100k) may combine charter and plan"
+    ]
+   }
+  ]
+ },
+ "project-delivery-practice-management/portfolio-status-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Projects on track",
+    "value": "9/12"
+   },
+   {
+    "label": "Budget spent",
+    "value": "64%"
+   },
+   {
+    "label": "Milestones overdue",
+    "value": "3"
+   },
+   {
+    "label": "Open high risks",
+    "value": "5"
+   }
+  ],
+  "note": "Project Atlas amber: UAT slipped 2 weeks due to defect backlog."
+ },
+ "project-delivery-practice-management/portfolio-review-pack": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Portfolio health",
+    "points": [
+     "9 green, 2 amber, 1 red; red is legacy CRM migration"
+    ]
+   },
+   {
+    "heading": "Decisions sought",
+    "points": [
+     "Re-baseline Project Atlas go-live to 15 Dec",
+     "Approve $120k contingency release"
+    ]
+   },
+   {
+    "heading": "Key risks",
+    "points": [
+     "Vendor resourcing constraint in Q1"
+    ]
+   }
+  ]
+ },
+ "service-introduction/service-readiness-checklist": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Support",
+    "points": [
+     "Service desk trained; knowledge articles published",
+     "Support hours and SLAs agreed"
+    ]
+   },
+   {
+    "heading": "Operations",
+    "points": [
+     "Monitoring alerts route to on-call"
+    ]
+   },
+   {
+    "heading": "Sign-off",
+    "points": [
+     "Service owner A. Lee approves go-live"
+    ]
+   }
+  ]
+ },
+ "service-introduction/operational-acceptance-criteria": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Criterion",
+   "Owner",
+   "Status"
+  ],
+  "rows": [
+   [
+    "OAT-1",
+    "Backups restore within 4 hours",
+    "J. Patel",
+    "Done"
+   ],
+   [
+    "OAT-2",
+    "Alerts raised for error rate > 2%",
+    "M. Chen",
+    "In progress"
+   ],
+   [
+    "OAT-3",
+    "Runbook covers failover",
+    "A. Lee",
+    "To do"
+   ]
+  ]
+ },
+ "service-introduction/change-record": {
+  "kind": "table",
+  "columns": [
+   "Number",
+   "Short description",
+   "Type",
+   "Risk",
+   "State"
+  ],
+  "rows": [
+   [
+    "CHG0041021",
+    "Deploy Project Atlas R2",
+    "Normal",
+    "Moderate",
+    "Scheduled"
+   ],
+   [
+    "CHG0041022",
+    "Rotate API certificates",
+    "Standard",
+    "Low",
+    "Implement"
+   ],
+   [
+    "CHG0041030",
+    "Emergency DB patch",
+    "Emergency",
+    "High",
+    "Review"
+   ]
+  ]
+ },
+ "service-introduction/handover-pack": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Service overview",
+    "points": [
+     "Project Atlas order portal, owner A. Lee"
+    ]
+   },
+   {
+    "heading": "Support model",
+    "points": [
+     "L1 service desk, L2 platform team, L3 vendor"
+    ]
+   },
+   {
+    "heading": "Artefacts",
+    "points": [
+     "Runbooks, architecture, known errors, contacts",
+     "Warranty period of 30 days ends 15 March"
+    ]
+   }
+  ]
+ },
+ "service-introduction/monitoring-readiness-check": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Monitors configured",
+    "value": "42/45"
+   },
+   {
+    "label": "Dashboards live",
+    "value": "6"
+   },
+   {
+    "label": "Synthetic checks passing",
+    "value": "98%"
+   },
+   {
+    "label": "Alert routing tested",
+    "value": "Yes"
+   }
+  ],
+  "note": "Three log-based monitors outstanding before go-live"
+ },
+ "it-service-designer/service-design-package": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Service overview",
+    "points": [
+     "Atlas Order Service for Example Co sales and finance teams",
+     "Hours: 24x7; support 8am-6pm AEST"
+    ]
+   },
+   {
+    "heading": "Service levels",
+    "points": [
+     "Availability 99.9%; P1 response 15 min, resolve 4 h"
+    ]
+   },
+   {
+    "heading": "Operating model",
+    "points": [
+     "Service owner A. Lee; L2 support by platform team",
+     "Request, incident and change processes in ServiceNow"
+    ]
+   }
+  ]
+ },
+ "it-service-designer/service-process-models": {
+  "kind": "flow",
+  "steps": [
+   "Request logged",
+   "Triage and categorise",
+   "Approval required?",
+   "Fulfil request",
+   "Verify with requester",
+   "Close request"
+  ]
+ },
+ "it-service-designer/service-catalogue-entry": {
+  "kind": "table",
+  "columns": [
+   "Field",
+   "Value",
+   "Notes"
+  ],
+  "rows": [
+   [
+    "Item",
+    "Atlas order portal access",
+    "Category: Business apps"
+   ],
+   [
+    "Fulfilment",
+    "2 business days",
+    "Manager approval required"
+   ],
+   [
+    "Cost",
+    "No charge",
+    "Licences from central pool"
+   ],
+   [
+    "Owner",
+    "A. Lee",
+    "Fulfilment group: Atlas L2"
+   ]
+  ]
+ },
+ "it-service-designer/service-design-workshop-board": {
+  "kind": "wireframe",
+  "components": [
+   "Workshop goal and agenda",
+   "Current-state service blueprint",
+   "Pain point sticky notes by stage",
+   "Future-state service journey",
+   "Prioritisation matrix (impact/effort)",
+   "Owners and next steps"
+  ]
+ },
+ "service-desk/ticket-responses": {
+  "kind": "table",
+  "columns": [
+   "Ticket",
+   "Subject",
+   "Response",
+   "Status"
+  ],
+  "rows": [
+   [
+    "#40121",
+    "Cannot access Atlas exports",
+    "Access request raised; ETA 1 day",
+    "Pending"
+   ],
+   [
+    "#40122",
+    "Password reset",
+    "Reset link sent; please verify MFA",
+    "Solved"
+   ],
+   [
+    "#40123",
+    "Laptop slow after update",
+    "Remote session booked 2pm",
+    "Open"
+   ]
+  ]
+ },
+ "service-desk/knowledge-articles": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Article: Request access to Project Atlas",
+    "points": [
+     "Applies to: Example Co finance staff"
+    ]
+   },
+   {
+    "heading": "Steps",
+    "points": [
+     "Open service portal and search 'Atlas access'",
+     "Select role and manager approver, then submit",
+     "Access granted within 1 business day"
+    ]
+   },
+   {
+    "heading": "Troubleshooting",
+    "points": [
+     "If still blocked, clear browser cache and re-login"
+    ]
+   }
+  ]
+ },
+ "service-desk/escalations-to-resolver-groups": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Summary",
+   "Resolver group",
+   "Priority"
+  ],
+  "rows": [
+   [
+    "ESC-91",
+    "Atlas export returns 500 error",
+    "App Support L2",
+    "High"
+   ],
+   [
+    "ESC-92",
+    "VPN drops every 10 minutes",
+    "Network Ops",
+    "Medium"
+   ],
+   [
+    "ESC-93",
+    "Shared mailbox permissions",
+    "M365 Admin",
+    "Low"
+   ]
+  ]
+ },
+ "service-desk/service-desk-updates": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Service status",
+    "points": [
+     "All core services operational",
+     "Atlas exports degraded 09:00-09:40; resolved"
+    ]
+   },
+   {
+    "heading": "Reminders",
+    "points": [
+     "Patch window Saturday 22:00-02:00",
+     "Use the portal for access requests, not email"
+    ]
+   }
+  ]
+ },
+ "service-management-architecture/service-management-architecture-document": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Scope",
+    "points": [
+     "Incident, request, change and problem for Example Co"
+    ]
+   },
+   {
+    "heading": "Architecture",
+    "points": [
+     "Single ServiceNow instance with CMDB as core",
+     "Integrations: monitoring, IdP, HR system"
+    ]
+   },
+   {
+    "heading": "Principles",
+    "points": [
+     "Configure, do not customise; follow ITIL 4"
+    ]
+   }
+  ]
+ },
+ "service-management-architecture/itsm-process-and-tool-diagrams": {
+  "kind": "flow",
+  "steps": [
+   "Event detected",
+   "Incident logged",
+   "Triage and assign",
+   "Resolve and verify",
+   "Problem record if repeat",
+   "Change raised for fix"
+  ]
+ },
+ "service-management-architecture/servicenow-configuration-design": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Incident module",
+    "points": [
+     "Categories: Access, Hardware, Software, Network",
+     "Assignment rules by CI support group"
+    ]
+   },
+   {
+    "heading": "SLAs",
+    "points": [
+     "P1 response 15 min, resolve 4 hrs"
+    ]
+   },
+   {
+    "heading": "Data",
+    "points": [
+     "CMDB classes: Server, Application, Business Service"
+    ]
+   }
+  ]
+ },
+ "service-management-architecture/framework-reference-checks-itil": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "ITIL 4 alignment",
+    "points": [
+     "Change enablement practice matches guidance",
+     "Problem management lacks known error reviews"
+    ]
+   },
+   {
+    "heading": "Recommendations",
+    "points": [
+     "Add monthly known error review, owner A. Lee"
+    ]
+   }
+  ]
+ },
+ "service-operations/operational-health-dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Availability (30d)",
+    "value": "99.94%"
+   },
+   {
+    "label": "Open incidents",
+    "value": "2"
+   },
+   {
+    "label": "Checkout p95",
+    "value": "410 ms"
+   },
+   {
+    "label": "Alerts (24h)",
+    "value": "17"
+   }
+  ],
+  "note": "Checkout latency elevated during evening peak; no SLO breach."
+ },
+ "service-operations/incident-and-change-records": {
+  "kind": "table",
+  "columns": [
+   "Number",
+   "Type",
+   "Short description",
+   "Priority",
+   "State"
+  ],
+  "rows": [
+   [
+    "INC0012345",
+    "Incident",
+    "Atlas checkout returns 500",
+    "P2",
+    "Resolved"
+   ],
+   [
+    "CHG0004567",
+    "Change",
+    "Deploy atlas-api 1.4.2",
+    "Normal",
+    "Implemented"
+   ],
+   [
+    "INC0012350",
+    "Incident",
+    "Invoice email delayed",
+    "P3",
+    "In progress"
+   ]
+  ]
+ },
+ "service-operations/on-call-handover": {
+  "kind": "table",
+  "columns": [
+   "Item",
+   "Status",
+   "Owner",
+   "Notes"
+  ],
+  "rows": [
+   [
+    "INC0012350 invoice email delay",
+    "Monitoring",
+    "A. Lee",
+    "Queue draining, ETA 2h"
+   ],
+   [
+    "Disk alert db-02",
+    "Acknowledged",
+    "M. Chen",
+    "Cleanup scheduled 02:00"
+   ],
+   [
+    "Weekend change freeze",
+    "Active",
+    "R. Singh",
+    "No deploys until Monday"
+   ]
+  ]
+ },
+ "service-operations/error-review": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Top errors (7 days)",
+    "points": [
+     "TypeError: cannot read 'total' of undefined, 1,240 events",
+     "TimeoutError: invoice service, 310 events"
+    ]
+   },
+   {
+    "heading": "Root cause",
+    "points": [
+     "Draft orders without items reached checkout handler"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Add guard in saveDraft; ticket ATL-355 assigned"
+    ]
+   }
+  ]
+ },
+ "service-operations/operations-log": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "12 Dec 2026",
+    "points": [
+     "08:10 Deployed atlas-api 1.4.2, healthy",
+     "14:30 Invoice queue backlog cleared"
+    ]
+   },
+   {
+    "heading": "11 Dec 2026",
+    "points": [
+     "Restarted worker pool after memory alert; no customer impact"
+    ]
+   }
+  ]
+ },
+ "software-engineering/feature-code-and-pull-request": {
+  "kind": "code",
+  "language": "typescript",
+  "code": "// feat(orders): support saving draft orders (#218)\nexport async function saveDraft(req: Request, res: Response) {\n  const { customerId, items } = req.body;\n  if (!items?.length) {\n    return res.status(400).json({ error: \"Cart is empty\" });\n  }\n  const draft = await db.orders.create({\n    data: { customerId, items, status: \"DRAFT\" },\n  });\n  return res.status(201).json({ draftId: draft.id });\n}"
+ },
+ "software-engineering/unit-and-integration-tests": {
+  "kind": "table",
+  "columns": [
+   "Test file",
+   "Test",
+   "Type",
+   "Result"
+  ],
+  "rows": [
+   [
+    "total.test.ts",
+    "sums line items",
+    "Unit",
+    "Passed"
+   ],
+   [
+    "total.test.ts",
+    "applies discount code",
+    "Unit",
+    "Passed"
+   ],
+   [
+    "orders.int.test.ts",
+    "POST /orders persists draft",
+    "Integration",
+    "Failed"
+   ]
+  ]
+ },
+ "software-engineering/static-analysis-results": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Summary",
+    "points": [
+     "Scan of atlas-api main branch: 3 high, 9 medium, 21 low findings"
+    ]
+   },
+   {
+    "heading": "High severity",
+    "points": [
+     "SQL string concatenation in reports/export.ts",
+     "Hard-coded test secret in config/dev.ts"
+    ]
+   },
+   {
+    "heading": "Quality gate",
+    "points": [
+     "Failed: coverage 71% below 80% threshold"
+    ]
+   }
+  ]
+ },
+ "software-engineering/api-specification": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Overview",
+    "points": [
+     "Project Atlas Orders API v1, OpenAPI 3.1, base URL /api/v1"
+    ]
+   },
+   {
+    "heading": "Endpoints",
+    "points": [
+     "POST /orders, GET /orders/{id}, DELETE /orders/{id}"
+    ]
+   },
+   {
+    "heading": "Schemas",
+    "points": [
+     "Order: id, customerId, items[], status, total",
+     "Error: code, message"
+    ]
+   }
+  ]
+ },
+ "software-engineering/browser-tests": {
+  "kind": "table",
+  "columns": [
+   "Spec",
+   "Scenario",
+   "Browser",
+   "Result"
+  ],
+  "rows": [
+   [
+    "cart.spec.ts",
+    "adds item and updates badge",
+    "Chromium",
+    "Passed"
+   ],
+   [
+    "drafts.spec.ts",
+    "resumes saved draft order",
+    "WebKit",
+    "Passed"
+   ],
+   [
+    "a11y.spec.ts",
+    "checkout has no axe violations",
+    "Firefox",
+    "Failed"
+   ]
+  ]
+ },
+ "software-engineering/technical-design-note": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Context",
+    "points": [
+     "Draft orders must persist across sessions for Project Atlas"
+    ]
+   },
+   {
+    "heading": "Design",
+    "points": [
+     "Store drafts in orders table with status DRAFT",
+     "Nightly job purges drafts older than 30 days"
+    ]
+   },
+   {
+    "heading": "Alternatives considered",
+    "points": [
+     "Browser local storage: rejected, not cross-device"
+    ]
+   }
+  ]
+ },
+ "software-engineering-practice-management/engineering-standards": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Code",
+    "points": [
+     "All changes via pull request with 1 reviewer",
+     "Follow language style guides; lint in CI"
+    ]
+   },
+   {
+    "heading": "Quality",
+    "points": [
+     "Minimum 80% unit test coverage on new code",
+     "No critical Sonar issues at merge"
+    ]
+   },
+   {
+    "heading": "Security",
+    "points": [
+     "No secrets in repos; Semgrep runs on every PR"
+    ]
+   }
+  ]
+ },
+ "software-engineering-practice-management/code-quality-report-across-repos": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Repos scanned",
+    "value": "24"
+   },
+   {
+    "label": "Avg coverage",
+    "value": "74%"
+   },
+   {
+    "label": "Critical issues",
+    "value": "5"
+   },
+   {
+    "label": "Repos passing gate",
+    "value": "19"
+   }
+  ],
+  "note": "5 repos failing quality gate; orders-api has most duplication"
+ },
+ "software-engineering-practice-management/secure-coding-rules": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "rules:\n  - id: atlas-no-eval\n    pattern: eval(...)\n    message: Avoid eval; it allows code injection\n    languages: [javascript, typescript]\n    severity: ERROR\n  - id: atlas-insecure-random\n    pattern: Math.random()\n    message: Use crypto.randomUUID() for tokens\n    languages: [javascript]\n    severity: WARNING\n  - id: atlas-requests-no-timeout\n    pattern: requests.get($URL)\n    message: Set a timeout on HTTP calls\n    languages: [python]"
+ },
+ "software-engineering-practice-management/repository-health-review": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Overview",
+    "points": [
+     "24 repos reviewed; 6 have no CODEOWNERS file",
+     "Median PR review time 9 hours"
+    ]
+   },
+   {
+    "heading": "Concerns",
+    "points": [
+     "4 repos with stale dependabot PRs over 60 days",
+     "Branch protection missing on 2 repos"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Enforce protection via org ruleset (owner: A. Lee)"
+    ]
+   }
+  ]
+ },
+ "chief-data-officer/data-strategy": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Vision",
+    "points": [
+     "Trusted, well-governed data driving every Example Co decision"
+    ]
+   },
+   {
+    "heading": "Pillars",
+    "points": [
+     "Data governance and quality",
+     "Modern data platform",
+     "Data literacy for all staff"
+    ]
+   },
+   {
+    "heading": "Year-one outcomes",
+    "points": [
+     "Certified data products for customer and orders domains"
+    ]
+   }
+  ]
+ },
+ "chief-data-officer/data-governance-board-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Assets with owners",
+    "value": "78%"
+   },
+   {
+    "label": "Certified data products",
+    "value": "14"
+   },
+   {
+    "label": "Glossary terms approved",
+    "value": "312"
+   },
+   {
+    "label": "Open quality issues",
+    "value": "23"
+   }
+  ],
+  "note": "Orders domain glossary complete; customer domain lineage still partial."
+ },
+ "chief-data-officer/executive-data-dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Monthly revenue",
+    "value": "$2.4M"
+   },
+   {
+    "label": "Active customers",
+    "value": "18,200"
+   },
+   {
+    "label": "90-day churn",
+    "value": "6.1%"
+   },
+   {
+    "label": "Data freshness",
+    "value": "< 1 hr"
+   }
+  ],
+  "note": "Revenue trending above plan; churn up slightly in new region."
+ },
+ "chief-data-officer/data-platform-investment-paper": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Investment ask",
+    "points": [
+     "$1.2M over 2 years for a unified cloud data platform"
+    ]
+   },
+   {
+    "heading": "Benefits",
+    "points": [
+     "Retire 3 legacy warehouses, saving ~$300k per year",
+     "Self-service analytics for Project Atlas teams"
+    ]
+   },
+   {
+    "heading": "Risks",
+    "points": [
+     "Migration complexity; mitigated by phased domain rollout"
+    ]
+   }
+  ]
+ },
+ "chief-information-officer/it-strategy": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Vision",
+    "points": [
+     "Simplify and modernise Example Co technology by 2029"
+    ]
+   },
+   {
+    "heading": "Strategic pillars",
+    "points": [
+     "Cloud first: 80% workloads in cloud by FY28",
+     "Data and AI enabled decisions; secure by design"
+    ]
+   },
+   {
+    "heading": "Roadmap highlights",
+    "points": [
+     "FY27: Project Atlas go-live; FY28: legacy ERP retirement"
+    ]
+   }
+  ]
+ },
+ "chief-information-officer/it-portfolio-dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Active projects",
+    "value": "24"
+   },
+   {
+    "label": "On track",
+    "value": "71%"
+   },
+   {
+    "label": "Budget spent YTD",
+    "value": "$8.2M"
+   },
+   {
+    "label": "Benefits realised",
+    "value": "$3.1M"
+   }
+  ],
+  "note": "Project Atlas amber due to integration delay; 2 projects red."
+ },
+ "chief-information-officer/cloud-spend-summary": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Monthly spend",
+    "value": "$148k"
+   },
+   {
+    "label": "vs budget",
+    "value": "-4%"
+   },
+   {
+    "label": "Savings plan cover",
+    "value": "62%"
+   },
+   {
+    "label": "Untagged spend",
+    "value": "7%"
+   }
+  ],
+  "note": "EC2 and RDS are 58% of spend; rightsizing could save $12k/month."
+ },
+ "chief-information-officer/risk-and-compliance-posture": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Controls passing",
+    "value": "92%"
+   },
+   {
+    "label": "Open high risks",
+    "value": "3"
+   },
+   {
+    "label": "SOC 2 readiness",
+    "value": "87%"
+   },
+   {
+    "label": "Overdue reviews",
+    "value": "5"
+   }
+  ],
+  "note": "Access review and vendor risk tests failing; owners assigned."
+ },
+ "chief-information-officer/board-paper": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Purpose",
+    "points": [
+     "Seek Board approval for Project Atlas phase 2 funding of $2.4M"
+    ]
+   },
+   {
+    "heading": "Background and benefits",
+    "points": [
+     "Phase 1 delivered on time; 18% faster order processing",
+     "Phase 2 retires legacy system, saving $600k per year"
+    ]
+   },
+   {
+    "heading": "Risks and recommendation",
+    "points": [
+     "Key risk: integration delays; mitigated by vendor SLA",
+     "Recommend: approve funding and phase 2 commencement in Q1"
+    ]
+   }
+  ]
+ },
+ "chief-information-security-officer/security-posture-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Controls passing",
+    "value": "92%"
+   },
+   {
+    "label": "SOC 2 tests failing",
+    "value": "7"
+   },
+   {
+    "label": "Vendors high risk",
+    "value": "3"
+   },
+   {
+    "label": "Policies accepted",
+    "value": "97%"
+   }
+  ],
+  "note": "Failing tests mainly access reviews and offboarding; fix by audit date"
+ },
+ "chief-information-security-officer/threat-landscape-briefing": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Landscape",
+    "points": [
+     "Ransomware groups targeting finance sector via edge devices",
+     "Rise in invoice-themed phishing in region"
+    ]
+   },
+   {
+    "heading": "Exposure",
+    "points": [
+     "2 internet-facing devices with recent critical CVEs"
+    ]
+   },
+   {
+    "heading": "Executive asks",
+    "points": [
+     "Fund accelerated patch program",
+     "Endorse phishing simulation for all staff"
+    ]
+   }
+  ]
+ },
+ "chief-information-security-officer/security-event-trends": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Events ingested (30d)",
+    "value": "1.2B"
+   },
+   {
+    "label": "High alerts",
+    "value": "186"
+   },
+   {
+    "label": "Confirmed incidents",
+    "value": "4"
+   },
+   {
+    "label": "MTTR",
+    "value": "3.2 h"
+   }
+  ],
+  "note": "High alerts down 18% after tuning; phishing remains top incident source"
+ },
+ "chief-information-security-officer/secure-development-posture": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Findings",
+    "points": [
+     "Semgrep scans on 24 repos; 31 open high findings",
+     "Top rules: SQL injection, hardcoded secrets"
+    ]
+   },
+   {
+    "heading": "Trend",
+    "points": [
+     "High findings down 40% since pre-commit scans enabled"
+    ]
+   },
+   {
+    "heading": "Next steps",
+    "points": [
+     "Block merges on new high findings from Q3"
+    ]
+   }
+  ]
+ },
+ "chief-information-security-officer/board-security-paper": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Purpose",
+    "points": [
+     "Update the Board on Example Co cyber risk and posture"
+    ]
+   },
+   {
+    "heading": "Current position",
+    "points": [
+     "Cyber risk rated High; trending to Medium by Q4",
+     "No material incidents this quarter"
+    ]
+   },
+   {
+    "heading": "Board decisions",
+    "points": [
+     "Approve $1.2M uplift for identity and endpoint controls"
+    ]
+   }
+  ]
+ },
+ "chief-technology-officer/technology-strategy": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Vision",
+    "points": [
+     "Example Co runs on a modern, cloud-native platform by 2028"
+    ]
+   },
+   {
+    "heading": "Priorities",
+    "points": [
+     "Consolidate 3 data platforms into one",
+     "Move 70% of workloads to managed services",
+     "Adopt AI assistants in engineering with guardrails"
+    ]
+   },
+   {
+    "heading": "Measures",
+    "points": [
+     "Lead time under 1 day; platform cost down 15%"
+    ]
+   }
+  ]
+ },
+ "chief-technology-officer/engineering-health-review": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Delivery",
+    "points": [
+     "Deployment frequency 18 per week, up 20%",
+     "Change failure rate 9%"
+    ]
+   },
+   {
+    "heading": "Health",
+    "points": [
+     "Median PR review 9 hours; target 4",
+     "2 teams carrying high tech debt"
+    ]
+   },
+   {
+    "heading": "Actions",
+    "points": [
+     "Fund platform team for CI speedups"
+    ]
+   }
+  ]
+ },
+ "chief-technology-officer/platform-health-summary": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Platform availability",
+    "value": "99.94%"
+   },
+   {
+    "label": "P1 incidents (Q4)",
+    "value": "2"
+   },
+   {
+    "label": "Infra cost vs budget",
+    "value": "-4%"
+   },
+   {
+    "label": "Services monitored",
+    "value": "86"
+   }
+  ],
+  "note": "Stable quarter; two P1s tied to third-party payment provider"
+ },
+ "chief-technology-officer/cloud-direction-paper": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Direction",
+    "points": [
+     "Standardise on AWS with landing zone guardrails",
+     "Prefer managed services over self-hosted"
+    ]
+   },
+   {
+    "heading": "Options",
+    "points": [
+     "Lift and shift: fast, higher run cost",
+     "Re-platform: 6 months, 25% lower cost"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "points": [
+     "Re-platform Project Atlas first as pilot"
+    ]
+   }
+  ]
+ },
+ "chief-technology-officer/board-technology-paper": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Purpose",
+    "points": [
+     "Seek board approval for $2.4M platform investment"
+    ]
+   },
+   {
+    "heading": "Key points",
+    "points": [
+     "Reduces outage risk and platform cost by 15%",
+     "Payback in 3 years"
+    ]
+   },
+   {
+    "heading": "Risks",
+    "points": [
+     "Delivery capacity; mitigated by partner support"
+    ]
+   }
+  ]
+ },
+ "infrastructure-engineers/infrastructure-as-code": {
+  "kind": "code",
+  "language": "hcl",
+  "code": "terraform {\n  backend \"s3\" {\n    bucket = \"example-co-tfstate\"\n    key    = \"atlas/prod/terraform.tfstate\"\n    region = \"ap-southeast-2\"\n  }\n}\nresource \"aws_s3_bucket\" \"atlas_assets\" {\n  bucket = \"example-co-atlas-assets\"\n  tags   = { project = \"atlas\" }\n}\n\nresource \"aws_s3_bucket_versioning\" \"assets\" {\n  bucket = aws_s3_bucket.atlas_assets.id\n  versioning_configuration { status = \"Enabled\" }\n}"
+ },
+ "infrastructure-engineers/cloud-resource-configuration": {
+  "kind": "code",
+  "language": "json",
+  "code": "{\n  \"AWSTemplateFormatVersion\": \"2010-09-09\",\n  \"Resources\": {\n    \"AtlasAppSG\": {\n      \"Type\": \"AWS::EC2::SecurityGroup\",\n      \"Properties\": {\n        \"GroupDescription\": \"Allow HTTPS from ALB\",\n        \"SecurityGroupIngress\": [{ \"IpProtocol\": \"tcp\",\n          \"FromPort\": 443, \"ToPort\": 443 }]\n      }\n    }\n  }\n}"
+ },
+ "infrastructure-engineers/cluster-configuration": {
+  "kind": "code",
+  "language": "yaml",
+  "code": "apiVersion: v1\nkind: ResourceQuota\nmetadata:\n  name: atlas-quota\n  namespace: atlas\nspec:\n  hard:\n    requests.cpu: \"8\"\n    requests.memory: 16Gi\n    limits.cpu: \"16\"\n    limits.memory: 32Gi\n    pods: \"40\""
+ },
+ "infrastructure-engineers/edge-configuration": {
+  "kind": "code",
+  "language": "hcl",
+  "code": "resource \"cloudflare_record\" \"atlas\" {\n  zone_id = var.zone_id\n  name    = \"atlas\"\n  value   = \"atlas-alb.example.co\"\n  type    = \"CNAME\"\n  proxied = true\n}\n\nresource \"cloudflare_ruleset\" \"atlas_rate_limit\" {\n  zone_id = var.zone_id\n  name    = \"atlas-login-rate-limit\"\n  kind    = \"zone\"\n  phase   = \"http_ratelimit\"\n}"
+ },
+ "infrastructure-engineers/infrastructure-pull-requests": {
+  "kind": "code",
+  "language": "markdown",
+  "code": "## Increase Atlas prod node group max size\n\n**Ticket:** INFRA-312\n**Change:** eks node group `general` max 6 -> 10\n\n### Why\nPeak load tests hit pod pending state at 6 nodes.\n\n### Plan output\n- ~ module.eks.aws_eks_node_group.general (max_size: 6 -> 10)\n\n### Checklist\n- [x] terraform plan reviewed by A. Lee\n- [ ] Apply in change window CHG0012345"
+ },
+ "infrastructure-operations/infrastructure-health-dashboard": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "CPU utilisation",
+    "value": "63%"
+   },
+   {
+    "label": "Memory used",
+    "value": "71%"
+   },
+   {
+    "label": "Disk alerts",
+    "value": "2"
+   },
+   {
+    "label": "Hosts healthy",
+    "value": "142/145"
+   }
+  ],
+  "note": "Three hosts degraded on db cluster; disk alerts on log volumes"
+ },
+ "infrastructure-operations/infrastructure-incidents-and-changes": {
+  "kind": "table",
+  "columns": [
+   "Record",
+   "Type",
+   "Description",
+   "Priority",
+   "State"
+  ],
+  "rows": [
+   [
+    "INC0012",
+    "Incident",
+    "db-atlas-03 disk 95% full",
+    "P2",
+    "Resolved"
+   ],
+   [
+    "CHG0077",
+    "Change",
+    "Expand log volume to 500 GB",
+    "Medium",
+    "Scheduled"
+   ],
+   [
+    "INC0013",
+    "Incident",
+    "Load balancer health check flapping",
+    "P3",
+    "In progress"
+   ]
+  ]
+ },
+ "infrastructure-operations/on-call-escalation": {
+  "kind": "table",
+  "columns": [
+   "Alert",
+   "Service",
+   "Escalated to",
+   "Ack time",
+   "Status"
+  ],
+  "rows": [
+   [
+    "PD-301",
+    "db-atlas cluster",
+    "DBA on-call: K. Ng",
+    "4 min",
+    "Resolved"
+   ],
+   [
+    "PD-302",
+    "Kubernetes nodes",
+    "Platform: A. Lee",
+    "7 min",
+    "Acknowledged"
+   ],
+   [
+    "PD-303",
+    "Backup jobs",
+    "Infra L2: J. Patel",
+    "12 min",
+    "Triggered"
+   ]
+  ]
+ },
+ "infrastructure-operations/capacity-report": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Current utilisation",
+    "points": [
+     "Compute averaging 63% CPU across prod accounts",
+     "Storage growing 4% per month"
+    ]
+   },
+   {
+    "heading": "Forecast",
+    "points": [
+     "Atlas DB storage reaches 85% in ~5 months"
+    ]
+   },
+   {
+    "heading": "Recommendations",
+    "points": [
+     "Right-size 12 idle VMs to save ~$3.1k/month",
+     "Purchase 1-year savings plan for baseline compute"
+    ]
+   }
+  ]
+ },
+ "infrastructure-platform-management/platform-roadmap": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Now (Q1)",
+    "points": [
+     "Migrate remaining VMs to landing zone"
+    ]
+   },
+   {
+    "heading": "Next (Q2-Q3)",
+    "points": [
+     "Self-service environments via platform portal",
+     "Container platform upgrade to supported version"
+    ]
+   },
+   {
+    "heading": "Later",
+    "points": [
+     "Multi-region active-active for Project Atlas"
+    ]
+   }
+  ]
+ },
+ "infrastructure-platform-management/platform-change-records": {
+  "kind": "table",
+  "columns": [
+   "Number",
+   "Description",
+   "Window",
+   "Risk",
+   "State"
+  ],
+  "rows": [
+   [
+    "CHG0052001",
+    "Kubernetes node pool upgrade",
+    "Sat 22:00-02:00",
+    "Moderate",
+    "Approved"
+   ],
+   [
+    "CHG0052002",
+    "Firewall rule cleanup",
+    "Tue 20:00-21:00",
+    "Low",
+    "Closed"
+   ],
+   [
+    "CHG0052003",
+    "Storage tier migration",
+    "Sun 01:00-05:00",
+    "High",
+    "CAB review"
+   ]
+  ]
+ },
+ "infrastructure-platform-management/platform-cost-and-capacity-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Monthly platform cost",
+    "value": "$92k"
+   },
+   {
+    "label": "CPU utilisation avg",
+    "value": "58%"
+   },
+   {
+    "label": "Storage headroom",
+    "value": "34%"
+   },
+   {
+    "label": "Reserved coverage",
+    "value": "71%"
+   }
+  ],
+  "note": "Storage reaches 80% in ~4 months; plan expansion in Q2"
+ },
+ "infrastructure-platform-management/platform-health-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Availability (30d)",
+    "value": "99.95%"
+   },
+   {
+    "label": "Open P1/P2 alerts",
+    "value": "2"
+   },
+   {
+    "label": "p95 latency",
+    "value": "310 ms"
+   },
+   {
+    "label": "Hosts healthy",
+    "value": "118/120"
+   }
+  ],
+  "note": "Two hosts in maintenance; latency within SLO"
+ },
+ "infrastructure-platform-management/platform-backlog": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Item",
+   "Type",
+   "Priority",
+   "Status"
+  ],
+  "rows": [
+   [
+    "PLAT-77",
+    "Automate cert renewals",
+    "Story",
+    "High",
+    "In progress"
+   ],
+   [
+    "PLAT-78",
+    "Patch base images monthly",
+    "Task",
+    "Medium",
+    "To do"
+   ],
+   [
+    "PLAT-79",
+    "Node autoscaling fails",
+    "Bug",
+    "High",
+    "Blocked"
+   ]
+  ]
+ },
+ "testing/test-strategy": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Scope and approach",
+    "points": [
+     "Risk-based testing of Project Atlas order and invoice flows",
+     "Levels: unit, integration, system, UAT"
+    ]
+   },
+   {
+    "heading": "Environments and data",
+    "points": [
+     "SIT and UAT environments refreshed weekly with masked data"
+    ]
+   },
+   {
+    "heading": "Entry and exit criteria",
+    "points": [
+     "Exit: no open Sev 1/2 defects, 95% of planned tests passed"
+    ]
+   }
+  ]
+ },
+ "testing/test-cases": {
+  "kind": "table",
+  "columns": [
+   "ID",
+   "Title",
+   "Steps",
+   "Expected",
+   "Priority"
+  ],
+  "rows": [
+   [
+    "TC-210",
+    "Submit valid order",
+    "Add item, checkout",
+    "Order ID returned",
+    "High"
+   ],
+   [
+    "TC-211",
+    "Reject empty cart",
+    "Checkout with no items",
+    "Error message shown",
+    "Medium"
+   ],
+   [
+    "TC-212",
+    "Apply discount code",
+    "Enter SAVE10, checkout",
+    "Total reduced by 10%",
+    "Medium"
+   ]
+  ]
+ },
+ "testing/automated-end-to-end-suite": {
+  "kind": "table",
+  "columns": [
+   "Spec",
+   "Test",
+   "Browser",
+   "Result"
+  ],
+  "rows": [
+   [
+    "checkout.spec.ts",
+    "places order as guest",
+    "Chromium",
+    "Passed"
+   ],
+   [
+    "checkout.spec.ts",
+    "rejects expired card",
+    "Firefox",
+    "Passed"
+   ],
+   [
+    "login.spec.ts",
+    "locks after 5 failures",
+    "WebKit",
+    "Failed"
+   ]
+  ]
+ },
+ "testing/api-test-collection": {
+  "kind": "table",
+  "columns": [
+   "Request",
+   "Method",
+   "Assertion",
+   "Result"
+  ],
+  "rows": [
+   [
+    "/api/orders",
+    "POST",
+    "status 201, has orderId",
+    "Pass"
+   ],
+   [
+    "/api/orders/{id}",
+    "GET",
+    "status 200, total > 0",
+    "Pass"
+   ],
+   [
+    "/api/orders/{id}",
+    "DELETE",
+    "status 403 for guest",
+    "Fail"
+   ]
+  ]
+ },
+ "testing/defect-report": {
+  "kind": "table",
+  "columns": [
+   "Key",
+   "Summary",
+   "Severity",
+   "Status",
+   "Assignee"
+  ],
+  "rows": [
+   [
+    "ATL-340",
+    "Invoice total ignores discount",
+    "Sev 2",
+    "Open",
+    "A. Lee"
+   ],
+   [
+    "ATL-341",
+    "Export CSV missing headers",
+    "Sev 3",
+    "In progress",
+    "M. Chen"
+   ],
+   [
+    "ATL-342",
+    "Login spinner never stops",
+    "Sev 1",
+    "Fixed",
+    "R. Singh"
+   ]
+  ]
+ },
+ "testing/test-summary-and-uat-sign-off": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Execution summary",
+    "points": [
+     "412 tests run, 398 passed, 10 failed, 4 blocked"
+    ]
+   },
+   {
+    "heading": "Open defects",
+    "points": [
+     "No Sev 1; two Sev 2 with agreed workarounds"
+    ]
+   },
+   {
+    "heading": "Sign-off",
+    "points": [
+     "UAT accepted by A. Lee, Example Co business owner, on 14 Nov"
+    ]
+   }
+  ]
+ },
+ "testing-practice-management/test-standards-and-templates": {
+  "kind": "bullets",
+  "sections": [
+   {
+    "heading": "Standards",
+    "points": [
+     "Every story has acceptance tests before Done",
+     "Risk-based test plan per release"
+    ]
+   },
+   {
+    "heading": "Templates",
+    "points": [
+     "Test plan, test case, defect report, exit report",
+     "Stored in Confluence QA space"
+    ]
+   }
+  ]
+ },
+ "testing-practice-management/test-coverage-report": {
+  "kind": "kpis",
+  "tiles": [
+   {
+    "label": "Stories with tests",
+    "value": "86%"
+   },
+   {
+    "label": "Tests passed",
+    "value": "92%"
+   },
+   {
+    "label": "Open defects",
+    "value": "14"
+   },
+   {
+    "label": "Automated tests",
+    "value": "61%"
+   }
+  ],
+  "note": "Sprint 15 coverage below 90% target; 4 stories lack tests"
+ },
+ "testing-practice-management/test-automation-framework-standards": {
+  "kind": "code",
+  "language": "typescript",
+  "code": "// tests/checkout.spec.ts - Project Atlas standard pattern\nimport { test, expect } from '@playwright/test';\nimport { CheckoutPage } from '../pages/checkout.page';\n\ntest.describe('Checkout', () => {\n  test('customer can place an order', async ({ page }) => {\n    const checkout = new CheckoutPage(page);\n    await checkout.goto();\n    await checkout.addItem('SKU-1001', 2);\n    await checkout.pay('4111111111111111');\n    await expect(checkout.confirmation)\n      .toContainText('Order confirmed');\n  });\n});"
+ }
+}

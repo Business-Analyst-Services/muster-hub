@@ -1,0 +1,2771 @@
+[
+ {
+  "id": "application-development",
+  "roleFamily": "Application Platform",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "APPM",
+   "ASUP",
+   "PROG"
+  ],
+  "repoTools": [
+   "GitHub",
+   "Sentry",
+   "Datadog",
+   "ServiceNow",
+   "Context7",
+   "Playwright"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "Context7",
+   "Playwright",
+   "Sentry",
+   "SonarQube",
+   "Postman",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "SonarQube",
+   "Postman",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Datadog",
+   "ServiceNow"
+  ],
+  "ppnExtras": [
+   "Vercel",
+   "Neon",
+   "Clerk",
+   "Resend"
+  ],
+  "why": "Writes and tests code: repo, current library docs, browser tests, error data, code quality, API tests, and Jira to trace work to requirements."
+ },
+ {
+  "id": "data-architecture",
+  "roleFamily": "Architecture",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "ARCH",
+   "STPL",
+   "DTAN",
+   "NTDS"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Miro",
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Cloudflare",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Lucid",
+   "PostgreSQL (read-only)",
+   "dbt",
+   "Atlan",
+   "Snowflake",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Lucid",
+   "PostgreSQL (read-only)",
+   "dbt",
+   "Atlan",
+   "Snowflake"
+  ],
+  "notRecommended": [
+   "Miro",
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Cloudflare"
+  ],
+  "ppnExtras": [
+   "Neon"
+  ],
+  "why": "Designs data models and flows: needs database, modelling, lineage and catalogue tools. Cloud infrastructure tools belong to other architects."
+ },
+ {
+  "id": "solution-architecture",
+  "roleFamily": "Architecture",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "ARCH",
+   "STPL",
+   "DTAN",
+   "NTDS"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Miro",
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Cloudflare",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Lucid",
+   "GitHub",
+   "AWS",
+   "Azure",
+   "Fetch",
+   "Context7"
+  ],
+  "missingFromRepo": [
+   "Lucid",
+   "GitHub",
+   "Context7"
+  ],
+  "notRecommended": [
+   "Miro",
+   "Terraform",
+   "Cloudflare"
+  ],
+  "ppnExtras": [
+   "Vercel",
+   "Neon",
+   "Clerk"
+  ],
+  "why": "Turns requirements into a design: diagrams, existing code, cloud options and current vendor docs."
+ },
+ {
+  "id": "business-analysis",
+  "roleFamily": "Business Analysis",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "REQM",
+   "BUAN",
+   "BPRE",
+   "BSMO"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Miro",
+   "Figma",
+   "Notion",
+   "Microsoft 365",
+   "PostgreSQL (read-only)"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Miro",
+   "Figma",
+   "Lucid",
+   "Microsoft 365",
+   "PostgreSQL (read-only)"
+  ],
+  "missingFromRepo": [
+   "Lucid"
+  ],
+  "notRecommended": [
+   "Notion"
+  ],
+  "ppnExtras": [
+   "Neon"
+  ],
+  "why": "Requirements in Jira and Confluence, workshops on Miro, designs in Figma, process models in Lucid, read-only data checks. Notion is an alternative to Confluence, not an addition."
+ },
+ {
+  "id": "devops-automation-engineer",
+  "roleFamily": "DevOps",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "DEPL",
+   "ITOP",
+   "SCAD"
+  ],
+  "repoTools": [
+   "GitHub",
+   "GitLab",
+   "Terraform",
+   "Kubernetes",
+   "AWS",
+   "Datadog",
+   "Grafana",
+   "PagerDuty"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "Terraform",
+   "Kubernetes",
+   "AWS",
+   "Datadog",
+   "SonarQube",
+   "Snyk"
+  ],
+  "missingFromRepo": [
+   "SonarQube",
+   "Snyk"
+  ],
+  "notRecommended": [
+   "GitLab",
+   "Grafana",
+   "PagerDuty"
+  ],
+  "ppnExtras": [
+   "Vercel",
+   "Neon"
+  ],
+  "why": "Builds CI/CD and infrastructure as code, with quality and dependency scanning in the pipeline. GitLab is an alternative to GitHub."
+ },
+ {
+  "id": "user-experience",
+  "roleFamily": "Experience Design",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "HCEV",
+   "UNAN",
+   "USEV",
+   "ACIN",
+   "INCA"
+  ],
+  "repoTools": [
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Notion",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Google Analytics"
+  ],
+  "missingFromRepo": [
+   "Google Analytics"
+  ],
+  "notRecommended": [
+   "Notion",
+   "Canva"
+  ],
+  "ppnExtras": [],
+  "why": "Designs and tests the candidate capability screens, the main design challenge in PPN."
+ },
+ {
+  "id": "security-risk-management-audit-and-compliance",
+  "roleFamily": "Information & Cyber Security",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "SCTY",
+   "VUAS",
+   "PENT",
+   "AUDT",
+   "SCAD"
+  ],
+  "repoTools": [
+   "Semgrep",
+   "Snyk",
+   "Splunk",
+   "CrowdStrike",
+   "CVE/NVD",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "recommendedTools": [
+   "Vanta",
+   "Jira + Confluence",
+   "Microsoft 365",
+   "GitHub",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Vanta",
+   "Jira + Confluence",
+   "Microsoft 365",
+   "Fetch"
+  ],
+  "notRecommended": [
+   "Semgrep",
+   "Snyk",
+   "Splunk",
+   "CrowdStrike",
+   "CVE/NVD",
+   "Burp Suite"
+  ],
+  "ppnExtras": [
+   "Clerk"
+  ],
+  "why": "Risk registers, control evidence and policy. A compliance platform (Vanta) is the core gap; Burp, CrowdStrike and Splunk are testing and operations tools."
+ },
+ {
+  "id": "product-management",
+  "roleFamily": "Product Management",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "PROD",
+   "BENM",
+   "SORT"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Linear",
+   "Figma",
+   "Google Analytics",
+   "HubSpot",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Figma",
+   "Google Analytics",
+   "Miro",
+   "Slack"
+  ],
+  "missingFromRepo": [
+   "Miro",
+   "Slack"
+  ],
+  "notRecommended": [
+   "Linear",
+   "HubSpot",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Roadmap, discovery and usage data. HubSpot and Linear are alternatives or marketing tools."
+ },
+ {
+  "id": "project-delivery",
+  "roleFamily": "Project Delivery",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "PRMG",
+   "PGMG",
+   "RLMT"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Azure DevOps",
+   "Microsoft 365",
+   "Slack",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Microsoft 365",
+   "Slack",
+   "Miro"
+  ],
+  "missingFromRepo": [
+   "Miro"
+  ],
+  "notRecommended": [
+   "Azure DevOps",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Plans, RAID logs and status in Jira and Confluence. Azure DevOps and Notion are alternatives."
+ },
+ {
+  "id": "testing",
+  "roleFamily": "Testing",
+  "ppnPriority": "High",
+  "sfiaSkills": [
+   "TEST",
+   "BPTS"
+  ],
+  "repoTools": [
+   "Playwright",
+   "GitHub",
+   "Jira + Confluence",
+   "Azure DevOps",
+   "Sentry"
+  ],
+  "recommendedTools": [
+   "Playwright",
+   "GitHub",
+   "Jira + Confluence",
+   "Sentry",
+   "Postman",
+   "SonarQube"
+  ],
+  "missingFromRepo": [
+   "Postman",
+   "SonarQube"
+  ],
+  "notRecommended": [
+   "Azure DevOps"
+  ],
+  "ppnExtras": [
+   "Neon",
+   "Vercel"
+  ],
+  "why": "End-to-end, API and acceptance testing, with Neon branches and Vercel previews as test environments for PPN."
+ },
+ {
+  "id": "agile-product-management",
+  "roleFamily": "Agile Delivery",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "DEMG",
+   "PROF",
+   "ORDI"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Linear",
+   "Azure DevOps",
+   "Miro",
+   "Slack",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Miro",
+   "Figma",
+   "Google Analytics",
+   "Slack"
+  ],
+  "missingFromRepo": [
+   "Figma",
+   "Google Analytics"
+  ],
+  "notRecommended": [
+   "Linear",
+   "Azure DevOps",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Backlog in Jira, discovery on Miro, designs in Figma, usage data from analytics."
+ },
+ {
+  "id": "delivery-management",
+  "roleFamily": "Agile Delivery",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "DEMG",
+   "PROF",
+   "ORDI"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Linear",
+   "Azure DevOps",
+   "Miro",
+   "Slack",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Microsoft 365",
+   "Slack",
+   "GitHub"
+  ],
+  "missingFromRepo": [
+   "Microsoft 365",
+   "GitHub"
+  ],
+  "notRecommended": [
+   "Linear",
+   "Azure DevOps",
+   "Miro",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Tracks delivery flow: Jira for work, GitHub for pull request and release flow, Teams or Slack for status."
+ },
+ {
+  "id": "technical-architecture",
+  "roleFamily": "Architecture",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "ARCH",
+   "STPL",
+   "DTAN",
+   "NTDS"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Miro",
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Cloudflare",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Lucid",
+   "GitHub",
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Kubernetes",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Lucid",
+   "GitHub",
+   "Kubernetes"
+  ],
+  "notRecommended": [
+   "Miro",
+   "Cloudflare"
+  ],
+  "ppnExtras": [
+   "Vercel",
+   "Neon"
+  ],
+  "why": "Technical platform design, infrastructure as code and container platforms."
+ },
+ {
+  "id": "change-management",
+  "roleFamily": "Change Management",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "CIPM",
+   "OCDV"
+  ],
+  "repoTools": [
+   "Microsoft 365",
+   "Slack",
+   "Miro",
+   "Notion",
+   "SFIA (build)"
+  ],
+  "recommendedTools": [
+   "Microsoft 365",
+   "Slack",
+   "Miro",
+   "Jira + Confluence",
+   "Canva"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence",
+   "Canva"
+  ],
+  "notRecommended": [
+   "Notion",
+   "SFIA (build)"
+  ],
+  "ppnExtras": [],
+  "why": "Stakeholder comms and change plans. Canva for change collateral. SFIA tooling is not needed for this role."
+ },
+ {
+  "id": "data-analytics",
+  "roleFamily": "Data & Analytics",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "DATM",
+   "DTAN",
+   "DBDS",
+   "DENG",
+   "MLNG",
+   "BINT"
+  ],
+  "repoTools": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "PostgreSQL (read-only)",
+   "Snowflake",
+   "dbt",
+   "Tableau",
+   "Jupyter",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Tableau",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Databricks",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "ppnExtras": [
+   "Neon"
+  ],
+  "why": "Queries, models and dashboards. Hugging Face and Grafana are for ML and ops monitoring, not analysis."
+ },
+ {
+  "id": "data-governance",
+  "roleFamily": "Data & Analytics",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "DATM",
+   "DTAN",
+   "DBDS",
+   "DENG",
+   "MLNG",
+   "BINT"
+  ],
+  "repoTools": [
+   "dbt",
+   "Snowflake",
+   "Databricks",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "Atlan",
+   "dbt",
+   "Snowflake",
+   "Jira + Confluence",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Atlan",
+   "Jira + Confluence",
+   "Fetch"
+  ],
+  "notRecommended": [
+   "Databricks",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "ppnExtras": [
+   "Neon"
+  ],
+  "why": "Data catalogue, lineage and policy. A catalogue tool (Atlan) is the core gap in the repo."
+ },
+ {
+  "id": "platform-engineer",
+  "roleFamily": "DevOps",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "DEPL",
+   "ITOP",
+   "SCAD"
+  ],
+  "repoTools": [
+   "GitHub",
+   "GitLab",
+   "Terraform",
+   "Kubernetes",
+   "AWS",
+   "Datadog",
+   "Grafana",
+   "PagerDuty"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "Terraform",
+   "Kubernetes",
+   "AWS",
+   "Azure",
+   "Cloudflare",
+   "Datadog"
+  ],
+  "missingFromRepo": [
+   "Azure",
+   "Cloudflare"
+  ],
+  "notRecommended": [
+   "GitLab",
+   "Grafana",
+   "PagerDuty"
+  ],
+  "ppnExtras": [
+   "Vercel",
+   "Neon"
+  ],
+  "why": "Builds the internal platform: infrastructure, networking edge and observability."
+ },
+ {
+  "id": "site-reliability-engineer-sre",
+  "roleFamily": "DevOps",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "DEPL",
+   "ITOP",
+   "SCAD"
+  ],
+  "repoTools": [
+   "PagerDuty",
+   "Datadog",
+   "Sentry",
+   "GitHub",
+   "GitLab",
+   "Terraform",
+   "Kubernetes",
+   "AWS",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "PagerDuty",
+   "Datadog",
+   "Sentry",
+   "Grafana",
+   "GitHub",
+   "AWS"
+  ],
+  "missingFromRepo": [],
+  "notRecommended": [
+   "GitLab",
+   "Terraform",
+   "Kubernetes"
+  ],
+  "ppnExtras": [
+   "Vercel",
+   "Neon"
+  ],
+  "why": "Reliability: on-call, monitoring, error budgets and fixes."
+ },
+ {
+  "id": "digital-marketing",
+  "roleFamily": "Digital Product Development, Sales & Marketing",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "DIGM",
+   "SALE",
+   "BIDM"
+  ],
+  "repoTools": [
+   "Google Analytics",
+   "HubSpot",
+   "Canva",
+   "Salesforce",
+   "Google Drive"
+  ],
+  "recommendedTools": [
+   "Google Analytics",
+   "HubSpot",
+   "Canva",
+   "Figma"
+  ],
+  "missingFromRepo": [
+   "Figma"
+  ],
+  "notRecommended": [
+   "Salesforce",
+   "Google Drive"
+  ],
+  "ppnExtras": [],
+  "why": "Campaigns, analytics and creative. Relevant to PPN funnels (F10a, F10b)."
+ },
+ {
+  "id": "accessibility",
+  "roleFamily": "Experience Design",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "HCEV",
+   "UNAN",
+   "USEV",
+   "ACIN",
+   "INCA"
+  ],
+  "repoTools": [
+   "Playwright",
+   "Figma",
+   "Miro",
+   "Notion",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "Playwright",
+   "Figma",
+   "Jira + Confluence",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence",
+   "Fetch"
+  ],
+  "notRecommended": [
+   "Miro",
+   "Notion",
+   "Canva"
+  ],
+  "ppnExtras": [],
+  "why": "Automated checks with Playwright, design review in Figma, standards (WCAG) via Fetch. Notion and Canva are not needed."
+ },
+ {
+  "id": "interaction-design",
+  "roleFamily": "Experience Design",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "HCEV",
+   "UNAN",
+   "USEV",
+   "ACIN",
+   "INCA"
+  ],
+  "repoTools": [
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Notion",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "Figma",
+   "Miro",
+   "Playwright"
+  ],
+  "missingFromRepo": [],
+  "notRecommended": [
+   "Notion",
+   "Canva"
+  ],
+  "ppnExtras": [],
+  "why": "Flows and prototypes, checked in a real browser."
+ },
+ {
+  "id": "technical-writing",
+  "roleFamily": "Experience Design",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "HCEV",
+   "UNAN",
+   "USEV",
+   "ACIN",
+   "INCA"
+  ],
+  "repoTools": [
+   "GitHub",
+   "Notion",
+   "Jira + Confluence",
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "Jira + Confluence",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Fetch"
+  ],
+  "notRecommended": [
+   "Notion",
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Canva"
+  ],
+  "ppnExtras": [],
+  "why": "Release notes, help pages and guides from code and Confluence. Notion is an alternative to Confluence."
+ },
+ {
+  "id": "user-research",
+  "roleFamily": "Experience Design",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "HCEV",
+   "UNAN",
+   "USEV",
+   "ACIN",
+   "INCA"
+  ],
+  "repoTools": [
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Notion",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "Miro",
+   "Figma",
+   "Jira + Confluence",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence",
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "Playwright",
+   "Notion",
+   "Canva"
+  ],
+  "ppnExtras": [],
+  "why": "Plans and synthesises research; recordings in Teams. A research repository tool would help but none is verified here."
+ },
+ {
+  "id": "penetration-testing",
+  "roleFamily": "Information & Cyber Security",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "SCTY",
+   "VUAS",
+   "PENT",
+   "AUDT",
+   "SCAD"
+  ],
+  "repoTools": [
+   "Burp Suite",
+   "CVE/NVD",
+   "Semgrep",
+   "Snyk",
+   "Splunk",
+   "CrowdStrike",
+   "GitHub"
+  ],
+  "recommendedTools": [
+   "Burp Suite",
+   "CVE/NVD",
+   "GitHub",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Fetch"
+  ],
+  "notRecommended": [
+   "Semgrep",
+   "Snyk",
+   "Splunk",
+   "CrowdStrike"
+  ],
+  "ppnExtras": [],
+  "why": "Tests web apps before go-live. Needs a running system."
+ },
+ {
+  "id": "security-architecture",
+  "roleFamily": "Information & Cyber Security",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "SCTY",
+   "VUAS",
+   "PENT",
+   "AUDT",
+   "SCAD"
+  ],
+  "repoTools": [
+   "Semgrep",
+   "Snyk",
+   "Splunk",
+   "CrowdStrike",
+   "CVE/NVD",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "recommendedTools": [
+   "Semgrep",
+   "Snyk",
+   "CVE/NVD",
+   "GitHub",
+   "Jira + Confluence",
+   "Lucid",
+   "AWS",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence",
+   "Lucid",
+   "AWS",
+   "Fetch"
+  ],
+  "notRecommended": [
+   "Splunk",
+   "CrowdStrike",
+   "Burp Suite"
+  ],
+  "ppnExtras": [
+   "Clerk"
+  ],
+  "why": "Threat models and security design. Splunk and CrowdStrike are operations tools."
+ },
+ {
+  "id": "service-introduction",
+  "roleFamily": "Service Management",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "SLMO",
+   "ITOP",
+   "SEEN",
+   "USUP"
+  ],
+  "repoTools": [
+   "ServiceNow",
+   "Zendesk",
+   "PagerDuty",
+   "Jira + Confluence",
+   "Datadog"
+  ],
+  "recommendedTools": [
+   "ServiceNow",
+   "Jira + Confluence",
+   "GitHub",
+   "Datadog",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "GitHub",
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "Zendesk",
+   "PagerDuty"
+  ],
+  "ppnExtras": [
+   "Vercel"
+  ],
+  "why": "Moves a new service into live use: readiness checks, handover and change records."
+ },
+ {
+  "id": "software-engineering",
+  "roleFamily": "Software Engineering",
+  "ppnPriority": "Medium",
+  "sfiaSkills": [
+   "PROG",
+   "SWDN",
+   "SINT"
+  ],
+  "repoTools": [
+   "GitHub",
+   "GitLab",
+   "Context7",
+   "Sentry",
+   "Playwright",
+   "Semgrep",
+   "Git"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "Context7",
+   "Sentry",
+   "Playwright",
+   "Semgrep",
+   "SonarQube",
+   "Postman",
+   "Git"
+  ],
+  "missingFromRepo": [
+   "SonarQube",
+   "Postman"
+  ],
+  "notRecommended": [
+   "GitLab"
+  ],
+  "ppnExtras": [
+   "Vercel",
+   "Neon"
+  ],
+  "why": "Same core toolset as application development. GitLab is an alternative to GitHub."
+ },
+ {
+  "id": "agile-change-agents",
+  "roleFamily": "Agile Delivery",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "DEMG",
+   "PROF",
+   "ORDI"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Linear",
+   "Azure DevOps",
+   "Miro",
+   "Slack",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Miro",
+   "Slack",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "Linear",
+   "Azure DevOps",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Runs ceremonies and boards. Connect one tracker the client uses; Linear and Azure DevOps are alternatives, not additions."
+ },
+ {
+  "id": "application-platform-management",
+  "roleFamily": "Application Platform",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "APPM",
+   "ASUP",
+   "PROG"
+  ],
+  "repoTools": [
+   "GitHub",
+   "Sentry",
+   "Datadog",
+   "ServiceNow",
+   "Context7",
+   "Playwright"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "Sentry",
+   "Datadog",
+   "ServiceNow",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Context7",
+   "Playwright"
+  ],
+  "ppnExtras": [
+   "Vercel"
+  ],
+  "why": "Manages running applications: releases, errors, monitoring and change records."
+ },
+ {
+  "id": "application-support",
+  "roleFamily": "Application Platform",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "APPM",
+   "ASUP",
+   "PROG"
+  ],
+  "repoTools": [
+   "GitHub",
+   "Sentry",
+   "Datadog",
+   "ServiceNow",
+   "Context7",
+   "Playwright"
+  ],
+  "recommendedTools": [
+   "Sentry",
+   "ServiceNow",
+   "Zendesk",
+   "Datadog",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Zendesk",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "GitHub",
+   "Context7",
+   "Playwright"
+  ],
+  "ppnExtras": [
+   "Vercel"
+  ],
+  "why": "Diagnoses live issues from errors, tickets and monitoring. Does not need coding or browser-test tools."
+ },
+ {
+  "id": "architecture-practice-management",
+  "roleFamily": "Architecture",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "ARCH",
+   "STPL",
+   "DTAN",
+   "NTDS"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Miro",
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Cloudflare",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Lucid",
+   "Miro",
+   "Microsoft 365",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Lucid",
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Cloudflare"
+  ],
+  "ppnExtras": [],
+  "why": "Runs the architecture practice: standards in Confluence, models in Lucid, reviews on Miro."
+ },
+ {
+  "id": "enterprise-architecture",
+  "roleFamily": "Architecture",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "ARCH",
+   "STPL",
+   "DTAN",
+   "NTDS"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Miro",
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Cloudflare",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Lucid",
+   "Miro",
+   "Microsoft 365",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Lucid",
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Cloudflare"
+  ],
+  "ppnExtras": [],
+  "why": "Capability maps, roadmaps and standards. Terraform and Cloudflare are infrastructure tools it should not need."
+ },
+ {
+  "id": "network-architecture",
+  "roleFamily": "Architecture",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "ARCH",
+   "STPL",
+   "DTAN",
+   "NTDS"
+  ],
+  "repoTools": [
+   "Cloudflare",
+   "Azure",
+   "AWS",
+   "Jira + Confluence",
+   "Miro",
+   "Terraform",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "Cloudflare",
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Lucid",
+   "Jira + Confluence",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Lucid"
+  ],
+  "notRecommended": [
+   "Miro"
+  ],
+  "ppnExtras": [],
+  "why": "Network design across cloud providers, documented as diagrams."
+ },
+ {
+  "id": "business-analysis-practice-management",
+  "roleFamily": "Business Analysis",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "REQM",
+   "BUAN",
+   "BPRE",
+   "BSMO"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Miro",
+   "Figma",
+   "Notion",
+   "Microsoft 365",
+   "PostgreSQL (read-only)"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Microsoft 365",
+   "Miro",
+   "SFIA (build)"
+  ],
+  "missingFromRepo": [
+   "SFIA (build)"
+  ],
+  "notRecommended": [
+   "Figma",
+   "Notion",
+   "PostgreSQL (read-only)"
+  ],
+  "ppnExtras": [],
+  "why": "Runs the BA practice: templates and standards in Confluence, skills framework for capability development."
+ },
+ {
+  "id": "data-engineering",
+  "roleFamily": "Data & Analytics",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "DATM",
+   "DTAN",
+   "DBDS",
+   "DENG",
+   "MLNG",
+   "BINT"
+  ],
+  "repoTools": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "dbt",
+   "Snowflake",
+   "Databricks",
+   "PostgreSQL (read-only)",
+   "GitHub",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "GitHub",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "ppnExtras": [
+   "Neon"
+  ],
+  "why": "Builds pipelines: transformation, warehouse, version control."
+ },
+ {
+  "id": "data-operations",
+  "roleFamily": "Data & Analytics",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "DATM",
+   "DTAN",
+   "DBDS",
+   "DENG",
+   "MLNG",
+   "BINT"
+  ],
+  "repoTools": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "Snowflake",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Datadog",
+   "Grafana",
+   "PagerDuty",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Datadog",
+   "PagerDuty",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Databricks",
+   "Jupyter",
+   "Hugging Face"
+  ],
+  "ppnExtras": [],
+  "why": "Keeps data platforms running: monitoring, alerting and incident routing."
+ },
+ {
+  "id": "data-science",
+  "roleFamily": "Data & Analytics",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "DATM",
+   "DTAN",
+   "DBDS",
+   "DENG",
+   "MLNG",
+   "BINT"
+  ],
+  "repoTools": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "Jupyter",
+   "Hugging Face",
+   "Snowflake",
+   "Databricks",
+   "PostgreSQL (read-only)",
+   "GitHub"
+  ],
+  "missingFromRepo": [
+   "GitHub"
+  ],
+  "notRecommended": [
+   "dbt",
+   "Grafana"
+  ],
+  "ppnExtras": [],
+  "why": "Analysis and modelling in notebooks against warehouse data."
+ },
+ {
+  "id": "machine-learning-engineering",
+  "roleFamily": "Data & Analytics",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "DATM",
+   "DTAN",
+   "DBDS",
+   "DENG",
+   "MLNG",
+   "BINT"
+  ],
+  "repoTools": [
+   "Hugging Face",
+   "Databricks",
+   "AWS",
+   "Snowflake",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "Hugging Face",
+   "Databricks",
+   "AWS",
+   "GitHub",
+   "Jupyter",
+   "Datadog"
+  ],
+  "missingFromRepo": [
+   "GitHub",
+   "Datadog"
+  ],
+  "notRecommended": [
+   "Snowflake",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Grafana"
+  ],
+  "ppnExtras": [],
+  "why": "Trains, deploys and monitors models."
+ },
+ {
+  "id": "performance-analysis",
+  "roleFamily": "Data & Analytics",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "DATM",
+   "DTAN",
+   "DBDS",
+   "DENG",
+   "MLNG",
+   "BINT"
+  ],
+  "repoTools": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "Tableau",
+   "Snowflake",
+   "Google Analytics",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Tableau",
+   "Google Analytics",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Databricks",
+   "dbt",
+   "PostgreSQL (read-only)",
+   "Jupyter",
+   "Hugging Face",
+   "Grafana"
+  ],
+  "ppnExtras": [],
+  "why": "Measures business and service performance from dashboards and analytics."
+ },
+ {
+  "id": "devops-practice-management",
+  "roleFamily": "DevOps",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "DEPL",
+   "ITOP",
+   "SCAD"
+  ],
+  "repoTools": [
+   "GitHub",
+   "GitLab",
+   "Terraform",
+   "Kubernetes",
+   "AWS",
+   "Datadog",
+   "Grafana",
+   "PagerDuty"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "Jira + Confluence",
+   "Datadog",
+   "Grafana"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "GitLab",
+   "Terraform",
+   "Kubernetes",
+   "AWS",
+   "PagerDuty"
+  ],
+  "ppnExtras": [],
+  "why": "Sets DevOps standards and tracks delivery metrics."
+ },
+ {
+  "id": "sales-and-sales-support",
+  "roleFamily": "Digital Product Development, Sales & Marketing",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "DIGM",
+   "SALE",
+   "BIDM"
+  ],
+  "repoTools": [
+   "Salesforce",
+   "HubSpot",
+   "Google Analytics",
+   "Canva",
+   "Google Drive"
+  ],
+  "recommendedTools": [
+   "Salesforce",
+   "HubSpot",
+   "Google Drive",
+   "Microsoft 365",
+   "Slack"
+  ],
+  "missingFromRepo": [
+   "Microsoft 365",
+   "Slack"
+  ],
+  "notRecommended": [
+   "Google Analytics",
+   "Canva"
+  ],
+  "ppnExtras": [],
+  "why": "CRM pipeline and proposals. Analytics and design tools belong to marketing."
+ },
+ {
+  "id": "content-design",
+  "roleFamily": "Experience Design",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "HCEV",
+   "UNAN",
+   "USEV",
+   "ACIN",
+   "INCA"
+  ],
+  "repoTools": [
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Notion",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "Figma",
+   "Jira + Confluence",
+   "Canva"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Miro",
+   "Playwright",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Writes interface and help content in designs and pages."
+ },
+ {
+  "id": "graphic-design-and-visual-communication",
+  "roleFamily": "Experience Design",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "HCEV",
+   "UNAN",
+   "USEV",
+   "ACIN",
+   "INCA"
+  ],
+  "repoTools": [
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Notion",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "Figma",
+   "Canva"
+  ],
+  "missingFromRepo": [],
+  "notRecommended": [
+   "Miro",
+   "Playwright",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Visual design only. Playwright, Notion and Miro are not needed."
+ },
+ {
+  "id": "service-experience-design",
+  "roleFamily": "Experience Design",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "HCEV",
+   "UNAN",
+   "USEV",
+   "ACIN",
+   "INCA"
+  ],
+  "repoTools": [
+   "Figma",
+   "Miro",
+   "Playwright",
+   "Notion",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "Miro",
+   "Figma",
+   "Lucid",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Lucid",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Playwright",
+   "Notion",
+   "Canva"
+  ],
+  "ppnExtras": [],
+  "why": "Journeys and service blueprints."
+ },
+ {
+  "id": "technology-finance",
+  "roleFamily": "Finance & Procurement",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "FMIT",
+   "SORC",
+   "SUPP"
+  ],
+  "repoTools": [
+   "AWS",
+   "Stripe",
+   "Microsoft 365",
+   "Google Drive",
+   "ServiceNow"
+  ],
+  "recommendedTools": [
+   "Xero",
+   "AWS",
+   "Stripe",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "Xero"
+  ],
+  "notRecommended": [
+   "Google Drive",
+   "ServiceNow"
+  ],
+  "ppnExtras": [
+   "Stripe"
+  ],
+  "why": "Budgets, cloud cost and billing. Xero covers accounting, which the repo has no tool for."
+ },
+ {
+  "id": "resource-management",
+  "roleFamily": "Human Resource & Workforce Management",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "RESC",
+   "WFPL",
+   "OCDV"
+  ],
+  "repoTools": [
+   "Workday",
+   "Microsoft 365",
+   "Notion",
+   "SFIA (build)",
+   "Slack"
+  ],
+  "recommendedTools": [
+   "Workday",
+   "Microsoft 365",
+   "Jira + Confluence",
+   "SFIA (build)",
+   "Slack"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Allocates people to work by skills."
+ },
+ {
+  "id": "incident-management",
+  "roleFamily": "Information & Cyber Security",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "SCTY",
+   "VUAS",
+   "PENT",
+   "AUDT",
+   "SCAD"
+  ],
+  "repoTools": [
+   "PagerDuty",
+   "Splunk",
+   "Slack",
+   "Semgrep",
+   "Snyk",
+   "CrowdStrike",
+   "CVE/NVD",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "recommendedTools": [
+   "PagerDuty",
+   "Slack",
+   "ServiceNow",
+   "Jira + Confluence",
+   "Splunk"
+  ],
+  "missingFromRepo": [
+   "ServiceNow",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Semgrep",
+   "Snyk",
+   "CrowdStrike",
+   "CVE/NVD",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "ppnExtras": [],
+  "why": "Coordinates incidents across on-call, comms and service records."
+ },
+ {
+  "id": "security-leadership-strategy-and-management",
+  "roleFamily": "Information & Cyber Security",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "SCTY",
+   "VUAS",
+   "PENT",
+   "AUDT",
+   "SCAD"
+  ],
+  "repoTools": [
+   "Semgrep",
+   "Snyk",
+   "Splunk",
+   "CrowdStrike",
+   "CVE/NVD",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "recommendedTools": [
+   "Vanta",
+   "Jira + Confluence",
+   "Microsoft 365",
+   "CVE/NVD"
+  ],
+  "missingFromRepo": [
+   "Vanta",
+   "Jira + Confluence",
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "Semgrep",
+   "Snyk",
+   "Splunk",
+   "CrowdStrike",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "ppnExtras": [],
+  "why": "Security strategy and posture reporting from a compliance platform."
+ },
+ {
+  "id": "security-operations",
+  "roleFamily": "Information & Cyber Security",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "SCTY",
+   "VUAS",
+   "PENT",
+   "AUDT",
+   "SCAD"
+  ],
+  "repoTools": [
+   "Splunk",
+   "CrowdStrike",
+   "PagerDuty",
+   "Semgrep",
+   "Snyk",
+   "CVE/NVD",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "recommendedTools": [
+   "Splunk",
+   "CrowdStrike",
+   "PagerDuty",
+   "CVE/NVD",
+   "Slack"
+  ],
+  "missingFromRepo": [
+   "Slack"
+  ],
+  "notRecommended": [
+   "Semgrep",
+   "Snyk",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "ppnExtras": [],
+  "why": "Monitoring and response."
+ },
+ {
+  "id": "vulnerability-analysis",
+  "roleFamily": "Information & Cyber Security",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "SCTY",
+   "VUAS",
+   "PENT",
+   "AUDT",
+   "SCAD"
+  ],
+  "repoTools": [
+   "Semgrep",
+   "Snyk",
+   "Splunk",
+   "CrowdStrike",
+   "CVE/NVD",
+   "Burp Suite",
+   "GitHub"
+  ],
+  "recommendedTools": [
+   "CVE/NVD",
+   "Snyk",
+   "Semgrep",
+   "SonarQube",
+   "GitHub"
+  ],
+  "missingFromRepo": [
+   "SonarQube"
+  ],
+  "notRecommended": [
+   "Splunk",
+   "CrowdStrike",
+   "Burp Suite"
+  ],
+  "ppnExtras": [],
+  "why": "Finds and triages vulnerabilities in code and dependencies."
+ },
+ {
+  "id": "service-ownership",
+  "roleFamily": "Product Management",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "PROD",
+   "BENM",
+   "SORT"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Linear",
+   "Figma",
+   "Google Analytics",
+   "HubSpot",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "ServiceNow",
+   "Datadog",
+   "Google Analytics",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "ServiceNow",
+   "Datadog",
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "Linear",
+   "Figma",
+   "HubSpot",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Owns a live service: performance, changes and user data."
+ },
+ {
+  "id": "project-delivery-practice-management",
+  "roleFamily": "Project Delivery",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "PRMG",
+   "PGMG",
+   "RLMT"
+  ],
+  "repoTools": [
+   "Jira + Confluence",
+   "Azure DevOps",
+   "Microsoft 365",
+   "Slack",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "Microsoft 365",
+   "Slack"
+  ],
+  "missingFromRepo": [],
+  "notRecommended": [
+   "Azure DevOps",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Project standards and portfolio reporting."
+ },
+ {
+  "id": "it-service-designer",
+  "roleFamily": "Service Management",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "SLMO",
+   "ITOP",
+   "SEEN",
+   "USUP"
+  ],
+  "repoTools": [
+   "ServiceNow",
+   "Zendesk",
+   "PagerDuty",
+   "Jira + Confluence",
+   "Datadog"
+  ],
+  "recommendedTools": [
+   "ServiceNow",
+   "Jira + Confluence",
+   "Lucid",
+   "Miro",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "Lucid",
+   "Miro",
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "Zendesk",
+   "PagerDuty",
+   "Datadog"
+  ],
+  "ppnExtras": [],
+  "why": "Designs service processes and models."
+ },
+ {
+  "id": "service-desk",
+  "roleFamily": "Service Management",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "SLMO",
+   "ITOP",
+   "SEEN",
+   "USUP"
+  ],
+  "repoTools": [
+   "Zendesk",
+   "ServiceNow",
+   "Slack",
+   "PagerDuty",
+   "Jira + Confluence",
+   "Datadog"
+  ],
+  "recommendedTools": [
+   "Zendesk",
+   "ServiceNow",
+   "Slack",
+   "Microsoft 365",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "PagerDuty",
+   "Datadog"
+  ],
+  "ppnExtras": [],
+  "why": "First-line support from tickets and knowledge."
+ },
+ {
+  "id": "service-management-architecture",
+  "roleFamily": "Service Management",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "SLMO",
+   "ITOP",
+   "SEEN",
+   "USUP"
+  ],
+  "repoTools": [
+   "ServiceNow",
+   "Zendesk",
+   "PagerDuty",
+   "Jira + Confluence",
+   "Datadog"
+  ],
+  "recommendedTools": [
+   "ServiceNow",
+   "Jira + Confluence",
+   "Lucid",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Lucid",
+   "Fetch"
+  ],
+  "notRecommended": [
+   "Zendesk",
+   "PagerDuty",
+   "Datadog"
+  ],
+  "ppnExtras": [],
+  "why": "Designs the service management toolset and processes."
+ },
+ {
+  "id": "service-operations",
+  "roleFamily": "Service Management",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "SLMO",
+   "ITOP",
+   "SEEN",
+   "USUP"
+  ],
+  "repoTools": [
+   "ServiceNow",
+   "Zendesk",
+   "PagerDuty",
+   "Jira + Confluence",
+   "Datadog"
+  ],
+  "recommendedTools": [
+   "ServiceNow",
+   "PagerDuty",
+   "Datadog",
+   "Grafana",
+   "Sentry",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Grafana",
+   "Sentry"
+  ],
+  "notRecommended": [
+   "Zendesk"
+  ],
+  "ppnExtras": [
+   "Vercel"
+  ],
+  "why": "Runs live services day to day."
+ },
+ {
+  "id": "software-engineering-practice-management",
+  "roleFamily": "Software Engineering",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "PROG",
+   "SWDN",
+   "SINT"
+  ],
+  "repoTools": [
+   "GitHub",
+   "GitLab",
+   "Context7",
+   "Sentry",
+   "Playwright",
+   "Semgrep",
+   "Git"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "SonarQube",
+   "Semgrep",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "SonarQube",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "GitLab",
+   "Context7",
+   "Sentry",
+   "Playwright",
+   "Git"
+  ],
+  "ppnExtras": [],
+  "why": "Engineering standards and code quality across teams."
+ },
+ {
+  "id": "infrastructure-engineers",
+  "roleFamily": "Technology Infrastructure Platform",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "ITOP",
+   "ITMG",
+   "CFMG"
+  ],
+  "repoTools": [
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Kubernetes",
+   "Cloudflare",
+   "Datadog",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Kubernetes",
+   "Cloudflare",
+   "Datadog",
+   "GitHub"
+  ],
+  "missingFromRepo": [
+   "GitHub"
+  ],
+  "notRecommended": [
+   "Grafana"
+  ],
+  "ppnExtras": [],
+  "why": "Builds infrastructure as code."
+ },
+ {
+  "id": "infrastructure-operations",
+  "roleFamily": "Technology Infrastructure Platform",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "ITOP",
+   "ITMG",
+   "CFMG"
+  ],
+  "repoTools": [
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Kubernetes",
+   "Cloudflare",
+   "Datadog",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "AWS",
+   "Azure",
+   "Datadog",
+   "Grafana",
+   "PagerDuty",
+   "ServiceNow"
+  ],
+  "missingFromRepo": [
+   "PagerDuty",
+   "ServiceNow"
+  ],
+  "notRecommended": [
+   "Terraform",
+   "Kubernetes",
+   "Cloudflare"
+  ],
+  "ppnExtras": [],
+  "why": "Runs infrastructure: monitoring, incidents, changes."
+ },
+ {
+  "id": "infrastructure-platform-management",
+  "roleFamily": "Technology Infrastructure Platform",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "ITOP",
+   "ITMG",
+   "CFMG"
+  ],
+  "repoTools": [
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Kubernetes",
+   "Cloudflare",
+   "Datadog",
+   "Grafana"
+  ],
+  "recommendedTools": [
+   "AWS",
+   "Azure",
+   "Terraform",
+   "Datadog",
+   "ServiceNow",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "ServiceNow",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Kubernetes",
+   "Cloudflare",
+   "Grafana"
+  ],
+  "ppnExtras": [],
+  "why": "Manages the hosting platform and its changes."
+ },
+ {
+  "id": "testing-practice-management",
+  "roleFamily": "Testing",
+  "ppnPriority": "Low",
+  "sfiaSkills": [
+   "TEST",
+   "BPTS"
+  ],
+  "repoTools": [
+   "Playwright",
+   "GitHub",
+   "Jira + Confluence",
+   "Azure DevOps",
+   "Sentry"
+  ],
+  "recommendedTools": [
+   "Jira + Confluence",
+   "GitHub",
+   "Playwright"
+  ],
+  "missingFromRepo": [],
+  "notRecommended": [
+   "Azure DevOps",
+   "Sentry"
+  ],
+  "ppnExtras": [],
+  "why": "Test standards and reporting."
+ },
+ {
+  "id": "av-installation-engineer",
+  "roleFamily": "Audio-Visual",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "AVSY"
+  ],
+  "repoTools": [
+   "ServiceNow",
+   "Microsoft 365",
+   "Google Drive",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "ServiceNow",
+   "Microsoft 365",
+   "Fetch"
+  ],
+  "missingFromRepo": [],
+  "notRecommended": [
+   "Google Drive"
+  ],
+  "ppnExtras": [],
+  "why": "Installs audio-visual equipment; work orders in ServiceNow, vendor manuals via Fetch."
+ },
+ {
+  "id": "av-support-engineer",
+  "roleFamily": "Audio-Visual",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "AVSY"
+  ],
+  "repoTools": [
+   "ServiceNow",
+   "Microsoft 365",
+   "Google Drive",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "ServiceNow",
+   "Microsoft 365",
+   "Fetch"
+  ],
+  "missingFromRepo": [],
+  "notRecommended": [
+   "Google Drive"
+  ],
+  "ppnExtras": [],
+  "why": "Supports audio-visual systems from tickets and manuals."
+ },
+ {
+  "id": "av-systems-designer",
+  "roleFamily": "Audio-Visual",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "AVSY"
+  ],
+  "repoTools": [
+   "ServiceNow",
+   "Microsoft 365",
+   "Google Drive",
+   "Fetch"
+  ],
+  "recommendedTools": [
+   "Lucid",
+   "Microsoft 365",
+   "Google Drive",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Lucid"
+  ],
+  "notRecommended": [
+   "ServiceNow"
+  ],
+  "ppnExtras": [],
+  "why": "Designs AV systems; needs a diagramming tool more than a ticket tool."
+ },
+ {
+  "id": "computational-science",
+  "roleFamily": "Computational Science",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "SCMO"
+  ],
+  "repoTools": [
+   "Jupyter",
+   "Hugging Face",
+   "AWS",
+   "GitHub",
+   "PostgreSQL (read-only)"
+  ],
+  "recommendedTools": [
+   "Jupyter",
+   "Hugging Face",
+   "AWS",
+   "GitHub",
+   "PostgreSQL (read-only)",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Fetch"
+  ],
+  "notRecommended": [],
+  "ppnExtras": [],
+  "why": "Scientific computing: notebooks, models, compute and papers."
+ },
+ {
+  "id": "bid-management",
+  "roleFamily": "Digital Product Development, Sales & Marketing",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "DIGM",
+   "SALE",
+   "BIDM"
+  ],
+  "repoTools": [
+   "Google Drive",
+   "Microsoft 365",
+   "Salesforce",
+   "HubSpot",
+   "Google Analytics",
+   "Canva"
+  ],
+  "recommendedTools": [
+   "Google Drive",
+   "Microsoft 365",
+   "Salesforce",
+   "Canva"
+  ],
+  "missingFromRepo": [],
+  "notRecommended": [
+   "HubSpot",
+   "Google Analytics"
+  ],
+  "ppnExtras": [],
+  "why": "Tender packs, CRM opportunities and bid design."
+ },
+ {
+  "id": "technology-procurement",
+  "roleFamily": "Finance & Procurement",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "FMIT",
+   "SORC",
+   "SUPP"
+  ],
+  "repoTools": [
+   "Stripe",
+   "AWS",
+   "Microsoft 365",
+   "Google Drive",
+   "ServiceNow"
+  ],
+  "recommendedTools": [
+   "Microsoft 365",
+   "Google Drive",
+   "ServiceNow",
+   "Jira + Confluence",
+   "Fetch"
+  ],
+  "missingFromRepo": [
+   "Jira + Confluence",
+   "Fetch"
+  ],
+  "notRecommended": [
+   "Stripe",
+   "AWS"
+  ],
+  "ppnExtras": [],
+  "why": "Supplier evaluation and contracts. Stripe and AWS are not procurement tools."
+ },
+ {
+  "id": "organisation-design",
+  "roleFamily": "Human Resource & Workforce Management",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "RESC",
+   "WFPL",
+   "OCDV"
+  ],
+  "repoTools": [
+   "Workday",
+   "Microsoft 365",
+   "Notion",
+   "SFIA (build)",
+   "Slack"
+  ],
+  "recommendedTools": [
+   "Microsoft 365",
+   "Miro",
+   "Lucid",
+   "Workday",
+   "SFIA (build)"
+  ],
+  "missingFromRepo": [
+   "Miro",
+   "Lucid"
+  ],
+  "notRecommended": [
+   "Notion",
+   "Slack"
+  ],
+  "ppnExtras": [],
+  "why": "Org structures and role design."
+ },
+ {
+  "id": "workforce-planning",
+  "roleFamily": "Human Resource & Workforce Management",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "RESC",
+   "WFPL",
+   "OCDV"
+  ],
+  "repoTools": [
+   "Workday",
+   "Microsoft 365",
+   "Notion",
+   "SFIA (build)",
+   "Slack"
+  ],
+  "recommendedTools": [
+   "Workday",
+   "Microsoft 365",
+   "SFIA (build)",
+   "Tableau"
+  ],
+  "missingFromRepo": [
+   "Tableau"
+  ],
+  "notRecommended": [
+   "Notion",
+   "Slack"
+  ],
+  "ppnExtras": [],
+  "why": "Workforce models and skills supply."
+ },
+ {
+  "id": "learning-development-l-d",
+  "roleFamily": "Learning & Development",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "TMCR",
+   "ETDL"
+  ],
+  "repoTools": [
+   "LMS",
+   "Notion",
+   "Google Drive",
+   "Canva",
+   "SFIA (build)"
+  ],
+  "recommendedTools": [
+   "LMS",
+   "Canva",
+   "Microsoft 365",
+   "SFIA (build)",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Microsoft 365",
+   "Jira + Confluence"
+  ],
+  "notRecommended": [
+   "Notion",
+   "Google Drive"
+  ],
+  "ppnExtras": [],
+  "why": "Learning programmes and content. Out of scope while the learning loop is out."
+ },
+ {
+  "id": "teaching",
+  "roleFamily": "Learning & Development",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "TMCR",
+   "ETDL"
+  ],
+  "repoTools": [
+   "LMS",
+   "Notion",
+   "Google Drive",
+   "Canva",
+   "SFIA (build)"
+  ],
+  "recommendedTools": [
+   "LMS",
+   "Canva",
+   "Google Drive",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "Microsoft 365"
+  ],
+  "notRecommended": [
+   "Notion",
+   "SFIA (build)"
+  ],
+  "ppnExtras": [],
+  "why": "Course delivery."
+ },
+ {
+  "id": "chief-data-officer",
+  "roleFamily": "Technology Executive",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "ITSP",
+   "GOVN",
+   "STPL"
+  ],
+  "repoTools": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "Microsoft 365",
+   "Jira + Confluence",
+   "AWS",
+   "Datadog",
+   "SFIA (build)",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Snowflake",
+   "Databricks",
+   "Atlan",
+   "Tableau",
+   "Microsoft 365",
+   "Jira + Confluence"
+  ],
+  "missingFromRepo": [
+   "Atlan",
+   "Tableau"
+  ],
+  "notRecommended": [
+   "dbt",
+   "AWS",
+   "Datadog",
+   "SFIA (build)",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Data strategy, governance and reporting."
+ },
+ {
+  "id": "chief-information-officer",
+  "roleFamily": "Technology Executive",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "ITSP",
+   "GOVN",
+   "STPL"
+  ],
+  "repoTools": [
+   "Microsoft 365",
+   "Jira + Confluence",
+   "AWS",
+   "Datadog",
+   "SFIA (build)",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Microsoft 365",
+   "Jira + Confluence",
+   "Tableau",
+   "AWS",
+   "Vanta"
+  ],
+  "missingFromRepo": [
+   "Tableau",
+   "Vanta"
+  ],
+  "notRecommended": [
+   "Datadog",
+   "SFIA (build)",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "IT strategy, portfolio and risk reporting."
+ },
+ {
+  "id": "chief-information-security-officer",
+  "roleFamily": "Technology Executive",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "ITSP",
+   "GOVN",
+   "STPL"
+  ],
+  "repoTools": [
+   "Splunk",
+   "Semgrep",
+   "CVE/NVD",
+   "Microsoft 365",
+   "Jira + Confluence",
+   "AWS",
+   "Datadog",
+   "SFIA (build)",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "Vanta",
+   "Splunk",
+   "CVE/NVD",
+   "Semgrep",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "Vanta"
+  ],
+  "notRecommended": [
+   "Jira + Confluence",
+   "AWS",
+   "Datadog",
+   "SFIA (build)",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Security posture and risk."
+ },
+ {
+  "id": "chief-technology-officer",
+  "roleFamily": "Technology Executive",
+  "ppnPriority": "Not needed",
+  "sfiaSkills": [
+   "ITSP",
+   "GOVN",
+   "STPL"
+  ],
+  "repoTools": [
+   "Microsoft 365",
+   "Jira + Confluence",
+   "AWS",
+   "Datadog",
+   "SFIA (build)",
+   "Notion"
+  ],
+  "recommendedTools": [
+   "GitHub",
+   "Jira + Confluence",
+   "AWS",
+   "Datadog",
+   "Microsoft 365"
+  ],
+  "missingFromRepo": [
+   "GitHub"
+  ],
+  "notRecommended": [
+   "SFIA (build)",
+   "Notion"
+  ],
+  "ppnExtras": [],
+  "why": "Technology direction and platform health."
+ }
+]

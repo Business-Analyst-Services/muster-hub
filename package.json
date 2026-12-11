@@ -1,0 +1,29 @@
+{
+  "name": "muster-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Muster Hub: tools and outputs platform for the 75 SFIA 9 role agents. Decides which tools each agent may use for a client, renders and stores every output, and publishes them to GitHub Pages.",
+  "type": "module",
+  "bin": {
+    "muster": "src/cli.js"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "validate": "node src/cli.js validate",
+    "export": "node src/cli.js export --client example-co --out dist/outputs",
+    "site": "node src/cli.js site --client example-co --out site",
+    "mcp": "node src/mcp/server.js",
+    "start": "node src/cli.js site --client example-co --out site && npx --yes serve site"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,42 @@
+{
+ "id": "example-co",
+ "name": "Example Co",
+ "choices": {
+  "tracker": "Jira + Confluence",
+  "wiki": "Confluence",
+  "code": "GitHub",
+  "diagram": "draw.io",
+  "bi": "Power BI",
+  "grc": "Muster Risk Register",
+  "catalog": "Muster Catalogue Lite",
+  "crm": "HubSpot",
+  "itsm": "ServiceNow",
+  "office": "Microsoft 365"
+ },
+ "connected": [
+  "Jira + Confluence",
+  "Confluence",
+  "GitHub",
+  "Microsoft 365",
+  "Slack",
+  "Figma",
+  "Miro",
+  "Datadog",
+  "Sentry",
+  "PostgreSQL (read-only)",
+  "dbt",
+  "Snowflake",
+  "AWS",
+  "Terraform",
+  "Playwright",
+  "Postman",
+  "ServiceNow",
+  "Google Analytics",
+  "Power BI",
+  "Fetch",
+  "Context7",
+  "SFIA (build)"
+ ],
+ "writeAccess": [],
+ "agents": "all"
+}
