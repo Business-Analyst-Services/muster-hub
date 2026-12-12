@@ -256,3 +256,8 @@ Each role was checked against SFIA 9 and the deliverables a practitioner is norm
 | workforce-planning | WFPL Workforce planning; RESC Resourcing; JADN Job analysis and design; OCDV Organisational capability development; MEAS Measurement |
 
 Per-agent detail (coverage note, sources, proposals): `docs/gaps/<agent>.json`.
+
+## Update (12 Dec 2026)
+- All 77 Should deliverables added; duplicate architecture review board removed.
+- Ownership clean-up: user-research owns the research report, personas and usability testing; UX owns low-fidelity wireframes; interaction design owns the clickable prototype; data architecture owns lineage; data governance owns the governance policy (CDO keeps the data standards framework).
+- Round 2 review of 160 new/renamed deliverables: docs/reviews/round2/. Total: 500 deliverables.
