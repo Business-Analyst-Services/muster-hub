@@ -1,0 +1,58 @@
+{
+ "agent": "security-risk-management-audit-and-compliance",
+ "sfiaSkills": [
+  {
+   "code": "BURM",
+   "name": "Risk management"
+  },
+  {
+   "code": "AUDT",
+   "name": "Audit"
+  },
+  {
+   "code": "INAS",
+   "name": "Information assurance"
+  },
+  {
+   "code": "SCTY",
+   "name": "Information security"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers risks, evidence, gap assessment, policies and findings well; Statement of Applicability, audit plan and third-party risk assessment are missing.",
+ "missing": [
+  {
+   "name": "Statement of Applicability / controls register",
+   "type": "Record",
+   "system": "Vanta",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "INAS",
+   "why": "ISO 27001 compliance requires an SoA mapping controls to applicability, implementation status and owners."
+  },
+  {
+   "name": "Internal audit plan and audit report",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "AUDT",
+   "why": "Audit roles plan the audit programme and issue formal audit reports with opinions, not only findings tickets."
+  },
+  {
+   "name": "Third-party security risk assessment",
+   "type": "Doc",
+   "system": "Vanta",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "BURM",
+   "why": "Supplier/vendor security assessments are a routine accountability in GRC roles."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "agent": "service-introduction",
+ "sfiaSkills": [
+  {
+   "code": "SEAC",
+   "name": "Service acceptance"
+  },
+  {
+   "code": "RELM",
+   "name": "Release management"
+  },
+  {
+   "code": "CHMG",
+   "name": "Change control"
+  },
+  {
+   "code": "SLMO",
+   "name": "Service level management"
+  },
+  {
+   "code": "DEPL",
+   "name": "Deployment"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Readiness, OAT criteria, change and handover are well covered; service-level definition and early-life support are missing.",
+ "missing": [
+  {
+   "name": "Draft SLA / service level targets",
+   "type": "Doc",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "SLMO",
+   "why": "New services must enter operations with agreed service levels."
+  },
+  {
+   "name": "Early life support plan and exit report",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "SEAC",
+   "why": "ELS is the standard ITIL transition step before formal acceptance."
+  }
+ ]
+}

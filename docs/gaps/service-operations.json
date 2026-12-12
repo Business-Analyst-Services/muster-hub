@@ -1,0 +1,62 @@
+{
+ "agent": "service-operations",
+ "sfiaSkills": [
+  {
+   "code": "ITOP",
+   "name": "Infrastructure operations"
+  },
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "PBMG",
+   "name": "Problem management"
+  },
+  {
+   "code": "CHMG",
+   "name": "Change control"
+  },
+  {
+   "code": "SLMO",
+   "name": "Service level management"
+  },
+  {
+   "code": "AVMT",
+   "name": "Availability management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers monitoring, incidents/changes, handover and logs; problem records/post-incident reviews and SLA reporting are missing.",
+ "missing": [
+  {
+   "name": "Problem record and post-incident review",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "PBMG",
+   "why": "Root-cause analysis and known-error records after major incidents are a core service operations duty."
+  },
+  {
+   "name": "Service level performance report",
+   "type": "Dashboard",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "SLMO",
+   "why": "Operations teams report SLA/SLO attainment and availability to service owners each period."
+  },
+  {
+   "name": "Standard operating procedures / runbooks",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "ITOP",
+   "why": "Documented operational procedures enable consistent handling of routine events and on-call response."
+  }
+ ]
+}

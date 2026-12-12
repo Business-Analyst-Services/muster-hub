@@ -1,0 +1,54 @@
+{
+ "agent": "business-analysis-practice-management",
+ "sfiaSkills": [
+  {
+   "code": "OCDV",
+   "name": "Organisational capability development"
+  },
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  },
+  {
+   "code": "PDSV",
+   "name": "Professional development"
+  },
+  {
+   "code": "QUAS",
+   "name": "Quality assurance"
+  },
+  {
+   "code": "REQM",
+   "name": "Requirements definition and management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/organisational-capability-development",
+  "https://sfia-online.org/en/sfia-9/skills/methods-and-tools",
+  "https://sfia-online.org/en/sfia-9/skills/professional-development",
+  "https://sfia-online.org/en/sfia-9/skills/quality-assurance",
+  "https://sfia-online.org/en/sfia-9/skills/requirements-definition-and-management"
+ ],
+ "coverage": "Covers standards, capability assessment and improvement plan well; missing practitioner development and quality-assurance mechanisms.",
+ "missing": [
+  {
+   "name": "BA professional development plans",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "PDSV",
+   "why": "A practice lead is accountable for individual BA growth and career pathways, not just aggregate capability."
+  },
+  {
+   "name": "BA deliverable quality review records",
+   "type": "Record",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "QUAS",
+   "why": "Practice leads run peer/quality reviews of BA artefacts to enforce the standards they set."
+  }
+ ]
+}

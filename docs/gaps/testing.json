@@ -1,0 +1,50 @@
+{
+ "agent": "testing",
+ "sfiaSkills": [
+  {
+   "code": "TEST",
+   "name": "Functional testing"
+  },
+  {
+   "code": "NFTS",
+   "name": "Non-functional testing"
+  },
+  {
+   "code": "BPTS",
+   "name": "User acceptance testing"
+  },
+  {
+   "code": "QUAS",
+   "name": "Quality assurance"
+  },
+  {
+   "code": "PRTS",
+   "name": "Process testing"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Strategy, cases, automation, defects and sign-off cover functional testing well; non-functional testing is missing.",
+ "missing": [
+  {
+   "name": "Performance and load test results",
+   "type": "Test",
+   "system": "k6 / JMeter",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "NFTS",
+   "why": "Non-functional (performance) testing is commonly expected of test practitioners."
+  },
+  {
+   "name": "Requirements traceability matrix",
+   "type": "Record",
+   "system": "Jira / Xray",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "TEST",
+   "why": "Traceability from requirements to tests evidences coverage for sign-off."
+  }
+ ]
+}

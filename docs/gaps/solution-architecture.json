@@ -1,0 +1,49 @@
+{
+ "agent": "solution-architecture",
+ "sfiaSkills": [
+  {
+   "code": "ARCH",
+   "name": "Solution architecture"
+  },
+  {
+   "code": "DESN",
+   "name": "Systems design"
+  },
+  {
+   "code": "NFTS",
+   "name": "Non-functional testing"
+  },
+  {
+   "code": "FEAS",
+   "name": "Feasibility assessment"
+  },
+  {
+   "code": "REQM",
+   "name": "Requirements definition and management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Strong coverage of SAD, diagrams, ADRs, options and NFRs; architecture risk/assumption register and integration/interface design are the main gaps.",
+ "missing": [
+  {
+   "name": "Integration and interface specification",
+   "type": "Design",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "DESN",
+   "why": "Solution architects define system interfaces, data flows and integration patterns for delivery teams."
+  },
+  {
+   "name": "Architecture risks, assumptions and dependencies register",
+   "type": "Record",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "ARCH",
+   "why": "Architects maintain RAID items that feed design governance/architecture review boards."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "agent": "infrastructure-operations",
+ "sfiaSkills": [
+  {
+   "code": "ITOP",
+   "name": "Infrastructure operations"
+  },
+  {
+   "code": "SYSP",
+   "name": "System software administration"
+  },
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "CPMG",
+   "name": "Capacity management"
+  },
+  {
+   "code": "AVMT",
+   "name": "Availability management"
+  },
+  {
+   "code": "CFMG",
+   "name": "Configuration management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Health, incidents, escalation and capacity reporting cover operations; patching and backup/recovery evidence are missing.",
+ "missing": [
+  {
+   "name": "Patch and maintenance schedule",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "SYSP",
+   "why": "Routine patching and maintenance windows are a core infrastructure operations accountability."
+  },
+  {
+   "name": "Backup and recovery test report",
+   "type": "Test",
+   "system": "Veeam / Excel",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "COPL",
+   "why": "Evidence of tested restores is expected of infrastructure operations teams."
+  }
+ ]
+}

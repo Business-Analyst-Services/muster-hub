@@ -1,0 +1,46 @@
+{
+ "agent": "teaching",
+ "sfiaSkills": [
+  {
+   "code": "TEAC",
+   "name": "Teaching"
+  },
+  {
+   "code": "TMCR",
+   "name": "Learning design and development"
+  },
+  {
+   "code": "ETDL",
+   "name": "Learning delivery"
+  },
+  {
+   "code": "LEDA",
+   "name": "Competency assessment"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Planning and content materials are covered; assessment of learners is missing.",
+ "missing": [
+  {
+   "name": "Assessment tasks and marking rubrics",
+   "type": "Doc",
+   "system": "LMS (Canvas / Moodle)",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "LEDA",
+   "why": "Designing and marking assessment is a core teaching accountability."
+  },
+  {
+   "name": "Learner progress and results record",
+   "type": "Record",
+   "system": "LMS (Canvas / Moodle)",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "TEAC",
+   "why": "Teachers record and report learner attainment."
+  }
+ ]
+}

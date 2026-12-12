@@ -1,0 +1,41 @@
+{
+ "agent": "resource-management",
+ "sfiaSkills": [
+  {
+   "code": "RESC",
+   "name": "Resourcing"
+  },
+  {
+   "code": "WFPL",
+   "name": "Workforce planning"
+  },
+  {
+   "code": "CPMG",
+   "name": "Capacity management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers allocations, capacity view, requests and updates; demand forecasting and utilisation reporting are missing.",
+ "missing": [
+  {
+   "name": "Demand and capacity forecast",
+   "type": "Dataset",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "WFPL",
+   "why": "Resource managers forecast pipeline demand against supply to flag shortfalls and drive recruitment/contractor decisions."
+  },
+  {
+   "name": "Utilisation and bench report",
+   "type": "Dashboard",
+   "system": "Workday",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "RESC",
+   "why": "Utilisation, bench and roll-off reporting is a standard KPI resource managers are measured on."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "agent": "service-experience-design",
+ "sfiaSkills": [
+  {
+   "code": "HCEV",
+   "name": "User experience design"
+  },
+  {
+   "code": "URCH",
+   "name": "User research"
+  },
+  {
+   "code": "UNAN",
+   "name": "User experience analysis"
+  },
+  {
+   "code": "CEXP",
+   "name": "Customer experience"
+  },
+  {
+   "code": "BPRE",
+   "name": "Business process improvement"
+  },
+  {
+   "code": "USEV",
+   "name": "User experience evaluation"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Blueprint, journey map, concepts and report are covered; research synthesis and prototype testing are missing.",
+ "missing": [
+  {
+   "name": "User research plan and synthesis",
+   "type": "Doc",
+   "system": "Miro",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "URCH",
+   "why": "Service design is grounded in research; personas and insights are standard outputs."
+  },
+  {
+   "name": "Service prototype and test findings",
+   "type": "Design",
+   "system": "Figma",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "USEV",
+   "why": "Concepts are validated with users through prototyping before handover."
+  }
+ ]
+}

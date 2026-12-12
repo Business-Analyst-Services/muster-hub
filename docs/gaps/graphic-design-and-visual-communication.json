@@ -1,0 +1,46 @@
+{
+ "agent": "graphic-design-and-visual-communication",
+ "sfiaSkills": [
+  {
+   "code": "GRDN",
+   "name": "Graphic design"
+  },
+  {
+   "code": "BRMG",
+   "name": "Brand management"
+  },
+  {
+   "code": "INCA",
+   "name": "Content design and authoring"
+  },
+  {
+   "code": "ACIN",
+   "name": "Accessibility and inclusion"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Covers asset production but not the guidelines that govern visual consistency and accessibility.",
+ "missing": [
+  {
+   "name": "Brand and visual style guidelines",
+   "type": "Doc",
+   "system": "Figma",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "BRMG",
+   "why": "Graphic designers are expected to create and maintain brand/visual identity guidelines."
+  },
+  {
+   "name": "Iconography and illustration set",
+   "type": "Design",
+   "system": "Figma",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "GRDN",
+   "why": "Icon and illustration systems are a standard graphic design deliverable distinct from UI screens."
+  }
+ ]
+}

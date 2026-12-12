@@ -1,0 +1,40 @@
+{
+ "agent": "penetration-testing",
+ "sfiaSkills": [
+  {
+   "code": "PENT",
+   "name": "Penetration testing"
+  },
+  {
+   "code": "VUAS",
+   "name": "Vulnerability assessment"
+  },
+  {
+   "code": "SCTY",
+   "name": "Information security"
+  },
+  {
+   "code": "THIN",
+   "name": "Threat intelligence"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/penetration-testing",
+  "https://sfia-online.org/en/sfia-9/skills/vulnerability-assessment",
+  "https://sfia-online.org/en/sfia-9/skills/information-security",
+  "https://sfia-online.org/en/sfia-9/skills/threat-intelligence"
+ ],
+ "coverage": "Very good coverage of plan, testing, findings, report and remediation; only the formal rules of engagement/authorisation is missing.",
+ "missing": [
+  {
+   "name": "Rules of engagement and testing authorisation",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "PENT",
+   "why": "Signed scope and authorisation is legally required before any testing begins."
+  }
+ ]
+}

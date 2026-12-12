@@ -1,0 +1,50 @@
+{
+ "agent": "organisation-design",
+ "sfiaSkills": [
+  {
+   "code": "ORDI",
+   "name": "Organisation design and implementation"
+  },
+  {
+   "code": "JADN",
+   "name": "Job analysis and design"
+  },
+  {
+   "code": "WFPL",
+   "name": "Workforce planning"
+  },
+  {
+   "code": "CIPM",
+   "name": "Organisational change management"
+  },
+  {
+   "code": "OCDV",
+   "name": "Organisational capability development"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Strong coverage of structure, roles, options and paper; missing operating model and transition/implementation artefacts.",
+ "missing": [
+  {
+   "name": "Target operating model",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "L",
+   "priority": "Must",
+   "sfia": "ORDI",
+   "why": "Org designers define how capabilities, processes and governance fit together, not just the structure chart."
+  },
+  {
+   "name": "Transition and implementation plan (people impact / role mapping)",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "CIPM",
+   "why": "Implementation planning, role mapping and consultation are expected deliverables of ORDI."
+  }
+ ]
+}

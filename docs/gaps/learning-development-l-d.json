@@ -1,0 +1,54 @@
+{
+ "agent": "learning-development-l-d",
+ "sfiaSkills": [
+  {
+   "code": "TMCR",
+   "name": "Learning design and development"
+  },
+  {
+   "code": "ETMG",
+   "name": "Learning and development management"
+  },
+  {
+   "code": "ETDL",
+   "name": "Learning delivery"
+  },
+  {
+   "code": "LEDA",
+   "name": "Competency assessment"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers needs analysis, design, modules and plans; learning evaluation and assessment instruments are missing.",
+ "missing": [
+  {
+   "name": "Learning evaluation report (Kirkpatrick)",
+   "type": "Dashboard",
+   "system": "LMS",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "ETMG",
+   "why": "L&D is expected to measure reaction, learning, behaviour and results to prove programme effectiveness."
+  },
+  {
+   "name": "Assessment instruments and competency checks",
+   "type": "Test",
+   "system": "LMS",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "LEDA",
+   "why": "Quizzes, practical assessments and SFIA-aligned competency checks verify learning outcomes."
+  },
+  {
+   "name": "Facilitator guide",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "ETDL",
+   "why": "Instructor-led programmes require a facilitator guide so delivery is consistent across trainers."
+  }
+ ]
+}

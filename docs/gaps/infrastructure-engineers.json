@@ -1,0 +1,58 @@
+{
+ "agent": "infrastructure-engineers",
+ "sfiaSkills": [
+  {
+   "code": "ITOP",
+   "name": "Infrastructure operations"
+  },
+  {
+   "code": "IFDN",
+   "name": "Infrastructure design"
+  },
+  {
+   "code": "CFMG",
+   "name": "Configuration management"
+  },
+  {
+   "code": "SYSP",
+   "name": "System software administration"
+  },
+  {
+   "code": "NTDS",
+   "name": "Network design"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Strong coverage of IaC and configuration artefacts; the infrastructure design, runbooks and monitoring/backup configuration are missing.",
+ "missing": [
+  {
+   "name": "Infrastructure design document",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "IFDN",
+   "why": "Engineers are expected to document network, compute, security and resilience design before building."
+  },
+  {
+   "name": "Operational runbooks",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "ITOP",
+   "why": "Runbooks for patching, backup/restore, scaling and failover are standard handover deliverables to operations."
+  },
+  {
+   "name": "Monitoring and alerting configuration",
+   "type": "Code",
+   "system": "Datadog",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "ITOP",
+   "why": "New infrastructure is expected to ship with monitors, dashboards and alerts defined as code."
+  }
+ ]
+}

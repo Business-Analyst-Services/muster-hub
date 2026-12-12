@@ -1,0 +1,50 @@
+{
+ "agent": "service-ownership",
+ "sfiaSkills": [
+  {
+   "code": "ITMG",
+   "name": "Technology service management"
+  },
+  {
+   "code": "SLMO",
+   "name": "Service level management"
+  },
+  {
+   "code": "SCMG",
+   "name": "Service catalogue management"
+  },
+  {
+   "code": "RLMT",
+   "name": "Stakeholder relationship management"
+  },
+  {
+   "code": "BUDF",
+   "name": "Budgeting and forecasting"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Performance, roadmap, change and review packs are covered; formal service level and cost artefacts are missing.",
+ "missing": [
+  {
+   "name": "Service level agreement and catalogue entry",
+   "type": "Doc",
+   "system": "ServiceNow",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "SLMO",
+   "why": "Service owners define and agree the service levels and catalogue description."
+  },
+  {
+   "name": "Service cost and budget report",
+   "type": "Record",
+   "system": "Excel",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "BUDF",
+   "why": "Service owners are accountable for service cost management."
+  }
+ ]
+}

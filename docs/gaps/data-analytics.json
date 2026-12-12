@@ -1,0 +1,40 @@
+{
+ "agent": "data-analytics",
+ "sfiaSkills": [
+  {
+   "code": "DAAN",
+   "name": "Data analytics"
+  },
+  {
+   "code": "VISL",
+   "name": "Data visualisation"
+  },
+  {
+   "code": "BINT",
+   "name": "Business intelligence"
+  },
+  {
+   "code": "DATM",
+   "name": "Data management"
+  },
+  {
+   "code": "DTAN",
+   "name": "Data modelling and design"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Well covered end-to-end from queries to insight; only a metric definitions artefact is missing.",
+ "missing": [
+  {
+   "name": "Metric definitions and data dictionary",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "DATM",
+   "why": "Agreed KPI definitions prevent conflicting numbers across dashboards."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "agent": "security-architecture",
+ "sfiaSkills": [
+  {
+   "code": "SCTY",
+   "name": "Information security"
+  },
+  {
+   "code": "ARCH",
+   "name": "Solution architecture"
+  },
+  {
+   "code": "THIN",
+   "name": "Threat intelligence"
+  },
+  {
+   "code": "IAMT",
+   "name": "Identity and access management"
+  },
+  {
+   "code": "INAS",
+   "name": "Information assurance"
+  },
+  {
+   "code": "VUAS",
+   "name": "Vulnerability assessment"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Threat modelling and code/cloud reviews are covered; security patterns/controls mapping and IAM design are missing.",
+ "missing": [
+  {
+   "name": "Security controls mapping and patterns",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "INAS",
+   "why": "Mapping designs to control frameworks (ISM/ISO 27001/NIST) is expected of security architects."
+  },
+  {
+   "name": "Identity and access architecture",
+   "type": "Design",
+   "system": "Lucid",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "IAMT",
+   "why": "Authentication, authorisation and privileged access design is a core security architecture area."
+  }
+ ]
+}

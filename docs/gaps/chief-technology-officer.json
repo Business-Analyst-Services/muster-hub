@@ -1,0 +1,68 @@
+{
+ "agent": "chief-technology-officer",
+ "sfiaSkills": [
+  {
+   "code": "ITSP",
+   "name": "Strategic planning"
+  },
+  {
+   "code": "STPL",
+   "name": "Enterprise and business architecture"
+  },
+  {
+   "code": "EMRG",
+   "name": "Emerging technology monitoring"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  },
+  {
+   "code": "INOV",
+   "name": "Innovation management"
+  },
+  {
+   "code": "BUDF",
+   "name": "Budgeting and forecasting"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/strategic-planning",
+  "https://sfia-online.org/en/sfia-9/skills/enterprise-and-business-architecture",
+  "https://sfia-online.org/en/sfia-9/skills/emerging-technology-monitoring",
+  "https://sfia-online.org/en/sfia-9/skills/governance",
+  "https://sfia-online.org/en/sfia-9/skills/innovation-management",
+  "https://sfia-online.org/en/sfia-9/skills/budgeting-and-forecasting"
+ ],
+ "coverage": "Strong strategy and health coverage, but no architecture/technology roadmap, investment budget or emerging-technology view.",
+ "missing": [
+  {
+   "name": "Technology roadmap",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "STPL",
+   "why": "A CTO is expected to translate strategy into a multi-year sequenced roadmap of platform and architecture change."
+  },
+  {
+   "name": "Technology investment budget",
+   "type": "Dataset",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "BUDF",
+   "why": "CTOs own the engineering/technology budget and its allocation to the roadmap."
+  },
+  {
+   "name": "Emerging technology radar",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "EMRG",
+   "why": "Assessing and adopting/holding emerging technologies (e.g. AI) is a defining CTO responsibility."
+  }
+ ]
+}

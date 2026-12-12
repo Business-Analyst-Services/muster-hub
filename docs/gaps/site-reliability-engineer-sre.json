@@ -1,0 +1,53 @@
+{
+ "agent": "site-reliability-engineer-sre",
+ "sfiaSkills": [
+  {
+   "code": "AVMT",
+   "name": "Availability management"
+  },
+  {
+   "code": "CPMG",
+   "name": "Capacity management"
+  },
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "PBMG",
+   "name": "Problem management"
+  },
+  {
+   "code": "ITOP",
+   "name": "Infrastructure operations"
+  },
+  {
+   "code": "DEPL",
+   "name": "Deployment"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Strong SRE coverage; runbooks and capacity planning are missing.",
+ "missing": [
+  {
+   "name": "Runbooks and automated remediation",
+   "type": "Doc",
+   "system": "GitHub",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "ITOP",
+   "why": "Alerts must link to actionable runbooks; reducing toil is core SRE work."
+  },
+  {
+   "name": "Capacity plan and load test results",
+   "type": "Test",
+   "system": "Grafana",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "CPMG",
+   "why": "SREs forecast demand and validate headroom against SLOs."
+  }
+ ]
+}

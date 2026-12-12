@@ -1,0 +1,54 @@
+{
+ "agent": "technology-procurement",
+ "sfiaSkills": [
+  {
+   "code": "SORC",
+   "name": "Sourcing"
+  },
+  {
+   "code": "SUPP",
+   "name": "Supplier management"
+  },
+  {
+   "code": "ITCM",
+   "name": "Contract management"
+  },
+  {
+   "code": "FMIT",
+   "name": "Financial management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers market scan, plan, evaluation and contract records; RFx documents, evaluation recommendation report and supplier performance reviews are missing.",
+ "missing": [
+  {
+   "name": "RFx / approach-to-market documents",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "SORC",
+   "why": "Procurement roles draft the RFQ/RFT including requirements, evaluation criteria and conditions of contract."
+  },
+  {
+   "name": "Evaluation and recommendation report",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "SORC",
+   "why": "A formal value-for-money recommendation to the delegate is required to award a contract."
+  },
+  {
+   "name": "Supplier performance review",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "SUPP",
+   "why": "Ongoing supplier/KPI reviews and vendor risk tracking follow award and are standard accountabilities."
+  }
+ ]
+}

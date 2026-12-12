@@ -1,0 +1,54 @@
+{
+ "agent": "business-analysis",
+ "sfiaSkills": [
+  {
+   "code": "BUSA",
+   "name": "Business situation analysis"
+  },
+  {
+   "code": "REQM",
+   "name": "Requirements definition and management"
+  },
+  {
+   "code": "BPRE",
+   "name": "Business process improvement"
+  },
+  {
+   "code": "BSMO",
+   "name": "Business modelling"
+  },
+  {
+   "code": "RLMT",
+   "name": "Stakeholder relationship management"
+  },
+  {
+   "code": "FEAS",
+   "name": "Feasibility assessment"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Very strong coverage of requirements, process and validation outputs; only the problem-framing and business case end of the lifecycle is missing.",
+ "missing": [
+  {
+   "name": "Business case / options analysis",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "FEAS",
+   "why": "BAs routinely produce problem statements, options and cost-benefit analysis before requirements."
+  },
+  {
+   "name": "Current-state situation analysis (problem statement, root cause, gap analysis)",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "BUSA",
+   "why": "Situation analysis is the defining BUSA deliverable and precedes the BRD."
+  }
+ ]
+}

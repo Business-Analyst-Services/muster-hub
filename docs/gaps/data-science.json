@@ -1,0 +1,49 @@
+{
+ "agent": "data-science",
+ "sfiaSkills": [
+  {
+   "code": "DATS",
+   "name": "Data science"
+  },
+  {
+   "code": "MLNG",
+   "name": "Machine learning"
+  },
+  {
+   "code": "DAAN",
+   "name": "Data analytics"
+  },
+  {
+   "code": "AIDE",
+   "name": "Artificial intelligence (AI) and data ethics"
+  },
+  {
+   "code": "DENG",
+   "name": "Data engineering"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Good modelling coverage; lacks experiment evaluation and an AI/data ethics or bias assessment.",
+ "missing": [
+  {
+   "name": "Model evaluation and experiment report",
+   "type": "Test",
+   "system": "Jupyter",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "MLNG",
+   "why": "Validation metrics, baselines and A/B results justify model release."
+  },
+  {
+   "name": "Bias and ethics impact assessment",
+   "type": "Doc",
+   "system": "GitHub",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "AIDE",
+   "why": "Responsible-AI review of fairness and data use is increasingly mandatory."
+  }
+ ]
+}

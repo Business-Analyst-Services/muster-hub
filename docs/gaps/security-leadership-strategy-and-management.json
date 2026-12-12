@@ -1,0 +1,50 @@
+{
+ "agent": "security-leadership-strategy-and-management",
+ "sfiaSkills": [
+  {
+   "code": "SCTY",
+   "name": "Information security"
+  },
+  {
+   "code": "ITSP",
+   "name": "Strategic planning"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  },
+  {
+   "code": "BURM",
+   "name": "Risk management"
+  },
+  {
+   "code": "INAS",
+   "name": "Information assurance"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Strategy, policy and posture reporting are covered; the family-level PENT/VUAS/SCAD skills were wrong for a leadership role, and risk and compliance programme outputs are missing.",
+ "missing": [
+  {
+   "name": "Cyber risk register and treatment plan",
+   "type": "Record",
+   "system": "Vanta",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "BURM",
+   "why": "Security leaders own cyber risk identification, treatment and reporting."
+  },
+  {
+   "name": "Security improvement programme roadmap (e.g. Essential Eight / ISO 27001 uplift)",
+   "type": "Backlog",
+   "system": "Jira",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "ITSP",
+   "why": "Turning strategy into a tracked uplift programme is a core management deliverable."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "agent": "delivery-management",
+ "sfiaSkills": [
+  {
+   "code": "DEMG",
+   "name": "Delivery management"
+  },
+  {
+   "code": "PRMG",
+   "name": "Project management"
+  },
+  {
+   "code": "RLMT",
+   "name": "Stakeholder relationship management"
+  },
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  },
+  {
+   "code": "BURM",
+   "name": "Risk management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Planning, flow metrics and status are covered; risk/dependency management and continuous improvement are missing.",
+ "missing": [
+  {
+   "name": "Risks, issues and dependencies log",
+   "type": "Record",
+   "system": "Jira",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "BURM",
+   "why": "Delivery managers are expected to actively manage cross-team risks and dependencies."
+  },
+  {
+   "name": "Team health and improvement actions",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "DEMG",
+   "why": "Removing impediments and improving team practices is a core DM accountability (GDDaT/APSC)."
+  }
+ ]
+}

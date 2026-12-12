@@ -1,0 +1,53 @@
+{
+ "agent": "infrastructure-platform-management",
+ "sfiaSkills": [
+  {
+   "code": "ITMG",
+   "name": "Technology service management"
+  },
+  {
+   "code": "ITOP",
+   "name": "Infrastructure operations"
+  },
+  {
+   "code": "CPMG",
+   "name": "Capacity management"
+  },
+  {
+   "code": "AVMT",
+   "name": "Availability management"
+  },
+  {
+   "code": "CFMG",
+   "name": "Configuration management"
+  },
+  {
+   "code": "COPL",
+   "name": "Continuity management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Roadmap, change, cost/capacity and health are covered; DR/continuity and configuration baseline are missing.",
+ "missing": [
+  {
+   "name": "Disaster recovery and continuity plan",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "COPL",
+   "why": "Platform managers are accountable for tested recovery plans and RTO/RPO."
+  },
+  {
+   "name": "Configuration (CMDB) baseline",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "CFMG",
+   "why": "An accurate configuration inventory underpins change, incident and audit."
+  }
+ ]
+}

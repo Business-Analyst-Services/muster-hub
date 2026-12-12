@@ -1,0 +1,54 @@
+{
+ "agent": "security-operations",
+ "sfiaSkills": [
+  {
+   "code": "SCAD",
+   "name": "Security operations"
+  },
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "THIN",
+   "name": "Threat intelligence"
+  },
+  {
+   "code": "DGFS",
+   "name": "Digital forensics"
+  },
+  {
+   "code": "VUAS",
+   "name": "Vulnerability assessment"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/security-operations",
+  "https://sfia-online.org/en/sfia-9/skills/incident-management",
+  "https://sfia-online.org/en/sfia-9/skills/threat-intelligence",
+  "https://sfia-online.org/en/sfia-9/skills/digital-forensics",
+  "https://sfia-online.org/en/sfia-9/skills/vulnerability-assessment"
+ ],
+ "coverage": "Covers triage, investigation, escalation and threat intel; detection engineering content and response playbooks are missing.",
+ "missing": [
+  {
+   "name": "Detection rules and use cases",
+   "type": "Code",
+   "system": "Splunk",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "SCAD",
+   "why": "SOC analysts are expected to build and tune detections, not just triage alerts."
+  },
+  {
+   "name": "Incident response playbooks",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "USUP",
+   "why": "Standard playbooks (phishing, malware, account compromise) are core SOC artefacts."
+  }
+ ]
+}

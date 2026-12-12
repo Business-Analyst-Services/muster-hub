@@ -1,0 +1,54 @@
+{
+ "agent": "project-delivery-practice-management",
+ "sfiaSkills": [
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  },
+  {
+   "code": "POMG",
+   "name": "Portfolio management"
+  },
+  {
+   "code": "QUAS",
+   "name": "Quality assurance"
+  },
+  {
+   "code": "PDSV",
+   "name": "Professional development"
+  },
+  {
+   "code": "PRMG",
+   "name": "Project management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/methods-and-tools",
+  "https://sfia-online.org/en/sfia-9/skills/portfolio-management",
+  "https://sfia-online.org/en/sfia-9/skills/quality-assurance",
+  "https://sfia-online.org/en/sfia-9/skills/professional-development",
+  "https://sfia-online.org/en/sfia-9/skills/project-management"
+ ],
+ "coverage": "Covers standards and portfolio reporting; missing project assurance/health checks and PM capability development.",
+ "missing": [
+  {
+   "name": "Project assurance health check",
+   "type": "Record",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "QUAS",
+   "why": "PMO/practice leads run stage-gate and health-check reviews to assure delivery against the method."
+  },
+  {
+   "name": "PM capability and development framework",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "PDSV",
+   "why": "Practice leads are accountable for building PM capability, career paths and training."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "agent": "testing-practice-management",
+ "sfiaSkills": [
+  {
+   "code": "QUMG",
+   "name": "Quality management"
+  },
+  {
+   "code": "QUAS",
+   "name": "Quality assurance"
+  },
+  {
+   "code": "TEST",
+   "name": "Functional testing"
+  },
+  {
+   "code": "NFTS",
+   "name": "Non-functional testing"
+  },
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Standards and coverage are covered; test strategy, practice metrics and non-functional testing approach are missing.",
+ "missing": [
+  {
+   "name": "Test strategy",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "QUMG",
+   "why": "Organisation-level test strategy defines levels, risk approach and entry/exit criteria."
+  },
+  {
+   "name": "Quality metrics dashboard",
+   "type": "Dashboard",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "QUAS",
+   "why": "Practice leads report defect leakage, automation rate and escape trends."
+  },
+  {
+   "name": "Non-functional testing approach",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "NFTS",
+   "why": "Performance, security and accessibility testing standards sit with the test practice."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "agent": "data-architecture",
+ "sfiaSkills": [
+  {
+   "code": "DTAN",
+   "name": "Data modelling and design"
+  },
+  {
+   "code": "STPL",
+   "name": "Enterprise and business architecture"
+  },
+  {
+   "code": "DATM",
+   "name": "Data management"
+  },
+  {
+   "code": "DBDS",
+   "name": "Database design"
+  },
+  {
+   "code": "ARCH",
+   "name": "Solution architecture"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Covers modelling, schema, dictionary, lineage and decisions well; missing the target-state data architecture and standards.",
+ "missing": [
+  {
+   "name": "Target-state data architecture and roadmap",
+   "type": "Diagram",
+   "system": "Lucid",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "STPL",
+   "why": "Data architects are hired to define the enterprise/domain target data landscape and transition."
+  },
+  {
+   "name": "Data modelling and integration standards",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "DATM",
+   "why": "Naming, modelling and integration standards are a core governance output of the role."
+  }
+ ]
+}

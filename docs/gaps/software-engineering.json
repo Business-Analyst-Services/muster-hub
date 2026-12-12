@@ -1,0 +1,31 @@
+{
+ "agent": "software-engineering",
+ "sfiaSkills": [
+  {
+   "code": "PROG",
+   "name": "Programming/software development"
+  },
+  {
+   "code": "SWDN",
+   "name": "Software design"
+  },
+  {
+   "code": "SINT",
+   "name": "Systems integration and build"
+  },
+  {
+   "code": "TEST",
+   "name": "Functional testing"
+  },
+  {
+   "code": "DESN",
+   "name": "Systems design"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Comprehensive coverage of code, tests, analysis, API and design; no core gaps.",
+ "missing": []
+}

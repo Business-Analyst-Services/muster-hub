@@ -1,0 +1,49 @@
+{
+ "agent": "network-architecture",
+ "sfiaSkills": [
+  {
+   "code": "NTDS",
+   "name": "Network design"
+  },
+  {
+   "code": "IFDN",
+   "name": "Infrastructure design"
+  },
+  {
+   "code": "ARCH",
+   "name": "Solution architecture"
+  },
+  {
+   "code": "SCTY",
+   "name": "Information security"
+  },
+  {
+   "code": "CPMG",
+   "name": "Capacity management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Design, diagrams, IaC and options are well covered; network security segmentation and capacity are missing.",
+ "missing": [
+  {
+   "name": "Network security and segmentation design",
+   "type": "Design",
+   "system": "Lucid",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "SCTY",
+   "why": "Firewall zones, segmentation and access policies are a core network architecture output."
+  },
+  {
+   "name": "Network capacity and resilience plan",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "CPMG",
+   "why": "Bandwidth, redundancy and growth sizing is expected in network architecture."
+  }
+ ]
+}

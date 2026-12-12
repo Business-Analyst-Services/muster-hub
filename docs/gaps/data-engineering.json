@@ -1,0 +1,54 @@
+{
+ "agent": "data-engineering",
+ "sfiaSkills": [
+  {
+   "code": "DENG",
+   "name": "Data engineering"
+  },
+  {
+   "code": "DTAN",
+   "name": "Data modelling and design"
+  },
+  {
+   "code": "DBDS",
+   "name": "Database design"
+  },
+  {
+   "code": "DATM",
+   "name": "Data management"
+  },
+  {
+   "code": "PROG",
+   "name": "Programming/software development"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/data-engineering",
+  "https://sfia-online.org/en/sfia-9/skills/data-modelling-and-design",
+  "https://sfia-online.org/en/sfia-9/skills/database-design",
+  "https://sfia-online.org/en/sfia-9/skills/data-management",
+  "https://sfia-online.org/en/sfia-9/skills/programming-software-development"
+ ],
+ "coverage": "Code-centric outputs cover build well but miss data quality testing and the data model/lineage documentation expected of pipelines.",
+ "missing": [
+  {
+   "name": "Data quality tests",
+   "type": "Test",
+   "system": "dbt",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "DENG",
+   "why": "Automated freshness, uniqueness and validity tests are a standard expectation for every production pipeline."
+  },
+  {
+   "name": "Data model and lineage documentation",
+   "type": "Diagram",
+   "system": "dbt",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "DTAN",
+   "why": "Engineers are expected to publish models and lineage (dbt docs/catalogue) so consumers can trust and find data."
+  }
+ ]
+}

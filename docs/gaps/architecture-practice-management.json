@@ -1,0 +1,50 @@
+{
+ "agent": "architecture-practice-management",
+ "sfiaSkills": [
+  {
+   "code": "STPL",
+   "name": "Enterprise and business architecture"
+  },
+  {
+   "code": "ARCH",
+   "name": "Solution architecture"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  },
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  },
+  {
+   "code": "OCDV",
+   "name": "Organisational capability development"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Standards, review packs and reference diagrams are covered, but the practice-level governance artefacts (decisions/waivers, roadmap, capability) are missing; the Miro 'review board' duplicates the review pack.",
+ "missing": [
+  {
+   "name": "Architecture decision and dispensation register",
+   "type": "Record",
+   "system": "Confluence",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "GOVN",
+   "why": "An ARB practice is accountable for recording decisions, waivers and conditions against standards."
+  },
+  {
+   "name": "Architecture practice roadmap and capability plan",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "OCDV",
+   "why": "Practice leads own the architecture operating model, maturity uplift and skills plan."
+  }
+ ]
+}

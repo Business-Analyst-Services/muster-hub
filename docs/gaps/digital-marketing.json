@@ -1,0 +1,46 @@
+{
+ "agent": "digital-marketing",
+ "sfiaSkills": [
+  {
+   "code": "DIGM",
+   "name": "Digital marketing"
+  },
+  {
+   "code": "MKCM",
+   "name": "Marketing campaign management"
+  },
+  {
+   "code": "MRCH",
+   "name": "Market research"
+  },
+  {
+   "code": "BRMG",
+   "name": "Brand management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Campaign planning, creative and funnel reporting are covered; SEO/paid channel and audience research artefacts are missing.",
+ "missing": [
+  {
+   "name": "SEO and paid search plan",
+   "type": "Doc",
+   "system": "Google Ads / Google Search Console",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "DIGM",
+   "why": "Search and paid channel management is a core expectation in digital marketing roles."
+  },
+  {
+   "name": "Audience personas and segmentation",
+   "type": "Doc",
+   "system": "HubSpot",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "MRCH",
+   "why": "Campaigns depend on defined target segments from market research."
+  }
+ ]
+}

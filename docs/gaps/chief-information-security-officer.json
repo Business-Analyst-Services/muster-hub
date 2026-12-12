@@ -1,0 +1,59 @@
+{
+ "agent": "chief-information-security-officer",
+ "sfiaSkills": [
+  {
+   "code": "ITSP",
+   "name": "Strategic planning"
+  },
+  {
+   "code": "SCTY",
+   "name": "Information security"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  },
+  {
+   "code": "BURM",
+   "name": "Risk management"
+  },
+  {
+   "code": "INAS",
+   "name": "Information assurance"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Good on posture reporting and board communication but lacks the strategy, risk appetite and policy artefacts a CISO owns.",
+ "missing": [
+  {
+   "name": "Information security strategy and roadmap",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "L",
+   "priority": "Must",
+   "sfia": "ITSP",
+   "why": "A CISO is accountable for the multi-year security strategy and investment roadmap."
+  },
+  {
+   "name": "Enterprise cyber risk register and risk appetite statement",
+   "type": "Record",
+   "system": "Vanta",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "BURM",
+   "why": "CISOs own top cyber risks, treatment and appetite reporting to the board/risk committee."
+  },
+  {
+   "name": "Information security policy framework",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "SCTY",
+   "why": "Approval and ownership of the ISMS policy set sits with the CISO."
+  }
+ ]
+}

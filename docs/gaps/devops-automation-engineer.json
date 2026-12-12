@@ -1,0 +1,54 @@
+{
+ "agent": "devops-automation-engineer",
+ "sfiaSkills": [
+  {
+   "code": "DEPL",
+   "name": "Deployment"
+  },
+  {
+   "code": "RELM",
+   "name": "Release management"
+  },
+  {
+   "code": "SINT",
+   "name": "Systems integration and build"
+  },
+  {
+   "code": "ITOP",
+   "name": "Infrastructure operations"
+  },
+  {
+   "code": "SCAD",
+   "name": "Security operations"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/deployment",
+  "https://sfia-online.org/en/sfia-9/skills/release-and-deployment",
+  "https://sfia-online.org/en/sfia-9/skills/systems-integration-and-build",
+  "https://sfia-online.org/en/sfia-9/skills/infrastructure-operations",
+  "https://sfia-online.org/en/sfia-9/skills/security-operations"
+ ],
+ "coverage": "Covers pipelines, IaC, scanning and DORA metrics thoroughly; operational runbooks and release/rollback procedures are the main gap.",
+ "missing": [
+  {
+   "name": "Deployment runbook and rollback procedure",
+   "type": "Doc",
+   "system": "GitHub",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "RELM",
+   "why": "Hiring managers expect documented release, rollback and recovery steps alongside automated pipelines."
+  },
+  {
+   "name": "Monitoring and alerting configuration",
+   "type": "Code",
+   "system": "Datadog",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "ITOP",
+   "why": "DevOps engineers typically codify dashboards and alerts for what they deploy."
+  }
+ ]
+}

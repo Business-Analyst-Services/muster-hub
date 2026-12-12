@@ -1,0 +1,50 @@
+{
+ "agent": "content-design",
+ "sfiaSkills": [
+  {
+   "code": "INCA",
+   "name": "Content design and authoring"
+  },
+  {
+   "code": "ICPM",
+   "name": "Content publishing"
+  },
+  {
+   "code": "UNAN",
+   "name": "User experience analysis"
+  },
+  {
+   "code": "HCEV",
+   "name": "User experience design"
+  },
+  {
+   "code": "ACIN",
+   "name": "Accessibility and inclusion"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Interface copy, style guide and help content cover most of the role; content structure and audit artefacts are absent.",
+ "missing": [
+  {
+   "name": "Content audit and inventory",
+   "type": "Dataset",
+   "system": "Excel / Airtable",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "INCA",
+   "why": "Content designers routinely audit existing content to identify gaps, duplication and quality issues."
+  },
+  {
+   "name": "Content model and information architecture",
+   "type": "Diagram",
+   "system": "Figma",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "HCEV",
+   "why": "Structuring content types and navigation is a standard content design deliverable."
+  }
+ ]
+}

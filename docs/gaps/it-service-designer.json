@@ -1,0 +1,54 @@
+{
+ "agent": "it-service-designer",
+ "sfiaSkills": [
+  {
+   "code": "DESN",
+   "name": "Systems design"
+  },
+  {
+   "code": "SLMO",
+   "name": "Service level management"
+  },
+  {
+   "code": "SCMG",
+   "name": "Service catalogue management"
+  },
+  {
+   "code": "SEAC",
+   "name": "Service acceptance"
+  },
+  {
+   "code": "CEXP",
+   "name": "Customer experience"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/systems-design",
+  "https://sfia-online.org/en/sfia-9/skills/service-level-management",
+  "https://sfia-online.org/en/sfia-9/skills/service-catalogue-management",
+  "https://sfia-online.org/en/sfia-9/skills/service-acceptance",
+  "https://sfia-online.org/en/sfia-9/skills/customer-experience"
+ ],
+ "coverage": "Service design package, process models and catalogue entry cover core design; SLAs/service levels and acceptance criteria are not explicit.",
+ "missing": [
+  {
+   "name": "Service level targets and SLA/OLA draft",
+   "type": "Doc",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "SLMO",
+   "why": "Defining service levels and supporting OLAs is a core part of designing a service."
+  },
+  {
+   "name": "Service acceptance criteria",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "SEAC",
+   "why": "Designers set the operational readiness criteria the service must meet to go live."
+  }
+ ]
+}

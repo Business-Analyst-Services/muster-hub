@@ -1,0 +1,49 @@
+{
+ "agent": "devops-practice-management",
+ "sfiaSkills": [
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  },
+  {
+   "code": "SLEN",
+   "name": "Systems and software lifecycle engineering"
+  },
+  {
+   "code": "DEPL",
+   "name": "Deployment"
+  },
+  {
+   "code": "MEAS",
+   "name": "Measurement"
+  },
+  {
+   "code": "OCDV",
+   "name": "Organisational capability development"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers standards, DORA metrics and improvement backlog; a practice roadmap/maturity assessment and pipeline templates are missing.",
+ "missing": [
+  {
+   "name": "DevOps maturity assessment and practice roadmap",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "OCDV",
+   "why": "Practice leads are expected to baseline capability across teams and set a roadmap for improving it."
+  },
+  {
+   "name": "Reference CI/CD pipeline templates",
+   "type": "Code",
+   "system": "GitHub",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "METL",
+   "why": "Practice management typically owns reusable golden-path pipeline templates that operationalise the standards."
+  }
+ ]
+}

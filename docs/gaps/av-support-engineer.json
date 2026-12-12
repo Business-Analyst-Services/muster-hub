@@ -1,0 +1,58 @@
+{
+ "agent": "av-support-engineer",
+ "sfiaSkills": [
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "HSIN",
+   "name": "Systems installation and removal"
+  },
+  {
+   "code": "CSMG",
+   "name": "Customer service support"
+  },
+  {
+   "code": "ASMG",
+   "name": "Asset management"
+  },
+  {
+   "code": "NTAS",
+   "name": "Network support"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers ticket resolution and troubleshooting but lacks the asset, preventive maintenance and room-readiness records AV support roles are measured on.",
+ "missing": [
+  {
+   "name": "AV asset and room inventory register",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "ASMG",
+   "why": "AV support engineers maintain the equipment/room register (serials, firmware, warranty) used for support and lifecycle planning."
+  },
+  {
+   "name": "Preventive maintenance and room check log",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "HSIN",
+   "why": "Routine meeting-room/AV checks and firmware updates are a core advertised duty that prevents incidents."
+  },
+  {
+   "name": "Event / VC support run sheet",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "CSMG",
+   "why": "Advertised roles commonly include set-up and live support for executive meetings and events, driven by a run sheet."
+  }
+ ]
+}

@@ -98,7 +98,7 @@ export function buildSite({ clientId = 'example-co', outDir }) {
     const t = p.toolsFor(a.id);
     const outs = r.byAgent(a.id);
     put(`agents/${a.id}.html`, page(a.id, `<p class="crumb"><a href="../agents.html">Agents</a> › ${esc(a.roleFamily)}</p><h1>${esc(a.id)}</h1><p>${esc(a.why)}</p>
-<div class="meta">${pill(a.ppnPriority)} <span>SFIA 9: ${a.sfiaSkills.map(esc).join(', ') || '—'}</span><span>${outs.length} outputs · ${outs.reduce((s, o) => s + o.buildDays, 0)} days</span></div>
+<div class="meta">${pill(a.ppnPriority)} <span>SFIA 9: ${(a.sfia || a.sfiaSkills.map((c) => ({ code: c, name: '' }))).map((x) => `<b>${esc(x.code)}</b> ${esc(x.name)}`).join(' · ') || '—'}</span><span>${outs.length} outputs · ${outs.reduce((s, o) => s + o.buildDays, 0)} days</span></div>
 <h2>Tools for ${esc(client.name)}</h2><div class="tools">${t.tools.map((x) => `<span class="tool ${x.builtIn ? 'built' : ''}">${esc(x.name)} <small>${x.access}</small></span>`).join('')}</div>
 ${t.unavailable.length ? `<p class="warn">Not connected, no fallback: ${t.unavailable.map(esc).join(', ')}</p>` : ''}${t.notes.length ? `<ul class="notes">${t.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
 <h2>Outputs</h2><table><thead><tr><th>Output</th><th>Type</th><th>System</th><th>Size</th></tr></thead><tbody>${outs.map((o) => `<tr><td><a href="../outputs/${a.id}/${slug(o.name)}.html">${esc(o.name)}</a></td><td>${esc(o.type)}</td><td>${esc(o.system)}</td><td>${o.size}</td></tr>`).join('')}</tbody></table>`, 1, 'outputs.html'));
@@ -138,7 +138,7 @@ ${t.unavailable.length ? `<p class="warn">Not connected, no fallback: ${t.unavai
   const clients = readdirSync(join(DATA, 'clients')).filter((f) => f.endsWith('.json')).map((f) => loadClient(f.slice(0, -5)));
   const bundle = {
     clients: clients.map((c) => ({ id: c.id, name: c.name, writeAccess: c.writeAccess })),
-    agents: r.agents.map(({ id, roleFamily, ppnPriority, sfiaSkills, why }) => ({ id, roleFamily, ppnPriority, sfiaSkills, why })),
+    agents: r.agents.map(({ id, roleFamily, ppnPriority, sfiaSkills, sfia, why }) => ({ id, roleFamily, ppnPriority, sfiaSkills: sfia ? sfia.map((x) => `${x.code} ${x.name}`) : sfiaSkills, why })),
     outputs: r.outputs, samples: r.samples,
     tools: Object.fromEntries(clients.map((c) => [c.id, Object.fromEntries(r.agents.map((a) => [a.id, resolveTools(r, c, a.id)]))])),
     system: Object.fromEntries(clients.map((c) => [c.id, Object.fromEntries(r.outputs.map((o) => [o.id, systemFor(r, c, o)]))])),

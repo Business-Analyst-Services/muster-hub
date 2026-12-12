@@ -1,0 +1,50 @@
+{
+ "agent": "application-platform-management",
+ "sfiaSkills": [
+  {
+   "code": "ASUP",
+   "name": "Application support"
+  },
+  {
+   "code": "RELM",
+   "name": "Release management"
+  },
+  {
+   "code": "CHMG",
+   "name": "Change control"
+  },
+  {
+   "code": "PBMG",
+   "name": "Problem management"
+  },
+  {
+   "code": "CFMG",
+   "name": "Configuration management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Good coverage of release, change and health reporting; lacks problem records and support documentation.",
+ "missing": [
+  {
+   "name": "Problem records and known error log",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "PBMG",
+   "why": "Recurring application incidents need root-cause analysis and known-error tracking, central to application support."
+  },
+  {
+   "name": "Application support runbook",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "ASUP",
+   "why": "Support procedures and operational documentation are a standard accountability of the application support role."
+  }
+ ]
+}

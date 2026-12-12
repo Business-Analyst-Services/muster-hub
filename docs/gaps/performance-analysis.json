@@ -1,0 +1,49 @@
+{
+ "agent": "performance-analysis",
+ "sfiaSkills": [
+  {
+   "code": "PEMT",
+   "name": "Performance management"
+  },
+  {
+   "code": "MEAS",
+   "name": "Measurement"
+  },
+  {
+   "code": "BINT",
+   "name": "Business intelligence"
+  },
+  {
+   "code": "VISL",
+   "name": "Data visualisation"
+  },
+  {
+   "code": "DAAN",
+   "name": "Data analytics"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers dashboards, KPI definitions and reporting; a measurement framework/benefits baseline and insight recommendations are partly missing.",
+ "missing": [
+  {
+   "name": "Performance measurement framework and baseline",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "MEAS",
+   "why": "Analysts are expected to define the logic model, targets and baseline before reporting against KPIs."
+  },
+  {
+   "name": "Insight and recommendations report",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "DAAN",
+   "why": "Performance analysts are hired to turn data into analysed findings and recommended actions, not just dashboards."
+  }
+ ]
+}

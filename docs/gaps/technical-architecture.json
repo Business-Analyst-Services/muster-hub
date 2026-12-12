@@ -1,0 +1,49 @@
+{
+ "agent": "technical-architecture",
+ "sfiaSkills": [
+  {
+   "code": "ARCH",
+   "name": "Solution architecture"
+  },
+  {
+   "code": "IFDN",
+   "name": "Infrastructure design"
+  },
+  {
+   "code": "DESN",
+   "name": "Systems design"
+  },
+  {
+   "code": "EMRG",
+   "name": "Emerging technology monitoring"
+  },
+  {
+   "code": "SINT",
+   "name": "Systems integration and build"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Document, diagrams, modules, standards and container design are covered; ADRs and non-functional requirements are missing.",
+ "missing": [
+  {
+   "name": "Architecture decision records",
+   "type": "Record",
+   "system": "GitHub",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "ARCH",
+   "why": "Recording technology decisions and trade-offs is a baseline expectation."
+  },
+  {
+   "name": "Non-functional requirements and sizing",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "IFDN",
+   "why": "Performance, availability and scalability targets drive infrastructure design."
+  }
+ ]
+}

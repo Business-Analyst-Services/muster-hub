@@ -1,0 +1,59 @@
+{
+ "agent": "project-delivery",
+ "sfiaSkills": [
+  {
+   "code": "PRMG",
+   "name": "Project management"
+  },
+  {
+   "code": "BURM",
+   "name": "Risk management"
+  },
+  {
+   "code": "RLMT",
+   "name": "Stakeholder relationship management"
+  },
+  {
+   "code": "BENM",
+   "name": "Benefits management"
+  },
+  {
+   "code": "PROF",
+   "name": "Portfolio, programme and project support"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Core plan, RAID, status and closure are covered; initiation and governance artefacts are missing.",
+ "missing": [
+  {
+   "name": "Project initiation document / charter",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "PRMG",
+   "why": "Every PM is expected to produce scope, objectives, governance and success criteria up front."
+  },
+  {
+   "name": "Budget and cost tracker",
+   "type": "Dataset",
+   "system": "Microsoft 365",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "PRMG",
+   "why": "Financial tracking against baseline is a standard PM accountability."
+  },
+  {
+   "name": "Stakeholder engagement and communications plan",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "RLMT",
+   "why": "Hiring managers expect PMs to plan stakeholder management."
+  }
+ ]
+}

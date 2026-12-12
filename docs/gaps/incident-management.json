@@ -1,0 +1,54 @@
+{
+ "agent": "incident-management",
+ "sfiaSkills": [
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "PBMG",
+   "name": "Problem management"
+  },
+  {
+   "code": "AVMT",
+   "name": "Availability management"
+  },
+  {
+   "code": "RLMT",
+   "name": "Stakeholder relationship management"
+  },
+  {
+   "code": "ITMG",
+   "name": "Technology service management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/incident-management",
+  "https://sfia-online.org/en/sfia-9/skills/problem-management",
+  "https://sfia-online.org/en/sfia-9/skills/availability-management",
+  "https://sfia-online.org/en/sfia-9/skills/stakeholder-relationship-management",
+  "https://sfia-online.org/en/sfia-9/skills/technology-service-management"
+ ],
+ "coverage": "Covers the incident lifecycle end-to-end; problem records and runbooks that prevent recurrence are missing. (Current skills were security-family and wrong for an ITSM incident role.)",
+ "missing": [
+  {
+   "name": "Problem record and known error",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "PBMG",
+   "why": "Post-incident root causes must be tracked as problems/known errors to drive permanent fixes."
+  },
+  {
+   "name": "Incident response runbook",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "USUP",
+   "why": "Major incident managers maintain playbooks for triage, roles and escalation."
+  }
+ ]
+}

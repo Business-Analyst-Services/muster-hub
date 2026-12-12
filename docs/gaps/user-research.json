@@ -1,0 +1,49 @@
+{
+ "agent": "user-research",
+ "sfiaSkills": [
+  {
+   "code": "URCH",
+   "name": "User research"
+  },
+  {
+   "code": "UNAN",
+   "name": "User experience analysis"
+  },
+  {
+   "code": "USEV",
+   "name": "User experience evaluation"
+  },
+  {
+   "code": "ACIN",
+   "name": "Accessibility and inclusion"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/user-research",
+  "https://sfia-online.org/en/sfia-9/skills/user-experience-analysis",
+  "https://sfia-online.org/en/sfia-9/skills/user-experience-evaluation",
+  "https://sfia-online.org/en/sfia-9/skills/accessibility-and-inclusion"
+ ],
+ "coverage": "Plan, guide, synthesis and insights are well covered; usability testing results and journey mapping are not explicit.",
+ "missing": [
+  {
+   "name": "Usability test report",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "USEV",
+   "why": "Evaluative usability testing with task success findings is a core researcher deliverable distinct from discovery insights."
+  },
+  {
+   "name": "Current-state journey map",
+   "type": "Diagram",
+   "system": "Miro",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "UNAN",
+   "why": "Researchers commonly produce as-is journey maps to communicate pain points to teams."
+  }
+ ]
+}

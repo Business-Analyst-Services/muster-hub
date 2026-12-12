@@ -1,0 +1,50 @@
+{
+ "agent": "machine-learning-engineering",
+ "sfiaSkills": [
+  {
+   "code": "MLNG",
+   "name": "Machine learning"
+  },
+  {
+   "code": "PROG",
+   "name": "Programming/software development"
+  },
+  {
+   "code": "DENG",
+   "name": "Data engineering"
+  },
+  {
+   "code": "DEPL",
+   "name": "Deployment"
+  },
+  {
+   "code": "AIDE",
+   "name": "Artificial intelligence (AI) and data ethics"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Pipeline, deployment, registry and monitoring give strong MLOps coverage; evaluation and model documentation are missing.",
+ "missing": [
+  {
+   "name": "Model evaluation report",
+   "type": "Doc",
+   "system": "MLflow / Jupyter",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "MLNG",
+   "why": "Offline evaluation against metrics and baselines is required before promotion."
+  },
+  {
+   "name": "Model card",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "AIDE",
+   "why": "Documenting intended use, limitations and bias is expected for responsible AI release."
+  }
+ ]
+}

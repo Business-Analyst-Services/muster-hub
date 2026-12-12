@@ -1,0 +1,50 @@
+{
+ "agent": "agile-change-agents",
+ "sfiaSkills": [
+  {
+   "code": "OCEN",
+   "name": "Organisational change enablement"
+  },
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  },
+  {
+   "code": "OFCL",
+   "name": "Organisational facilitation"
+  },
+  {
+   "code": "DEMG",
+   "name": "Delivery management"
+  },
+  {
+   "code": "CIPM",
+   "name": "Organisational change management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Covers team-level ceremony facilitation well but omits the agile coaching and ways-of-working change outputs the role is hired for.",
+ "missing": [
+  {
+   "name": "Agile maturity assessment and coaching plan",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "METL",
+   "why": "Agile coaches are expected to baseline team/organisation agile maturity and plan coaching interventions."
+  },
+  {
+   "name": "Ways-of-working improvement backlog",
+   "type": "Backlog",
+   "system": "Jira",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "OCEN",
+   "why": "Tracks adoption impediments and practice changes beyond single-team retro actions."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "agent": "data-operations",
+ "sfiaSkills": [
+  {
+   "code": "DENG",
+   "name": "Data engineering"
+  },
+  {
+   "code": "ITOP",
+   "name": "Infrastructure operations"
+  },
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "DATM",
+   "name": "Data management"
+  },
+  {
+   "code": "PBMG",
+   "name": "Problem management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Monitoring, incidents, freshness checks and runbook give strong coverage; quality rules and lineage documentation are thin.",
+ "missing": [
+  {
+   "name": "Data quality rules and test suite",
+   "type": "Test",
+   "system": "dbt / Great Expectations",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "DATM",
+   "why": "Automated validation beyond freshness is a core data operations control."
+  }
+ ]
+}

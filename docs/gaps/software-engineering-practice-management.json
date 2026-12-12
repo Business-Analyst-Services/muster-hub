@@ -1,0 +1,54 @@
+{
+ "agent": "software-engineering-practice-management",
+ "sfiaSkills": [
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  },
+  {
+   "code": "QUAS",
+   "name": "Quality assurance"
+  },
+  {
+   "code": "PDSV",
+   "name": "Professional development"
+  },
+  {
+   "code": "SWDN",
+   "name": "Software design"
+  },
+  {
+   "code": "PROG",
+   "name": "Programming/software development"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/methods-and-tools",
+  "https://sfia-online.org/en/sfia-9/skills/quality-assurance",
+  "https://sfia-online.org/en/sfia-9/skills/professional-development",
+  "https://sfia-online.org/en/sfia-9/skills/software-design",
+  "https://sfia-online.org/en/sfia-9/skills/programming-software-development"
+ ],
+ "coverage": "Covers standards, quality and repo health; missing engineering career framework and architecture decision governance.",
+ "missing": [
+  {
+   "name": "Engineering career and competency framework",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "PDSV",
+   "why": "Practice leads own engineer levelling, growth paths and capability development."
+  },
+  {
+   "name": "Architecture decision records guidance",
+   "type": "Doc",
+   "system": "GitHub",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "SWDN",
+   "why": "Practices typically standardise ADRs and design review so design quality is governed consistently."
+  }
+ ]
+}

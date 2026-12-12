@@ -12,6 +12,7 @@ const Agent = z.object({
   roleFamily: z.string(),
   ppnPriority: z.enum(['High', 'Medium', 'Low', 'Not needed']),
   sfiaSkills: z.array(z.string()),
+  sfia: z.array(z.object({ code: z.string(), name: z.string() })).optional(),
   repoTools: z.array(z.string()),
   recommendedTools: z.array(z.string()).min(1),
   missingFromRepo: z.array(z.string()),

@@ -1,0 +1,50 @@
+{
+ "agent": "workforce-planning",
+ "sfiaSkills": [
+  {
+   "code": "WFPL",
+   "name": "Workforce planning"
+  },
+  {
+   "code": "RESC",
+   "name": "Resourcing"
+  },
+  {
+   "code": "JADN",
+   "name": "Job analysis and design"
+  },
+  {
+   "code": "OCDV",
+   "name": "Organisational capability development"
+  },
+  {
+   "code": "MEAS",
+   "name": "Measurement"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Plan, skills model, headcount data and dashboard cover the core; scenario modelling and gap actions are missing.",
+ "missing": [
+  {
+   "name": "Workforce scenario model",
+   "type": "Dataset",
+   "system": "Excel",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "WFPL",
+   "why": "Modelling demand scenarios (growth, automation, budget) is central to strategic workforce planning."
+  },
+  {
+   "name": "Capability gap action plan",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "OCDV",
+   "why": "Plans translate supply-demand gaps into build/buy/borrow actions."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "agent": "agile-product-management",
+ "sfiaSkills": [
+  {
+   "code": "PROD",
+   "name": "Product management"
+  },
+  {
+   "code": "DEMG",
+   "name": "Delivery management"
+  },
+  {
+   "code": "REQM",
+   "name": "Requirements definition and management"
+  },
+  {
+   "code": "BENM",
+   "name": "Benefits management"
+  },
+  {
+   "code": "URCH",
+   "name": "User research"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/product-management",
+  "https://sfia-online.org/en/sfia-9/skills/delivery-management",
+  "https://sfia-online.org/en/sfia-9/skills/requirements-definition-and-management",
+  "https://sfia-online.org/en/sfia-9/skills/benefits-management",
+  "https://sfia-online.org/en/sfia-9/skills/user-research"
+ ],
+ "coverage": "Covers backlog, sprint and discovery work well but lacks the product vision/roadmap and release plan a product manager owns.",
+ "missing": [
+  {
+   "name": "Product vision and roadmap",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "PROD",
+   "why": "Hiring managers expect the PM to own a product vision and Now/Next/Later roadmap that sprint goals ladder up to."
+  },
+  {
+   "name": "Release plan",
+   "type": "Backlog",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "DEMG",
+   "why": "Agile PMs plan and communicate releases across sprints, which the sprint-goal output does not cover."
+  }
+ ]
+}

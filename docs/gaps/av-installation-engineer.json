@@ -1,0 +1,49 @@
+{
+ "agent": "av-installation-engineer",
+ "sfiaSkills": [
+  {
+   "code": "HSIN",
+   "name": "Systems installation and removal"
+  },
+  {
+   "code": "NTAS",
+   "name": "Network support"
+  },
+  {
+   "code": "CFMG",
+   "name": "Configuration management"
+  },
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/systems-installation-removal",
+  "https://sfia-online.org/en/sfia-9/skills/network-support",
+  "https://sfia-online.org/en/sfia-9/skills/configuration-management",
+  "https://sfia-online.org/en/sfia-9/skills/incident-management"
+ ],
+ "coverage": "Covers work orders and commissioning but omits the as-built handover and asset records an installer must deliver at completion.",
+ "missing": [
+  {
+   "name": "As-built documentation and handover pack",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "HSIN",
+   "why": "Installation is not complete until as-built drawings, settings and handover sign-off are given to support."
+  },
+  {
+   "name": "AV asset and configuration records",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "CFMG",
+   "why": "Installed devices, firmware and IP settings must be recorded in the CMDB for support and lifecycle."
+  }
+ ]
+}

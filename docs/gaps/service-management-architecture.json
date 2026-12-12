@@ -1,0 +1,54 @@
+{
+ "agent": "service-management-architecture",
+ "sfiaSkills": [
+  {
+   "code": "ITMG",
+   "name": "Technology service management"
+  },
+  {
+   "code": "ARCH",
+   "name": "Solution architecture"
+  },
+  {
+   "code": "METL",
+   "name": "Methods and tools"
+  },
+  {
+   "code": "SLMO",
+   "name": "Service level management"
+  },
+  {
+   "code": "CFMG",
+   "name": "Configuration management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/technology-service-management",
+  "https://sfia-online.org/en/sfia-9/skills/solution-architecture",
+  "https://sfia-online.org/en/sfia-9/skills/methods-and-tools",
+  "https://sfia-online.org/en/sfia-9/skills/service-level-management",
+  "https://sfia-online.org/en/sfia-9/skills/configuration-management"
+ ],
+ "coverage": "Architecture, process/tool diagrams and ServiceNow design are well covered; the CMDB/configuration data model and the roadmap are missing.",
+ "missing": [
+  {
+   "name": "CMDB and service data model",
+   "type": "Diagram",
+   "system": "ServiceNow",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "CFMG",
+   "why": "An ITSM architect is expected to define the CMDB class model and service mapping that underpin processes."
+  },
+  {
+   "name": "ITSM roadmap",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "ITMG",
+   "why": "Architects sequence process and tooling maturity improvements into a roadmap."
+  }
+ ]
+}

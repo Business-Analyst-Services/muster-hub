@@ -1,0 +1,37 @@
+{
+ "agent": "service-desk",
+ "sfiaSkills": [
+  {
+   "code": "CSMG",
+   "name": "Customer service support"
+  },
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "KNOW",
+   "name": "Knowledge management"
+  },
+  {
+   "code": "ITMG",
+   "name": "Technology service management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Ticket handling, knowledge and escalation are covered; service level performance reporting is missing.",
+ "missing": [
+  {
+   "name": "Service desk SLA performance report",
+   "type": "Dashboard",
+   "system": "ServiceNow / Jira Service Management",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "CSMG",
+   "why": "First-contact resolution and SLA attainment reporting is expected of service desk teams."
+  }
+ ]
+}

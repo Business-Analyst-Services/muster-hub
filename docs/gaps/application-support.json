@@ -1,0 +1,49 @@
+{
+ "agent": "application-support",
+ "sfiaSkills": [
+  {
+   "code": "ASUP",
+   "name": "Application support"
+  },
+  {
+   "code": "USUP",
+   "name": "Incident management"
+  },
+  {
+   "code": "PBMG",
+   "name": "Problem management"
+  },
+  {
+   "code": "CHMG",
+   "name": "Change control"
+  },
+  {
+   "code": "KNOW",
+   "name": "Knowledge management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Good incident-level coverage; missing problem records/root-cause analysis and runbooks that support teams own.",
+ "missing": [
+  {
+   "name": "Problem record and root-cause analysis",
+   "type": "Record",
+   "system": "ServiceNow",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "PBMG",
+   "why": "Recurring incidents must be traced to root cause and tracked as problems."
+  },
+  {
+   "name": "Application support runbook",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "ASUP",
+   "why": "Operational runbooks for routine tasks and recovery are a standard support deliverable."
+  }
+ ]
+}

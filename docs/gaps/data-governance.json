@@ -1,0 +1,58 @@
+{
+ "agent": "data-governance",
+ "sfiaSkills": [
+  {
+   "code": "DATM",
+   "name": "Data management"
+  },
+  {
+   "code": "PEDP",
+   "name": "Information and data compliance"
+  },
+  {
+   "code": "IRMG",
+   "name": "Information management"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  },
+  {
+   "code": "QUMG",
+   "name": "Quality management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers glossary, catalogue, quality rules, policy and ownership well; data classification and lineage plus privacy compliance are missing.",
+ "missing": [
+  {
+   "name": "Data classification and sensitivity register",
+   "type": "Record",
+   "system": "Atlan",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "PEDP",
+   "why": "Classifying data (PII, sensitive, security classification) is a core governance accountability tied to privacy and records obligations."
+  },
+  {
+   "name": "Data lineage map",
+   "type": "Diagram",
+   "system": "Atlan",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "DATM",
+   "why": "Lineage from source to report is expected to support impact analysis, quality issue tracing and compliance."
+  },
+  {
+   "name": "Data governance council pack and decision log",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "GOVN",
+   "why": "Governance roles run the data council/forum and record decisions, issues and policy exceptions."
+  }
+ ]
+}

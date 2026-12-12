@@ -1,0 +1,50 @@
+{
+ "agent": "av-systems-designer",
+ "sfiaSkills": [
+  {
+   "code": "DESN",
+   "name": "Systems design"
+  },
+  {
+   "code": "HWDE",
+   "name": "Hardware design"
+  },
+  {
+   "code": "SINT",
+   "name": "Systems integration and build"
+  },
+  {
+   "code": "HSIN",
+   "name": "Systems installation and removal"
+  },
+  {
+   "code": "TECH",
+   "name": "Specialist advice"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Covers design drawings and equipment selection but not cabling detail or commissioning evidence.",
+ "missing": [
+  {
+   "name": "AV signal flow and cable schedule",
+   "type": "Diagram",
+   "system": "AutoCAD / Visio",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "HWDE",
+   "why": "Signal flow schematics and cable schedules are core AV design deliverables expected by installers."
+  },
+  {
+   "name": "Commissioning and test plan",
+   "type": "Test",
+   "system": "Excel",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "SINT",
+   "why": "AV designers define system verification and commissioning criteria for handover."
+  }
+ ]
+}

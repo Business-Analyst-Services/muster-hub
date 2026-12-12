@@ -1,0 +1,41 @@
+{
+ "agent": "platform-engineer",
+ "sfiaSkills": [
+  {
+   "code": "IFDN",
+   "name": "Infrastructure design"
+  },
+  {
+   "code": "SYSP",
+   "name": "System software administration"
+  },
+  {
+   "code": "DEPL",
+   "name": "Deployment"
+  },
+  {
+   "code": "SINT",
+   "name": "Systems integration and build"
+  },
+  {
+   "code": "AVMT",
+   "name": "Availability management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "IaC, cluster, edge, observability and runbook cover the role well; the CI/CD pipeline itself is missing.",
+ "missing": [
+  {
+   "name": "CI/CD pipeline templates",
+   "type": "Code",
+   "system": "GitHub Actions",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "DEPL",
+   "why": "Platform engineers own the paved-road build and deployment pipelines used by product teams."
+  }
+ ]
+}

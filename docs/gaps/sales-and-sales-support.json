@@ -1,0 +1,46 @@
+{
+ "agent": "sales-and-sales-support",
+ "sfiaSkills": [
+  {
+   "code": "SALE",
+   "name": "Selling"
+  },
+  {
+   "code": "SSUP",
+   "name": "Sales support"
+  },
+  {
+   "code": "BIDM",
+   "name": "Bid/proposal management"
+  },
+  {
+   "code": "RLMT",
+   "name": "Stakeholder relationship management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Pipeline, proposals and collateral are covered; account planning and forecast artefacts are missing.",
+ "missing": [
+  {
+   "name": "Sales forecast",
+   "type": "Dashboard",
+   "system": "Salesforce",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "SALE",
+   "why": "Forecasting committed and pipeline revenue is a standard sales accountability."
+  },
+  {
+   "name": "Account plan",
+   "type": "Doc",
+   "system": "Salesforce",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "RLMT",
+   "why": "Key account plans structure stakeholder engagement and growth targets."
+  }
+ ]
+}

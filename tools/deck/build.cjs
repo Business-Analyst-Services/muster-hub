@@ -228,14 +228,14 @@ RND.dash=(sl,it)=>{const s=it.sample;const p=primary(it.system);const x0=sidebar
  const cy=CY+1.4,ch=CB-cy-0.45;lineChart(sl,x,cy,w*0.6-0.06,ch,hash(it.output),(t[0]?.label||'Trend')+' over time');
  const vals=t.map(()=>Math.round(20+r()*80));barChart(sl,x+w*0.6+0.06,cy,w*0.4-0.06,ch,t.map(k=>tr(k.label,14)),vals,'Breakdown (index)');
  R(sl,x,CB-0.38,w,0.3,'FFF8E1','F2D58A',{round:0.04});T(sl,'ⓘ '+(s.note||''),x+0.1,CB-0.36,w-0.2,0.26,{fontSize:7.5,color:'5C4400',valign:'middle'});};
-function flowLayout(sl,steps,x,y,w,h,style){const n=steps.length;const rows=n>5?2:1;const per=Math.ceil(n/rows);const bw=Math.min(1.45,(w-0.9-(per-1)*0.35)/per);const bh=0.62;
- const pos=[];steps.forEach((t,i)=>{const row=Math.floor(i/per),col=i%per;const rx=row===0?col:per-1-col;pos.push([x+0.55+rx*(bw+0.35),y+(rows===1?h/2-bh/2:0.25+row*(h/2))]);});
+function flowLayout(sl,steps,x,y,w,h,style){const n=steps.length;const cmp=style==='compact';if(cmp)style='bpmn';const rows=cmp?1:(n>5?2:1);const per=Math.ceil(n/rows);const gp=cmp?0.2:0.35;const bw=Math.min(1.45,(w-0.9-(per-1)*gp)/per);const bh=cmp?Math.min(0.55,h-0.16):0.62;
+ const pos=[];steps.forEach((t,i)=>{const row=Math.floor(i/per),col=i%per;const rx=row===0?col:per-1-col;pos.push([x+0.55+rx*(bw+gp),y+(rows===1?h/2-bh/2:0.25+row*(h/2))]);});const FS=cmp?6:7.5;
  const decide=t=>/\?|approve|decide|decision|check|valid|review|pass/i.test(t);
  if(style!=='dag'){O(sl,x+0.08,pos[0][1]+bh/2-0.16,0.32,'DDF3E4','2E9E5B');L(sl,x+0.4,pos[0][1]+bh/2,pos[0][0],pos[0][1]+bh/2);}
  steps.forEach((t,i)=>{const [bx,by]=pos[i];
   if(style==='dag'){const c=i===0?['DDF3E4','2E9E5B']:i===n-1?['FCEFD0','C77D1A']:['E1ECF7','3B6EA8'];R(sl,bx,by,bw,bh,c[0],c[1],{round:0.06,lw:1});T(sl,(i===0?'source':i===n-1?'exposure':'model')+'\n'+t,bx+0.05,by+0.05,bw-0.1,bh-0.1,{fontSize:7.5,align:'center',valign:'middle',fontFace:'Courier New'});}
-  else if(decide(t)&&i>0&&i<n-1){sl.addShape(ST.diamond,{x:bx,y:by-0.12,w:bw,h:bh+0.24,fill:{color:'FFF4D6'},line:{color:'C77D1A',width:1}});T(sl,t,bx+0.2,by,bw-0.4,bh,{fontSize:7,align:'center',valign:'middle'});}
-  else{R(sl,bx,by,bw,bh,'FFFFFF','3B6EA8',{round:0.08,lw:1.25});T(sl,t,bx+0.05,by+0.03,bw-0.1,bh-0.06,{fontSize:7.5,align:'center',valign:'middle'});}
+  else if(decide(t)&&i>0&&i<n-1){sl.addShape(ST.diamond,{x:bx,y:by-0.12,w:bw,h:bh+0.24,fill:{color:'FFF4D6'},line:{color:'C77D1A',width:1}});T(sl,t,bx+0.12,by,bw-0.24,bh,{fontSize:FS-0.5,align:'center',valign:'middle'});}
+  else{R(sl,bx,by,bw,bh,'FFFFFF','3B6EA8',{round:0.08,lw:1.25});T(sl,t,bx+0.04,by+0.02,bw-0.08,bh-0.04,{fontSize:FS,align:'center',valign:'middle'});}
   if(i<n-1){const [nx,ny]=pos[i+1];if(ny===by){if(nx>bx)L(sl,bx+bw,by+bh/2,nx,ny+bh/2);else L(sl,bx,by+bh/2,nx+bw,ny+bh/2);}else L(sl,bx+bw/2,by+bh+(decide(t)?0.12:0),nx+bw/2,ny);}});
  if(style!=='dag'){const [lx,ly]=pos[n-1];const ex=rows===1?lx+bw+0.12:lx-0.45;O(sl,ex,ly+bh/2-0.16,0.32,'FBE4E1','B5483A');if(rows===1)L(sl,lx+bw,ly+bh/2,ex,ly+bh/2);else L(sl,lx,ly+bh/2,ex+0.32,ly+bh/2);}}
 RND.flow=(sl,it)=>{const s=it.sample;R(sl,WX+0.02,CY,0.4,CB-CY-0.03,'F4F6F8');for(let i=0;i<7;i++)R(sl,WX+0.12,CY+0.15+i*0.4,0.2,0.2,i===2?'3B6EA8':'C9D2D8','',{round:0.03});
@@ -277,7 +277,7 @@ RND.figmacomments=(sl,it)=>{const s=it.sample;const comps=['Header','Hero / summ
  const pts=(s.sections||[]).flatMap(sec=>sec.points.map(q=>sec.heading+': '+q)).slice(0,5);const rx=WX+WW-1.65;R(sl,rx,CY,1.63,CB-CY-0.03,'FFFFFF');T(sl,'COMMENTS',rx+0.1,CY+0.1,1.4,0.16,{fontSize:6.5,bold:true,color:'6B7A85'});
  pts.forEach((q,i)=>{const y=CY+0.32+i*((CB-CY-0.45)/Math.max(1,pts.length));O(sl,rx+0.1,y,0.2,'F5B700');T(sl,String(i+1),rx+0.1,y+0.02,0.2,0.16,{fontSize:7,bold:true,align:'center'});T(sl,q,rx+0.35,y-0.02,1.25,0.6,{fontSize:6.5});
   O(sl,WX+3.0+(i*1.1)%3.6,CY+0.55+i*0.55,0.22,'F5B700');T(sl,String(i+1),WX+3.0+(i*1.1)%3.6,CY+0.57+i*0.55,0.22,0.17,{fontSize:7,bold:true,align:'center'});});};
-let EDOFF=0;function editorBody(sl,code,x,y,w,h,diff){const lines=String(code).split('\n').slice(0,18);const lh=Math.min(0.19,(h-0.1)/Math.max(1,lines.length));const fs=lh<0.16?7:8;
+let EDOFF=0;function editorBody(sl,code,x,y,w,h,diff){const lines=String(code).split('\n').slice(0,60);const lh=Math.min(0.19,(h-0.1)/Math.max(1,lines.length));const fs=Math.max(4.5,Math.min(8,lh*52));
  lines.forEach((ln,i)=>{const yy=y+0.05+i*lh;if(diff&&i>1&&i%3!==0)R(sl,x,yy,w,lh,'1E3A2A');T(sl,String(i+1+EDOFF),x+0.02,yy,0.3,lh,{fontFace:'Courier New',fontSize:fs,color:'6E7781',align:'right'});
   T(sl,(diff&&i>1&&i%3!==0?'+ ':'  ')+ln,x+0.4,yy,w-0.45,lh,{fontFace:'Courier New',fontSize:fs,color:/^\s*(#|\/\/|--)/.test(ln)?'8B949E':'E6EDF3',fit:'none',wrap:false});});}
 const EXT={HCL:'main.tf',hcl:'main.tf',terraform:'main.tf',yaml:'deployment.yaml',YAML:'deployment.yaml',python:'pipeline.py',Python:'pipeline.py',sql:'model.sql',SQL:'model.sql',typescript:'checkout.spec.ts',TypeScript:'checkout.spec.ts',javascript:'index.js',markdown:'README.md',json:'config.json',bash:'deploy.sh'};
@@ -287,10 +287,10 @@ RND.ide=(sl,it)=>{const s=it.sample;const p=primary(it.system);R(sl,WX+0.02,CY,W
  R(sl,WX+0.06,CY+0.5,1.62,0.2,'1F6FEB');T(sl,'   '+fname(it),WX+0.12,CY+0.51,1.5,0.18,{fontSize:7.5,color:'FFFFFF'});
  ['variables.tf','README.md','.github/'].forEach((f,i)=>T(sl,'   '+f,WX+0.12,CY+0.74+i*0.22,1.5,0.18,{fontSize:7.5,color:'8B949E'}));
  R(sl,WX+1.72,CY,2,0.26,'0D1117','30363D');T(sl,fname(it)+'  ×',WX+1.8,CY+0.04,1.8,0.18,{fontSize:7.5,color:'E6EDF3'});
- const th=0.85;editorBody(sl,s.code,WX+1.72,CY+0.3,WW-1.76,CB-CY-0.35-th);
- R(sl,WX+1.72,CB-th-0.03,WW-1.76,th,'161B22');T(sl,'TERMINAL',WX+1.82,CB-th,1.5,0.16,{fontSize:6.5,bold:true,color:'8B949E'});
+ const long=s.code.split('\n').length>24;const th=long?0:0.85;editorBody(sl,s.code,WX+1.72,CY+0.3,WW-1.76,CB-CY-0.35-th);
+ if(th>0){R(sl,WX+1.72,CB-th-0.03,WW-1.76,th,'161B22');T(sl,'TERMINAL',WX+1.82,CB-th,1.5,0.16,{fontSize:6.5,bold:true,color:'8B949E'});
  const cmd={Terraform:'$ terraform plan\nPlan: 4 to add, 0 to change, 0 to destroy.',Kubernetes:'$ kubectl apply -f deployment.yaml\ndeployment.apps/atlas-api configured',dbt:'$ dbt build --select state:modified+\nCompleted successfully. PASS=12 WARN=0 ERROR=0',Semgrep:'$ semgrep --config rules/\nRan 14 rules on 212 files: 3 findings.',Cloudflare:'$ wrangler deploy\nPublished atlas-edge (1.2 sec)'}[p]||`$ ${p.toLowerCase().split(' ')[0]} run\n✓ completed in 2.4s`;
- T(sl,cmd,WX+1.82,CB-th+0.2,WW-2,th-0.25,{fontFace:'Courier New',fontSize:7.5,color:'7EE787'});};
+ T(sl,cmd,WX+1.82,CB-th+0.2,WW-2,th-0.25,{fontFace:'Courier New',fontSize:7.5,color:'7EE787'});}};
 RND.ghfile=(sl,it)=>{const s=it.sample;R(sl,WX+0.02,CY,WW-0.04,0.32,'F6F8FA');T(sl,'example-co / project-atlas',WX+0.15,CY+0.06,3,0.2,{fontSize:9,bold:true,color:'0969DA'});
  ['Code','Issues','Pull requests','Actions'].forEach((t,i)=>T(sl,t,WX+3.4+i*1.0,CY+0.07,1,0.2,{fontSize:8,bold:i===0,color:'24292E'}));
  T(sl,'main  ›  src  ›  '+fname(it),WX+0.2,CY+0.4,5,0.18,{fontSize:8,color:'57606A'});R(sl,WX+0.2,CY+0.62,WW-0.4,0.3,'F6F8FA','D0D7DE');avatar(sl,'A. Lee',WX+0.28,CY+0.67);
@@ -307,17 +307,17 @@ RND.readme=(sl,it)=>{const s=it.sample;R(sl,WX+0.02,CY,WW-0.04,0.32,'F6F8FA');T(
  T(sl,it.output,x+0.2,CY+0.75,w-0.4,0.3,{fontSize:13,bold:true});let y=CY+1.1;const secs=s.sections||[];const per=(CB-0.15-y)/Math.max(1,secs.length);
  secs.forEach(sec=>{T(sl,'## '+sec.heading,x+0.2,y,w-0.4,0.18,{fontSize:9,bold:true});sl.addText(sec.points.map((q,j)=>({text:q,options:{bullet:{indent:9},breakLine:j<sec.points.length-1}})),{x:x+0.2,y:y+0.19,w:w-0.4,h:Math.max(0.18,per-0.22),fontSize:7.5,color:'24292E',valign:'top',margin:0.02,isTextBox:true,fit:'shrink'});y+=per;});
  const ax=WX+WW-2.15;T(sl,'About',ax,CY+0.45,1.9,0.2,{fontSize:9,bold:true});T(sl,'Project Atlas order platform for Example Co.\n\n★ 24   ⑂ 6   👁 9\n\nLanguages\nTypeScript 61% · Python 27% · HCL 12%',ax,CY+0.7,1.95,2.2,{fontSize:7.5,color:'57606A'});};
-RND.notebook=(sl,it)=>{const s=it.sample;const p=primary(it.system);R(sl,WX+0.02,CY,WW-0.04,0.3,'F4F6F8');['File','Edit','View','Run','Kernel'].forEach((t,i)=>T(sl,t,WX+0.15+i*0.55,CY+0.06,0.5,0.18,{fontSize:7.5}));
- T(sl,(p==='Databricks'?'Cluster: atlas-shared ●':'Python 3 (ipykernel) ●'),WX+WW-2.4,CY+0.06,2.2,0.18,{fontSize:7.5,color:'1E6B34',align:'right'});
- const lines=String(s.code).split('\n');const half=Math.ceil(Math.min(lines.length,14)/2);const cells=[lines.slice(0,half).join('\n'),lines.slice(half,14).join('\n')];
- let y=CY+0.4;const x=WX+0.75,w=WW-1.0;cells.forEach((c,i)=>{const n=c.split('\n').length;const h=0.12+n*0.15;T(sl,`In [${i+1}]:`,WX+0.1,y+0.04,0.6,0.18,{fontSize:7,color:'3B6EA8',fontFace:'Courier New'});
-  R(sl,x,y,w,h,'F7F7F7','D5DCE1',{round:0.02});T(sl,c,x+0.08,y+0.05,w-0.16,h-0.08,{fontFace:'Courier New',fontSize:7.5,color:'24292E'});y+=h+0.12;});
- const oh=CB-y-0.1;if(oh>0.6){T(sl,'Out[2]:',WX+0.1,y+0.04,0.6,0.18,{fontSize:7,color:'B5483A',fontFace:'Courier New'});const r=rng(hash(it.output));barChart(sl,x,y,Math.min(4.5,w),oh,['A','B','C','D','E'],[1,2,3,4,5].map(()=>Math.round(10+r()*90)),'Result preview','0E7C86');
-  T(sl,'✓ Cell executed in 3.2 s\nRows: 12,480  ·  Columns: 18',x+4.7,y+0.1,w-4.8,0.5,{fontSize:7.5,color:'4D5B66'});}};
+RND.notebook=(sl,it)=>{const s=it.sample;const p=primary(it.system);R(sl,WX+0.02,CY,WW-0.04,0.26,'F4F6F8');['File','Edit','View','Run','Kernel'].forEach((t,i)=>T(sl,t,WX+0.15+i*0.55,CY+0.04,0.5,0.18,{fontSize:7.5}));
+ T(sl,(p==='Databricks'?'Cluster: atlas-shared ●':'Python 3 (ipykernel) ●'),WX+WW-2.4,CY+0.04,2.2,0.18,{fontSize:7.5,color:'1E6B34',align:'right'});
+ const lines=String(s.code).split('\n');const n=lines.length;const half=Math.ceil(n/2);const cells=[lines.slice(0,half),lines.slice(half)];
+ const avail=CB-CY-0.42-(n<=24?1.0:0);const lh=Math.min(0.15,(avail-0.5)/n);const fs=Math.max(4.5,Math.min(7.5,lh*50));
+ let y=CY+0.34;const x=WX+0.75,w=WW-1.0;cells.forEach((c,i)=>{if(!c.length)return;const h=0.08+c.length*lh;T(sl,`In [${i+1}]:`,WX+0.1,y+0.03,0.6,0.16,{fontSize:6.5,color:'3B6EA8',fontFace:'Courier New'});
+  R(sl,x,y,w,h,'F7F7F7','D5DCE1',{round:0.02});T(sl,c.join('\n'),x+0.06,y+0.03,w-0.12,h-0.05,{fontFace:'Courier New',fontSize:fs,color:'24292E'});y+=h+0.08;});
+ const oh=CB-y-0.06;if(oh>0.75){T(sl,'Out[2]:',WX+0.1,y+0.03,0.6,0.16,{fontSize:6.5,color:'B5483A',fontFace:'Courier New'});const r=rng(hash(it.output));barChart(sl,x,y,Math.min(4.5,w),oh,['A','B','C','D','E'],[1,2,3,4,5].map(()=>Math.round(10+r()*90)),'Result preview','0E7C86');
+  T(sl,'✓ Cell executed in 3.2 s',x+4.7,y+0.1,w-4.8,0.3,{fontSize:7.5,color:'4D5B66'});}};
 RND.sqlws=(sl,it)=>{const s=it.sample;const x0=sidebar(sl,['ATLAS_DB','  ▸ RAW','  ▸ STAGING','  ▸ MARTS'],2,1.6,'F4F6F8','DATABASES');const x=x0+0.2,w=WX+WW-x-0.15;
- R(sl,x,CY+0.08,w,CB-CY-1.2,'1F2A30','',{round:0.04});editorBody(sl,s.code,x,CY+0.1,w,CB-CY-1.25);
- R(sl,x,CB-1.05,w,0.95,'FFFFFF','E3E8EC',{round:0.04});T(sl,'Results  ·  4 rows  ·  0.8 s',x+0.1,CB-1.0,w,0.18,{fontSize:7.5,bold:true,color:'3B4A55'});
- grid(sl,['metric','value','period'],[['orders','12,480','2026-11'],['customers','3,912','2026-11']],x+0.1,CB-0.78,w-0.2,0.65);};
+ R(sl,x,CY+0.08,w,CB-CY-0.75,'1F2A30','',{round:0.04});editorBody(sl,s.code,x,CY+0.1,w,CB-CY-0.8);
+ R(sl,x,CB-0.6,w,0.52,'FFFFFF','E3E8EC',{round:0.04});T(sl,'✓ Query ran in 0.8 s  ·  results in the output panel',x+0.1,CB-0.5,w,0.3,{fontSize:7.5,bold:true,color:'3B4A55',valign:'middle'});};
 
 RND.cards=(sl,it)=>{const s=it.sample;const p=primary(it.system);const x0=sidebar(sl,['Overview','Resources','Monitoring','Billing','Settings'],1,1.3,'2A2F36');
  const x=x0+0.2,w=WX+WW-x-0.15;T(sl,it.output,x,CY+0.07,w,0.25,{fontSize:11,bold:true});T(sl,`${p} · region ap-southeast-2 · account example-co-prod`,x,CY+0.32,w,0.18,{fontSize:7.5,color:'6B7A85'});
@@ -376,10 +376,54 @@ RND.doc=(sl,it,st)=>{const s=it.sample;const [cat,nav,head]=docCat(it.system);
   y+=used;placed++;if(done)q.shift();else break;}
  if(q.length)T(sl,'Continued on next slide →',x,bottom-0.02,w,0.16,{fontSize:7,italic:true,color:'6B7A85',align:'right'});
  return q.length>0;};
+
+// ---------- one-slide document renderer: measures, scales text to fit, trims only as a last resort
+function docOne(sl,it){const s=it.sample;const [cat,nav,head]=docCat(it.system);
+ const dark=['dash','scan','chat'].includes(cat);const x0=sidebar(sl,nav,1,1.05,dark?'2A2F36':'F4F6F8',head);
+ const X=x0+0.15,W=WX+WW-X-0.12,TOP=CY+0.06,BOT=CB-0.06;
+ const stm=(s.meta||[]).find(m=>/status|state/i.test(m.k));const meta=(s.meta||[]).filter(m=>m!==stm);
+ const run=(blocks,sc,draw)=>{const fs=8*sc,lh=0.13*sc;let y=TOP;
+  const L=(t,w,f=fs)=>Math.max(1,Math.ceil(String(t).length/Math.max(8,Math.floor((w-0.08)*16*(8.5/f)))));
+  if(draw){T(sl,it.output,X,y,W-1.2,0.24*Math.max(sc,0.8),{fontSize:11*Math.max(sc,0.85),bold:true,fontFace:'Cambria'});if(stm)pill(sl,stm.v,X+W-1.15,y+0.02,1.15);}
+  y+=0.27*Math.max(sc,0.8);
+  if(meta.length){const txt=meta.map(m=>m.k+': '+m.v).join('    ');const h=lh*0.95*L(txt,W,fs*0.92)+0.06;
+   if(draw){const runs=[];meta.forEach((m,i)=>{runs.push({text:m.k+': ',options:{bold:true,color:'5B6C75'}});runs.push({text:m.v+(i<meta.length-1?'    ':''),options:{color:'1F2A30'}});});R(sl,X,y,W,h,'F7F9FA','E3E8EC',{round:0.03});T(sl,runs,X+0.06,y+0.02,W-0.12,h-0.03,{fontSize:fs*0.92,valign:'middle'});}
+   y+=h+0.05*sc;}
+  for(const b of blocks){
+   if(b.t==='h'){if(draw)T(sl,b.text,X,y,W,lh*1.5,{fontSize:fs*1.15,bold:true,color:'1F5F7A'});y+=lh*1.6;}
+   else if(b.t==='p'){const h=lh*L(b.text,W)+0.03;if(draw)T(sl,b.text,X,y,W,h,{fontSize:fs});y+=h+0.02;}
+   else if(b.t==='ul'||b.t==='ol'){const h=b.items.reduce((a,t)=>a+lh*L(t,W-0.18),0)+0.03;if(draw)sl.addText(b.items.map((t,i)=>({text:(b.t==='ol'?`${i+1}. `:'')+t,options:{bullet:b.t==='ol'?false:{indent:8},breakLine:i<b.items.length-1}})),{x:X,y,w:W,h,fontSize:fs,color:'1F2A30',valign:'top',margin:0.02,isTextBox:true});y+=h+0.03;}
+   else if(b.t==='table'){const cols=b.columns.slice(0,8);const len=cols.map((c,i)=>Math.min(40,Math.max(String(c).length,...b.rows.map(r=>String(r[i]??'').length))));const tot=len.reduce((a,v)=>a+Math.max(5,v),0);const cw=len.map(v=>W*Math.max(5,v)/tot);
+    const rh=r=>Math.max(lh*1.55,0.04+lh*Math.max(...cols.map((_,i)=>L(r[i]??'',cw[i],fs*0.95))));const hh=lh*1.6;const rows=b.rows.map(rh);const h=hh+rows.reduce((a,v)=>a+v,0);
+    if(draw){R(sl,X,y,W,hh,'F4F6F8');let cx=X;cols.forEach((c,i)=>{T(sl,String(c).toUpperCase(),cx+0.03,y+0.02,cw[i]-0.05,hh-0.02,{fontSize:fs*0.8,bold:true,color:'5B6C75',valign:'middle'});cx+=cw[i];});
+     let ry=y+hh;b.rows.forEach((r,ri)=>{cx=X;L2(ry+rows[ri]);cols.forEach((c,i)=>{const v=String(r[i]??'');if(isStatusCol(c)&&v.length<24){const[f,cc]=stat(v);R(sl,cx+0.03,ry+0.025,Math.min(cw[i]-0.06,1.1),Math.min(rows[ri]-0.04,lh*1.3),f,f,{round:0.06});T(sl,v.toUpperCase(),cx+0.03,ry+0.025,Math.min(cw[i]-0.06,1.1),Math.min(rows[ri]-0.04,lh*1.3),{fontSize:fs*0.72,bold:true,color:cc,align:'center',valign:'middle'});}
+       else T(sl,v,cx+0.03,ry+0.02,cw[i]-0.05,rows[ri]-0.03,{fontSize:fs*0.95,color:i===0&&cat==='tracker'?'2F4F86':'1F2A30',bold:i===0&&cat==='tracker'});cx+=cw[i];});ry+=rows[ri];});}
+    function L2(yy){sl.addShape(ST.line,{x:X,y:yy,w:W,h:0.001,line:{color:'E3E8EC',width:0.5}});}
+    y+=h+0.05;}
+   else if(b.t==='callout'){const h=lh*L(b.text,W-0.16)+0.07;if(draw){const [f,c]={info:['E8F1FB','1F3B5C'],warn:['FFF4D6','5C4400'],ok:['E4F4E8','1E6B34'],bad:['FBE4E1','7A2219']}[b.tone]||['E8F1FB','1F3B5C'];R(sl,X,y,W,h,f,f,{round:0.04});T(sl,b.text,X+0.08,y+0.02,W-0.16,h-0.03,{fontSize:fs,color:c,valign:'middle'});}y+=h+0.04;}
+   else if(b.t==='gherkin'){const ln=[['Scenario:',b.scenario],...b.given.map((g,i)=>[i?'  And':'  Given',g]),...b.when.map((g,i)=>[i?'  And':'  When',g]),...b.then.map((g,i)=>[i?'  And':'  Then',g])];const h=ln.reduce((a,[k,v])=>a+lh*1.02*L(k+' '+v,W-0.16,fs*0.92),0)+0.07;
+    if(draw){R(sl,X,y,W,h,'F7F9FA','E3E8EC',{round:0.03});T(sl,ln.flatMap(([k,v],i)=>[{text:k+' ',options:{bold:true,color:i?'6D5BA8':'0E4D57'}},{text:v,options:{color:'1F2A30',breakLine:i<ln.length-1}}]),X+0.08,y+0.03,W-0.16,h-0.05,{fontSize:fs*0.92,fontFace:'Courier New'});}y+=h+0.04;}
+   else if(b.t==='flow'){const big=sc>=0.85;const h=big?(b.steps.length>5?1.75:1.25):0.78;if(draw){R(sl,X,y,W,h,'FBFCFD','E3E8EC');flowLayout(sl,b.steps.slice(0,10),X,y,W,h,big?'bpmn':'compact');}y+=h+0.05;}
+   else if(b.t==='kpis'){const n=Math.min(b.tiles.length,6),tw=(W-(n-1)*0.08)/n,th=0.5*Math.max(sc,0.75);const rowsN=Math.ceil(b.tiles.length/n);
+    if(draw)b.tiles.forEach((k,i)=>{const tx=X+(i%n)*(tw+0.08),ty=y+Math.floor(i/n)*(th+0.05);R(sl,tx,ty,tw,th,'FFFFFF','E3E8EC',{round:0.04});T(sl,k.label,tx+0.05,ty+0.02,tw-0.1,th*0.3,{fontSize:fs*0.78,color:'5B6C75'});T(sl,k.value,tx+0.05,ty+th*0.3,tw-0.1,th*0.42,{fontSize:fs*1.5,bold:true,color:'0E7C86',valign:'middle'});if(k.delta)T(sl,k.delta,tx+0.05,ty+th*0.72,tw-0.1,th*0.26,{fontSize:fs*0.72,color:/^[-▼↓]/.test(k.delta)?'9B2C22':'1E6B34'});});
+    y+=rowsN*(th+0.05)+0.02;}
+   else if(b.t==='code'){const ls=b.code.split('\n');const h=ls.length*lh*0.95+0.08;if(draw){R(sl,X,y,W,h,'0D1117','',{round:0.03});T(sl,ls.join('\n'),X+0.08,y+0.04,W-0.16,h-0.06,{fontFace:'Courier New',fontSize:fs*0.85,color:'E6EDF3'});}y+=h+0.05;}
+  }
+  return y;};
+ const blocks=structuredClone(s.blocks);let sc=1;
+ for(const c of [1,0.92,0.85,0.78,0.72,0.66,0.62]){sc=c;if(run(blocks,c,false)<=BOT)break;}
+ let trimmed=0;
+ while(run(blocks,sc,false)>BOT){ // last resort: trim the longest list/table/code by one line
+  let best=-1,bl=0;blocks.forEach((b,i)=>{const n=b.t==='table'?b.rows.length:(b.t==='ul'||b.t==='ol')?b.items.length:b.t==='code'?b.code.split('\n').length:0;if(n>2&&n>bl){bl=n;best=i;}});
+  if(best<0){const i=blocks.findIndex(b=>b.t==='p'||b.t==='callout');if(i<0)break;blocks.splice(i,1);trimmed++;continue;}
+  const b=blocks[best];if(b.t==='table')b.rows.pop();else if(b.t==='code')b.code=b.code.split('\n').slice(0,-1).join('\n');else b.items.pop();trimmed++;}
+ run(blocks,sc,true);
+ if(trimmed)T(sl,`Condensed to one slide: ${trimmed} line${trimmed>1?'s':''} shown in full on the Muster Hub site`,X,BOT-0.02,W,0.14,{fontSize:6,italic:true,color:'8A99A3',align:'right'});
+ return {sc,trimmed};}
 // ---------- deck
 let s=P.addSlide({masterName:'DIVIDER'});s.addText('Muster agent output mockups',{placeholder:'title'});
 s.addText(`${items.length} outputs across ${new Set(items.map(i=>i.agent)).size} SFIA agents, each shown as a mockup of the screen in the system that generates it. Generic placeholder content; tool names refer to the system, not its real interface.`,{placeholder:'body'});
-let fam=null;
+let fam=null;const STATS=[];
 for(const it of items){
  if(it.role_family!==fam){fam=it.role_family;P.addSection({title:fam});const d=P.addSlide({masterName:'DIVIDER',sectionTitle:fam});d.addText(fam,{placeholder:'title'});
   const ag=[...new Set(items.filter(x=>x.role_family===fam).map(x=>x.agent))];d.addText(ag.join('  ·  '),{placeholder:'body',fit:'shrink'});}
@@ -388,9 +432,11 @@ for(const it of items){
   windowFrame(sl,p==='PostgreSQL (read-only)'?'PostgreSQL':p,'Project Atlas  ›  '+tr(it.output,40),r==='doc'?CAT[docCat(it.system)[0]]:CAT[cat]);
   sl.addNotes(`muster-id: ${id} | sha: ${it.sha} | part ${part}\nMockup of "${it.output}" for the ${it.agent} agent, as it would appear in ${it.system}. Generic placeholder content; not a reproduction of the real product interface.`);return sl;};
  try{
-  if(r==='doc'){const st={queue:structuredClone(it.sample.blocks),part:1};let more=true;let guard=0;while(more&&guard++<8){const sl=mk(st.part);more=RND.doc(sl,it,st);st.part++;}if(more)console.error('ERR overflow',id);}
-  else if(it.sample.kind==='code'){const ls=it.sample.code.split('\n');const per=['notebook','sqlws'].includes(r)?14:18;for(let k=0;k*per<ls.length;k++){EDOFF=k*per;const sl=mk(k+1);RND[r](sl,{...it,sample:{...it.sample,code:ls.slice(k*per,(k+1)*per).join('\n')}});}EDOFF=0;}
-  else{const sl=mk(1);RND[r](sl,it);}
+  const sl=mk(1);
+  if(r==='doc'){const m=docOne(sl,it);STATS.push({id,...m});}
+  else if(it.sample.kind==='code'){const ls=it.sample.code.split('\n');RND[r](sl,{...it,sample:{...it.sample,code:ls.join('\n')}});}
+  else RND[r](sl,it);
  }catch(e){console.error('ERR',r,it.output,e.message);}
 }
+const tr2=STATS.filter(x=>x.trimmed);console.log(`docs ${STATS.length}, scaled ${STATS.filter(x=>x.sc<1).length}, condensed ${tr2.length}`);fs.writeFileSync(OUT.replace(/\.pptx$/,'.fit.json'),JSON.stringify(STATS));
 P.writeFile({fileName:OUT}).then(()=>applyTheme(OUT,THEME)).then(()=>console.log('ok'));

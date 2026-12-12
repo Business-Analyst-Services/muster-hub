@@ -1,0 +1,54 @@
+{
+ "agent": "chief-data-officer",
+ "sfiaSkills": [
+  {
+   "code": "ITSP",
+   "name": "Strategic planning"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  },
+  {
+   "code": "DATM",
+   "name": "Data management"
+  },
+  {
+   "code": "IRMG",
+   "name": "Information management"
+  },
+  {
+   "code": "PEDP",
+   "name": "Information and data compliance"
+  },
+  {
+   "code": "AIDE",
+   "name": "Artificial intelligence (AI) and data ethics"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Strategy, governance reporting and investment are covered; formal policy and ethics/compliance artefacts are missing.",
+ "missing": [
+  {
+   "name": "Data governance policy and standards framework",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "L",
+   "priority": "Must",
+   "sfia": "DATM",
+   "why": "CDOs own the enterprise data policy, ownership/stewardship model and standards."
+  },
+  {
+   "name": "Data privacy and AI ethics risk register",
+   "type": "Record",
+   "system": "Excel / GRC tool",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "AIDE",
+   "why": "Accountability for data compliance and responsible AI is a defining CDO responsibility."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "agent": "technical-writing",
+ "sfiaSkills": [
+  {
+   "code": "INCA",
+   "name": "Content design and authoring"
+  },
+  {
+   "code": "ICPM",
+   "name": "Content publishing"
+  },
+  {
+   "code": "KNOW",
+   "name": "Knowledge management"
+  },
+  {
+   "code": "ACIN",
+   "name": "Accessibility and inclusion"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Release notes, guides and API docs are covered; process/operational documentation and the content plan are missing.",
+ "missing": [
+  {
+   "name": "Documentation plan and information architecture",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "INCA",
+   "why": "Technical writers plan audiences, doc set and structure before authoring."
+  },
+  {
+   "name": "Procedures and runbooks / knowledge base articles",
+   "type": "Doc",
+   "system": "Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "KNOW",
+   "why": "Admin/operational procedures and KB articles are a standard technical writing deliverable."
+  }
+ ]
+}

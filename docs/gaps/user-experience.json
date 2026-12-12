@@ -1,0 +1,50 @@
+{
+ "agent": "user-experience",
+ "sfiaSkills": [
+  {
+   "code": "HCEV",
+   "name": "User experience design"
+  },
+  {
+   "code": "UNAN",
+   "name": "User experience analysis"
+  },
+  {
+   "code": "URCH",
+   "name": "User research"
+  },
+  {
+   "code": "USEV",
+   "name": "User experience evaluation"
+  },
+  {
+   "code": "ACIN",
+   "name": "Accessibility and inclusion"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Prototype, journey, usability and analytics are covered; research synthesis and accessibility evaluation are missing.",
+ "missing": [
+  {
+   "name": "User research synthesis and personas",
+   "type": "Doc",
+   "system": "Miro",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "UNAN",
+   "why": "UX designers are expected to turn research into personas/needs that drive design."
+  },
+  {
+   "name": "Accessibility review (WCAG 2.2 AA)",
+   "type": "Doc",
+   "system": "Figma",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "ACIN",
+   "why": "Accessibility is a standard UX acceptance gate in AU government and enterprise roles."
+  }
+ ]
+}

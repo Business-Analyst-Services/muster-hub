@@ -1,0 +1,46 @@
+{
+ "agent": "interaction-design",
+ "sfiaSkills": [
+  {
+   "code": "HCEV",
+   "name": "User experience design"
+  },
+  {
+   "code": "UNAN",
+   "name": "User experience analysis"
+  },
+  {
+   "code": "USEV",
+   "name": "User experience evaluation"
+  },
+  {
+   "code": "ACIN",
+   "name": "Accessibility and inclusion"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills"
+ ],
+ "coverage": "Flows, prototypes and validation are covered; interaction specification and component behaviour for handoff are missing.",
+ "missing": [
+  {
+   "name": "Interaction specification and developer handoff",
+   "type": "Doc",
+   "system": "Figma",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "HCEV",
+   "why": "Interaction designers document states, behaviours and edge cases for engineers."
+  },
+  {
+   "name": "Design system interaction patterns",
+   "type": "Design",
+   "system": "Figma",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "HCEV",
+   "why": "Defining reusable interaction patterns/components is core to the role."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "agent": "computational-science",
+ "sfiaSkills": [
+  {
+   "code": "SCMO",
+   "name": "Scientific modelling"
+  },
+  {
+   "code": "NUAN",
+   "name": "Numerical analysis"
+  },
+  {
+   "code": "HPCC",
+   "name": "High-performance computing"
+  },
+  {
+   "code": "DATS",
+   "name": "Data science"
+  },
+  {
+   "code": "RSCH",
+   "name": "Formal research"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers code, notebooks, compute config and write-ups well; verification/validation and reproducible data provenance are missing.",
+ "missing": [
+  {
+   "name": "Model verification and validation report",
+   "type": "Doc",
+   "system": "Jupyter",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "SCMO",
+   "why": "Scientific models must be verified against analytical cases and validated against observed data, including uncertainty/sensitivity analysis."
+  },
+  {
+   "name": "Dataset and provenance record",
+   "type": "Dataset",
+   "system": "GitHub",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "RSCH",
+   "why": "Reproducibility requires documented input data, versions, parameters and environment for each run."
+  }
+ ]
+}

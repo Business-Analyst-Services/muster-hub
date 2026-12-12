@@ -1,0 +1,54 @@
+{
+ "agent": "technology-finance",
+ "sfiaSkills": [
+  {
+   "code": "FMIT",
+   "name": "Financial management"
+  },
+  {
+   "code": "BUDF",
+   "name": "Budgeting and forecasting"
+  },
+  {
+   "code": "COMG",
+   "name": "Cost management"
+  },
+  {
+   "code": "INVA",
+   "name": "Investment appraisal"
+  },
+  {
+   "code": "FIAN",
+   "name": "Financial analysis"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z",
+  "https://sfia-online.org/en/sfia-9/skills/financial-management",
+  "https://sfia-online.org/en/sfia-9/skills/budgeting-and-forecasting",
+  "https://sfia-online.org/en/sfia-9/skills/cost-management",
+  "https://sfia-online.org/en/sfia-9/skills/investment-appraisal",
+  "https://sfia-online.org/en/sfia-9/skills/financial-analysis"
+ ],
+ "coverage": "Budget, cloud cost and business case financials are covered; capex/opex and benefits/investment tracking and chargeback are missing.",
+ "missing": [
+  {
+   "name": "Cost allocation and chargeback model",
+   "type": "Dataset",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "COMG",
+   "why": "Allocating IT and cloud costs to business units is a standard tech finance deliverable."
+  },
+  {
+   "name": "Capex/opex and depreciation schedule",
+   "type": "Dataset",
+   "system": "Xero",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "FMIT",
+   "why": "Technology finance partners are expected to classify spend and track capitalisation."
+  }
+ ]
+}

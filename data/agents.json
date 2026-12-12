@@ -4,9 +4,11 @@
   "roleFamily": "Application Platform",
   "ppnPriority": "High",
   "sfiaSkills": [
-   "APPM",
-   "ASUP",
-   "PROG"
+   "PROG",
+   "SWDN",
+   "TEST",
+   "SINT",
+   "ASUP"
   ],
   "repoTools": [
    "GitHub",
@@ -40,17 +42,40 @@
    "Clerk",
    "Resend"
   ],
-  "why": "Writes and tests code: repo, current library docs, browser tests, error data, code quality, API tests, and Jira to trace work to requirements."
+  "why": "Writes and tests code: repo, current library docs, browser tests, error data, code quality, API tests, and Jira to trace work to requirements.",
+  "sfia": [
+   {
+    "code": "PROG",
+    "name": "Programming/software development"
+   },
+   {
+    "code": "SWDN",
+    "name": "Software design"
+   },
+   {
+    "code": "TEST",
+    "name": "Functional testing"
+   },
+   {
+    "code": "SINT",
+    "name": "Systems integration and build"
+   },
+   {
+    "code": "ASUP",
+    "name": "Application support"
+   }
+  ]
  },
  {
   "id": "data-architecture",
   "roleFamily": "Architecture",
   "ppnPriority": "High",
   "sfiaSkills": [
-   "ARCH",
-   "STPL",
    "DTAN",
-   "NTDS"
+   "STPL",
+   "DATM",
+   "DBDS",
+   "ARCH"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -87,7 +112,29 @@
   "ppnExtras": [
    "Neon"
   ],
-  "why": "Designs data models and flows: needs database, modelling, lineage and catalogue tools. Cloud infrastructure tools belong to other architects."
+  "why": "Designs data models and flows: needs database, modelling, lineage and catalogue tools. Cloud infrastructure tools belong to other architects.",
+  "sfia": [
+   {
+    "code": "DTAN",
+    "name": "Data modelling and design"
+   },
+   {
+    "code": "STPL",
+    "name": "Enterprise and business architecture"
+   },
+   {
+    "code": "DATM",
+    "name": "Data management"
+   },
+   {
+    "code": "DBDS",
+    "name": "Database design"
+   },
+   {
+    "code": "ARCH",
+    "name": "Solution architecture"
+   }
+  ]
  },
  {
   "id": "solution-architecture",
@@ -95,9 +142,10 @@
   "ppnPriority": "High",
   "sfiaSkills": [
    "ARCH",
-   "STPL",
-   "DTAN",
-   "NTDS"
+   "DESN",
+   "NFTS",
+   "FEAS",
+   "REQM"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -132,17 +180,41 @@
    "Neon",
    "Clerk"
   ],
-  "why": "Turns requirements into a design: diagrams, existing code, cloud options and current vendor docs."
+  "why": "Turns requirements into a design: diagrams, existing code, cloud options and current vendor docs.",
+  "sfia": [
+   {
+    "code": "ARCH",
+    "name": "Solution architecture"
+   },
+   {
+    "code": "DESN",
+    "name": "Systems design"
+   },
+   {
+    "code": "NFTS",
+    "name": "Non-functional testing"
+   },
+   {
+    "code": "FEAS",
+    "name": "Feasibility assessment"
+   },
+   {
+    "code": "REQM",
+    "name": "Requirements definition and management"
+   }
+  ]
  },
  {
   "id": "business-analysis",
   "roleFamily": "Business Analysis",
   "ppnPriority": "High",
   "sfiaSkills": [
+   "BUSA",
    "REQM",
-   "BUAN",
    "BPRE",
-   "BSMO"
+   "BSMO",
+   "RLMT",
+   "FEAS"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -169,7 +241,33 @@
   "ppnExtras": [
    "Neon"
   ],
-  "why": "Requirements in Jira and Confluence, workshops on Miro, designs in Figma, process models in Lucid, read-only data checks. Notion is an alternative to Confluence, not an addition."
+  "why": "Requirements in Jira and Confluence, workshops on Miro, designs in Figma, process models in Lucid, read-only data checks. Notion is an alternative to Confluence, not an addition.",
+  "sfia": [
+   {
+    "code": "BUSA",
+    "name": "Business situation analysis"
+   },
+   {
+    "code": "REQM",
+    "name": "Requirements definition and management"
+   },
+   {
+    "code": "BPRE",
+    "name": "Business process improvement"
+   },
+   {
+    "code": "BSMO",
+    "name": "Business modelling"
+   },
+   {
+    "code": "RLMT",
+    "name": "Stakeholder relationship management"
+   },
+   {
+    "code": "FEAS",
+    "name": "Feasibility assessment"
+   }
+  ]
  },
  {
   "id": "devops-automation-engineer",
@@ -177,6 +275,8 @@
   "ppnPriority": "High",
   "sfiaSkills": [
    "DEPL",
+   "RELM",
+   "SINT",
    "ITOP",
    "SCAD"
   ],
@@ -212,7 +312,29 @@
    "Vercel",
    "Neon"
   ],
-  "why": "Builds CI/CD and infrastructure as code, with quality and dependency scanning in the pipeline. GitLab is an alternative to GitHub."
+  "why": "Builds CI/CD and infrastructure as code, with quality and dependency scanning in the pipeline. GitLab is an alternative to GitHub.",
+  "sfia": [
+   {
+    "code": "DEPL",
+    "name": "Deployment"
+   },
+   {
+    "code": "RELM",
+    "name": "Release management"
+   },
+   {
+    "code": "SINT",
+    "name": "Systems integration and build"
+   },
+   {
+    "code": "ITOP",
+    "name": "Infrastructure operations"
+   },
+   {
+    "code": "SCAD",
+    "name": "Security operations"
+   }
+  ]
  },
  {
   "id": "user-experience",
@@ -221,9 +343,9 @@
   "sfiaSkills": [
    "HCEV",
    "UNAN",
+   "URCH",
    "USEV",
-   "ACIN",
-   "INCA"
+   "ACIN"
   ],
   "repoTools": [
    "Figma",
@@ -246,18 +368,40 @@
    "Canva"
   ],
   "ppnExtras": [],
-  "why": "Designs and tests the candidate capability screens, the main design challenge in PPN."
+  "why": "Designs and tests the candidate capability screens, the main design challenge in PPN.",
+  "sfia": [
+   {
+    "code": "HCEV",
+    "name": "User experience design"
+   },
+   {
+    "code": "UNAN",
+    "name": "User experience analysis"
+   },
+   {
+    "code": "URCH",
+    "name": "User research"
+   },
+   {
+    "code": "USEV",
+    "name": "User experience evaluation"
+   },
+   {
+    "code": "ACIN",
+    "name": "Accessibility and inclusion"
+   }
+  ]
  },
  {
   "id": "security-risk-management-audit-and-compliance",
   "roleFamily": "Information & Cyber Security",
   "ppnPriority": "High",
   "sfiaSkills": [
-   "SCTY",
-   "VUAS",
-   "PENT",
+   "BURM",
    "AUDT",
-   "SCAD"
+   "INAS",
+   "SCTY",
+   "GOVN"
   ],
   "repoTools": [
    "Semgrep",
@@ -292,7 +436,29 @@
   "ppnExtras": [
    "Clerk"
   ],
-  "why": "Risk registers, control evidence and policy. A compliance platform (Vanta) is the core gap; Burp, CrowdStrike and Splunk are testing and operations tools."
+  "why": "Risk registers, control evidence and policy. A compliance platform (Vanta) is the core gap; Burp, CrowdStrike and Splunk are testing and operations tools.",
+  "sfia": [
+   {
+    "code": "BURM",
+    "name": "Risk management"
+   },
+   {
+    "code": "AUDT",
+    "name": "Audit"
+   },
+   {
+    "code": "INAS",
+    "name": "Information assurance"
+   },
+   {
+    "code": "SCTY",
+    "name": "Information security"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   }
+  ]
  },
  {
   "id": "product-management",
@@ -301,7 +467,9 @@
   "sfiaSkills": [
    "PROD",
    "BENM",
-   "SORT"
+   "REQM",
+   "MRCH",
+   "RLMT"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -328,7 +496,29 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Roadmap, discovery and usage data. HubSpot and Linear are alternatives or marketing tools."
+  "why": "Roadmap, discovery and usage data. HubSpot and Linear are alternatives or marketing tools.",
+  "sfia": [
+   {
+    "code": "PROD",
+    "name": "Product management"
+   },
+   {
+    "code": "BENM",
+    "name": "Benefits management"
+   },
+   {
+    "code": "REQM",
+    "name": "Requirements definition and management"
+   },
+   {
+    "code": "MRCH",
+    "name": "Market research"
+   },
+   {
+    "code": "RLMT",
+    "name": "Stakeholder relationship management"
+   }
+  ]
  },
  {
   "id": "project-delivery",
@@ -336,8 +526,10 @@
   "ppnPriority": "High",
   "sfiaSkills": [
    "PRMG",
-   "PGMG",
-   "RLMT"
+   "BURM",
+   "RLMT",
+   "BENM",
+   "PROF"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -360,7 +552,29 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Plans, RAID logs and status in Jira and Confluence. Azure DevOps and Notion are alternatives."
+  "why": "Plans, RAID logs and status in Jira and Confluence. Azure DevOps and Notion are alternatives.",
+  "sfia": [
+   {
+    "code": "PRMG",
+    "name": "Project management"
+   },
+   {
+    "code": "BURM",
+    "name": "Risk management"
+   },
+   {
+    "code": "RLMT",
+    "name": "Stakeholder relationship management"
+   },
+   {
+    "code": "BENM",
+    "name": "Benefits management"
+   },
+   {
+    "code": "PROF",
+    "name": "Portfolio, programme and project support"
+   }
+  ]
  },
  {
   "id": "testing",
@@ -368,7 +582,10 @@
   "ppnPriority": "High",
   "sfiaSkills": [
    "TEST",
-   "BPTS"
+   "NFTS",
+   "BPTS",
+   "QUAS",
+   "PRTS"
   ],
   "repoTools": [
    "Playwright",
@@ -396,16 +613,40 @@
    "Neon",
    "Vercel"
   ],
-  "why": "End-to-end, API and acceptance testing, with Neon branches and Vercel previews as test environments for PPN."
+  "why": "End-to-end, API and acceptance testing, with Neon branches and Vercel previews as test environments for PPN.",
+  "sfia": [
+   {
+    "code": "TEST",
+    "name": "Functional testing"
+   },
+   {
+    "code": "NFTS",
+    "name": "Non-functional testing"
+   },
+   {
+    "code": "BPTS",
+    "name": "User acceptance testing"
+   },
+   {
+    "code": "QUAS",
+    "name": "Quality assurance"
+   },
+   {
+    "code": "PRTS",
+    "name": "Process testing"
+   }
+  ]
  },
  {
   "id": "agile-product-management",
   "roleFamily": "Agile Delivery",
   "ppnPriority": "Medium",
   "sfiaSkills": [
+   "PROD",
    "DEMG",
-   "PROF",
-   "ORDI"
+   "REQM",
+   "BENM",
+   "URCH"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -432,7 +673,29 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Backlog in Jira, discovery on Miro, designs in Figma, usage data from analytics."
+  "why": "Backlog in Jira, discovery on Miro, designs in Figma, usage data from analytics.",
+  "sfia": [
+   {
+    "code": "PROD",
+    "name": "Product management"
+   },
+   {
+    "code": "DEMG",
+    "name": "Delivery management"
+   },
+   {
+    "code": "REQM",
+    "name": "Requirements definition and management"
+   },
+   {
+    "code": "BENM",
+    "name": "Benefits management"
+   },
+   {
+    "code": "URCH",
+    "name": "User research"
+   }
+  ]
  },
  {
   "id": "delivery-management",
@@ -440,8 +703,10 @@
   "ppnPriority": "Medium",
   "sfiaSkills": [
    "DEMG",
-   "PROF",
-   "ORDI"
+   "PRMG",
+   "RLMT",
+   "METL",
+   "BURM"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -468,7 +733,29 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Tracks delivery flow: Jira for work, GitHub for pull request and release flow, Teams or Slack for status."
+  "why": "Tracks delivery flow: Jira for work, GitHub for pull request and release flow, Teams or Slack for status.",
+  "sfia": [
+   {
+    "code": "DEMG",
+    "name": "Delivery management"
+   },
+   {
+    "code": "PRMG",
+    "name": "Project management"
+   },
+   {
+    "code": "RLMT",
+    "name": "Stakeholder relationship management"
+   },
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   },
+   {
+    "code": "BURM",
+    "name": "Risk management"
+   }
+  ]
  },
  {
   "id": "technical-architecture",
@@ -476,9 +763,10 @@
   "ppnPriority": "Medium",
   "sfiaSkills": [
    "ARCH",
-   "STPL",
-   "DTAN",
-   "NTDS"
+   "IFDN",
+   "DESN",
+   "EMRG",
+   "SINT"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -512,7 +800,29 @@
    "Vercel",
    "Neon"
   ],
-  "why": "Technical platform design, infrastructure as code and container platforms."
+  "why": "Technical platform design, infrastructure as code and container platforms.",
+  "sfia": [
+   {
+    "code": "ARCH",
+    "name": "Solution architecture"
+   },
+   {
+    "code": "IFDN",
+    "name": "Infrastructure design"
+   },
+   {
+    "code": "DESN",
+    "name": "Systems design"
+   },
+   {
+    "code": "EMRG",
+    "name": "Emerging technology monitoring"
+   },
+   {
+    "code": "SINT",
+    "name": "Systems integration and build"
+   }
+  ]
  },
  {
   "id": "change-management",
@@ -520,7 +830,9 @@
   "ppnPriority": "Medium",
   "sfiaSkills": [
    "CIPM",
-   "OCDV"
+   "OCEN",
+   "RLMT",
+   "BENM"
   ],
   "repoTools": [
    "Microsoft 365",
@@ -545,19 +857,36 @@
    "SFIA (build)"
   ],
   "ppnExtras": [],
-  "why": "Stakeholder comms and change plans. Canva for change collateral. SFIA tooling is not needed for this role."
+  "why": "Stakeholder comms and change plans. Canva for change collateral. SFIA tooling is not needed for this role.",
+  "sfia": [
+   {
+    "code": "CIPM",
+    "name": "Organisational change management"
+   },
+   {
+    "code": "OCEN",
+    "name": "Organisational change enablement"
+   },
+   {
+    "code": "RLMT",
+    "name": "Stakeholder relationship management"
+   },
+   {
+    "code": "BENM",
+    "name": "Benefits management"
+   }
+  ]
  },
  {
   "id": "data-analytics",
   "roleFamily": "Data & Analytics",
   "ppnPriority": "Medium",
   "sfiaSkills": [
+   "DAAN",
+   "VISL",
+   "BINT",
    "DATM",
-   "DTAN",
-   "DBDS",
-   "DENG",
-   "MLNG",
-   "BINT"
+   "DTAN"
   ],
   "repoTools": [
    "Snowflake",
@@ -588,7 +917,29 @@
   "ppnExtras": [
    "Neon"
   ],
-  "why": "Queries, models and dashboards. Hugging Face and Grafana are for ML and ops monitoring, not analysis."
+  "why": "Queries, models and dashboards. Hugging Face and Grafana are for ML and ops monitoring, not analysis.",
+  "sfia": [
+   {
+    "code": "DAAN",
+    "name": "Data analytics"
+   },
+   {
+    "code": "VISL",
+    "name": "Data visualisation"
+   },
+   {
+    "code": "BINT",
+    "name": "Business intelligence"
+   },
+   {
+    "code": "DATM",
+    "name": "Data management"
+   },
+   {
+    "code": "DTAN",
+    "name": "Data modelling and design"
+   }
+  ]
  },
  {
   "id": "data-governance",
@@ -596,11 +947,10 @@
   "ppnPriority": "Medium",
   "sfiaSkills": [
    "DATM",
-   "DTAN",
-   "DBDS",
-   "DENG",
-   "MLNG",
-   "BINT"
+   "PEDP",
+   "IRMG",
+   "GOVN",
+   "QUMG"
   ],
   "repoTools": [
    "dbt",
@@ -633,16 +983,40 @@
   "ppnExtras": [
    "Neon"
   ],
-  "why": "Data catalogue, lineage and policy. A catalogue tool (Atlan) is the core gap in the repo."
+  "why": "Data catalogue, lineage and policy. A catalogue tool (Atlan) is the core gap in the repo.",
+  "sfia": [
+   {
+    "code": "DATM",
+    "name": "Data management"
+   },
+   {
+    "code": "PEDP",
+    "name": "Information and data compliance"
+   },
+   {
+    "code": "IRMG",
+    "name": "Information management"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   },
+   {
+    "code": "QUMG",
+    "name": "Quality management"
+   }
+  ]
  },
  {
   "id": "platform-engineer",
   "roleFamily": "DevOps",
   "ppnPriority": "Medium",
   "sfiaSkills": [
+   "IFDN",
+   "SYSP",
    "DEPL",
-   "ITOP",
-   "SCAD"
+   "SINT",
+   "AVMT"
   ],
   "repoTools": [
    "GitHub",
@@ -676,16 +1050,41 @@
    "Vercel",
    "Neon"
   ],
-  "why": "Builds the internal platform: infrastructure, networking edge and observability."
+  "why": "Builds the internal platform: infrastructure, networking edge and observability.",
+  "sfia": [
+   {
+    "code": "IFDN",
+    "name": "Infrastructure design"
+   },
+   {
+    "code": "SYSP",
+    "name": "System software administration"
+   },
+   {
+    "code": "DEPL",
+    "name": "Deployment"
+   },
+   {
+    "code": "SINT",
+    "name": "Systems integration and build"
+   },
+   {
+    "code": "AVMT",
+    "name": "Availability management"
+   }
+  ]
  },
  {
   "id": "site-reliability-engineer-sre",
   "roleFamily": "DevOps",
   "ppnPriority": "Medium",
   "sfiaSkills": [
-   "DEPL",
+   "AVMT",
+   "CPMG",
+   "USUP",
+   "PBMG",
    "ITOP",
-   "SCAD"
+   "DEPL"
   ],
   "repoTools": [
    "PagerDuty",
@@ -716,7 +1115,33 @@
    "Vercel",
    "Neon"
   ],
-  "why": "Reliability: on-call, monitoring, error budgets and fixes."
+  "why": "Reliability: on-call, monitoring, error budgets and fixes.",
+  "sfia": [
+   {
+    "code": "AVMT",
+    "name": "Availability management"
+   },
+   {
+    "code": "CPMG",
+    "name": "Capacity management"
+   },
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "PBMG",
+    "name": "Problem management"
+   },
+   {
+    "code": "ITOP",
+    "name": "Infrastructure operations"
+   },
+   {
+    "code": "DEPL",
+    "name": "Deployment"
+   }
+  ]
  },
  {
   "id": "digital-marketing",
@@ -724,8 +1149,9 @@
   "ppnPriority": "Medium",
   "sfiaSkills": [
    "DIGM",
-   "SALE",
-   "BIDM"
+   "MKCM",
+   "MRCH",
+   "BRMG"
   ],
   "repoTools": [
    "Google Analytics",
@@ -748,17 +1174,35 @@
    "Google Drive"
   ],
   "ppnExtras": [],
-  "why": "Campaigns, analytics and creative. Relevant to PPN funnels (F10a, F10b)."
+  "why": "Campaigns, analytics and creative. Relevant to PPN funnels (F10a, F10b).",
+  "sfia": [
+   {
+    "code": "DIGM",
+    "name": "Digital marketing"
+   },
+   {
+    "code": "MKCM",
+    "name": "Marketing campaign management"
+   },
+   {
+    "code": "MRCH",
+    "name": "Market research"
+   },
+   {
+    "code": "BRMG",
+    "name": "Brand management"
+   }
+  ]
  },
  {
   "id": "accessibility",
   "roleFamily": "Experience Design",
   "ppnPriority": "Medium",
   "sfiaSkills": [
-   "HCEV",
-   "UNAN",
-   "USEV",
    "ACIN",
+   "USEV",
+   "HCEV",
+   "TEST",
    "INCA"
   ],
   "repoTools": [
@@ -784,7 +1228,29 @@
    "Canva"
   ],
   "ppnExtras": [],
-  "why": "Automated checks with Playwright, design review in Figma, standards (WCAG) via Fetch. Notion and Canva are not needed."
+  "why": "Automated checks with Playwright, design review in Figma, standards (WCAG) via Fetch. Notion and Canva are not needed.",
+  "sfia": [
+   {
+    "code": "ACIN",
+    "name": "Accessibility and inclusion"
+   },
+   {
+    "code": "USEV",
+    "name": "User experience evaluation"
+   },
+   {
+    "code": "HCEV",
+    "name": "User experience design"
+   },
+   {
+    "code": "TEST",
+    "name": "Functional testing"
+   },
+   {
+    "code": "INCA",
+    "name": "Content design and authoring"
+   }
+  ]
  },
  {
   "id": "interaction-design",
@@ -794,8 +1260,7 @@
    "HCEV",
    "UNAN",
    "USEV",
-   "ACIN",
-   "INCA"
+   "ACIN"
   ],
   "repoTools": [
    "Figma",
@@ -815,18 +1280,35 @@
    "Canva"
   ],
   "ppnExtras": [],
-  "why": "Flows and prototypes, checked in a real browser."
+  "why": "Flows and prototypes, checked in a real browser.",
+  "sfia": [
+   {
+    "code": "HCEV",
+    "name": "User experience design"
+   },
+   {
+    "code": "UNAN",
+    "name": "User experience analysis"
+   },
+   {
+    "code": "USEV",
+    "name": "User experience evaluation"
+   },
+   {
+    "code": "ACIN",
+    "name": "Accessibility and inclusion"
+   }
+  ]
  },
  {
   "id": "technical-writing",
   "roleFamily": "Experience Design",
   "ppnPriority": "Medium",
   "sfiaSkills": [
-   "HCEV",
-   "UNAN",
-   "USEV",
-   "ACIN",
-   "INCA"
+   "INCA",
+   "ICPM",
+   "KNOW",
+   "ACIN"
   ],
   "repoTools": [
    "GitHub",
@@ -853,18 +1335,35 @@
    "Canva"
   ],
   "ppnExtras": [],
-  "why": "Release notes, help pages and guides from code and Confluence. Notion is an alternative to Confluence."
+  "why": "Release notes, help pages and guides from code and Confluence. Notion is an alternative to Confluence.",
+  "sfia": [
+   {
+    "code": "INCA",
+    "name": "Content design and authoring"
+   },
+   {
+    "code": "ICPM",
+    "name": "Content publishing"
+   },
+   {
+    "code": "KNOW",
+    "name": "Knowledge management"
+   },
+   {
+    "code": "ACIN",
+    "name": "Accessibility and inclusion"
+   }
+  ]
  },
  {
   "id": "user-research",
   "roleFamily": "Experience Design",
   "ppnPriority": "Medium",
   "sfiaSkills": [
-   "HCEV",
+   "URCH",
    "UNAN",
    "USEV",
-   "ACIN",
-   "INCA"
+   "ACIN"
   ],
   "repoTools": [
    "Figma",
@@ -889,18 +1388,35 @@
    "Canva"
   ],
   "ppnExtras": [],
-  "why": "Plans and synthesises research; recordings in Teams. A research repository tool would help but none is verified here."
+  "why": "Plans and synthesises research; recordings in Teams. A research repository tool would help but none is verified here.",
+  "sfia": [
+   {
+    "code": "URCH",
+    "name": "User research"
+   },
+   {
+    "code": "UNAN",
+    "name": "User experience analysis"
+   },
+   {
+    "code": "USEV",
+    "name": "User experience evaluation"
+   },
+   {
+    "code": "ACIN",
+    "name": "Accessibility and inclusion"
+   }
+  ]
  },
  {
   "id": "penetration-testing",
   "roleFamily": "Information & Cyber Security",
   "ppnPriority": "Medium",
   "sfiaSkills": [
-   "SCTY",
-   "VUAS",
    "PENT",
-   "AUDT",
-   "SCAD"
+   "VUAS",
+   "SCTY",
+   "THIN"
   ],
   "repoTools": [
    "Burp Suite",
@@ -927,7 +1443,25 @@
    "CrowdStrike"
   ],
   "ppnExtras": [],
-  "why": "Tests web apps before go-live. Needs a running system."
+  "why": "Tests web apps before go-live. Needs a running system.",
+  "sfia": [
+   {
+    "code": "PENT",
+    "name": "Penetration testing"
+   },
+   {
+    "code": "VUAS",
+    "name": "Vulnerability assessment"
+   },
+   {
+    "code": "SCTY",
+    "name": "Information security"
+   },
+   {
+    "code": "THIN",
+    "name": "Threat intelligence"
+   }
+  ]
  },
  {
   "id": "security-architecture",
@@ -935,10 +1469,11 @@
   "ppnPriority": "Medium",
   "sfiaSkills": [
    "SCTY",
-   "VUAS",
-   "PENT",
-   "AUDT",
-   "SCAD"
+   "ARCH",
+   "THIN",
+   "IAMT",
+   "INAS",
+   "VUAS"
   ],
   "repoTools": [
    "Semgrep",
@@ -973,17 +1508,44 @@
   "ppnExtras": [
    "Clerk"
   ],
-  "why": "Threat models and security design. Splunk and CrowdStrike are operations tools."
+  "why": "Threat models and security design. Splunk and CrowdStrike are operations tools.",
+  "sfia": [
+   {
+    "code": "SCTY",
+    "name": "Information security"
+   },
+   {
+    "code": "ARCH",
+    "name": "Solution architecture"
+   },
+   {
+    "code": "THIN",
+    "name": "Threat intelligence"
+   },
+   {
+    "code": "IAMT",
+    "name": "Identity and access management"
+   },
+   {
+    "code": "INAS",
+    "name": "Information assurance"
+   },
+   {
+    "code": "VUAS",
+    "name": "Vulnerability assessment"
+   }
+  ]
  },
  {
   "id": "service-introduction",
   "roleFamily": "Service Management",
   "ppnPriority": "Medium",
   "sfiaSkills": [
+   "SEAC",
+   "RELM",
+   "CHMG",
    "SLMO",
-   "ITOP",
-   "SEEN",
-   "USUP"
+   "DEPL"
   ],
   "repoTools": [
    "ServiceNow",
@@ -1010,7 +1572,29 @@
   "ppnExtras": [
    "Vercel"
   ],
-  "why": "Moves a new service into live use: readiness checks, handover and change records."
+  "why": "Moves a new service into live use: readiness checks, handover and change records.",
+  "sfia": [
+   {
+    "code": "SEAC",
+    "name": "Service acceptance"
+   },
+   {
+    "code": "RELM",
+    "name": "Release management"
+   },
+   {
+    "code": "CHMG",
+    "name": "Change control"
+   },
+   {
+    "code": "SLMO",
+    "name": "Service level management"
+   },
+   {
+    "code": "DEPL",
+    "name": "Deployment"
+   }
+  ]
  },
  {
   "id": "software-engineering",
@@ -1019,7 +1603,9 @@
   "sfiaSkills": [
    "PROG",
    "SWDN",
-   "SINT"
+   "SINT",
+   "TEST",
+   "DESN"
   ],
   "repoTools": [
    "GitHub",
@@ -1051,16 +1637,40 @@
    "Vercel",
    "Neon"
   ],
-  "why": "Same core toolset as application development. GitLab is an alternative to GitHub."
+  "why": "Same core toolset as application development. GitLab is an alternative to GitHub.",
+  "sfia": [
+   {
+    "code": "PROG",
+    "name": "Programming/software development"
+   },
+   {
+    "code": "SWDN",
+    "name": "Software design"
+   },
+   {
+    "code": "SINT",
+    "name": "Systems integration and build"
+   },
+   {
+    "code": "TEST",
+    "name": "Functional testing"
+   },
+   {
+    "code": "DESN",
+    "name": "Systems design"
+   }
+  ]
  },
  {
   "id": "agile-change-agents",
   "roleFamily": "Agile Delivery",
   "ppnPriority": "Low",
   "sfiaSkills": [
+   "OCEN",
+   "METL",
+   "OFCL",
    "DEMG",
-   "PROF",
-   "ORDI"
+   "CIPM"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -1085,16 +1695,40 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Runs ceremonies and boards. Connect one tracker the client uses; Linear and Azure DevOps are alternatives, not additions."
+  "why": "Runs ceremonies and boards. Connect one tracker the client uses; Linear and Azure DevOps are alternatives, not additions.",
+  "sfia": [
+   {
+    "code": "OCEN",
+    "name": "Organisational change enablement"
+   },
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   },
+   {
+    "code": "OFCL",
+    "name": "Organisational facilitation"
+   },
+   {
+    "code": "DEMG",
+    "name": "Delivery management"
+   },
+   {
+    "code": "CIPM",
+    "name": "Organisational change management"
+   }
+  ]
  },
  {
   "id": "application-platform-management",
   "roleFamily": "Application Platform",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "APPM",
    "ASUP",
-   "PROG"
+   "RELM",
+   "CHMG",
+   "PBMG",
+   "CFMG"
   ],
   "repoTools": [
    "GitHub",
@@ -1121,16 +1755,40 @@
   "ppnExtras": [
    "Vercel"
   ],
-  "why": "Manages running applications: releases, errors, monitoring and change records."
+  "why": "Manages running applications: releases, errors, monitoring and change records.",
+  "sfia": [
+   {
+    "code": "ASUP",
+    "name": "Application support"
+   },
+   {
+    "code": "RELM",
+    "name": "Release management"
+   },
+   {
+    "code": "CHMG",
+    "name": "Change control"
+   },
+   {
+    "code": "PBMG",
+    "name": "Problem management"
+   },
+   {
+    "code": "CFMG",
+    "name": "Configuration management"
+   }
+  ]
  },
  {
   "id": "application-support",
   "roleFamily": "Application Platform",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "APPM",
    "ASUP",
-   "PROG"
+   "USUP",
+   "PBMG",
+   "CHMG",
+   "KNOW"
   ],
   "repoTools": [
    "GitHub",
@@ -1159,17 +1817,40 @@
   "ppnExtras": [
    "Vercel"
   ],
-  "why": "Diagnoses live issues from errors, tickets and monitoring. Does not need coding or browser-test tools."
+  "why": "Diagnoses live issues from errors, tickets and monitoring. Does not need coding or browser-test tools.",
+  "sfia": [
+   {
+    "code": "ASUP",
+    "name": "Application support"
+   },
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "PBMG",
+    "name": "Problem management"
+   },
+   {
+    "code": "CHMG",
+    "name": "Change control"
+   },
+   {
+    "code": "KNOW",
+    "name": "Knowledge management"
+   }
+  ]
  },
  {
   "id": "architecture-practice-management",
   "roleFamily": "Architecture",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "ARCH",
    "STPL",
-   "DTAN",
-   "NTDS"
+   "ARCH",
+   "GOVN",
+   "METL",
+   "OCDV"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -1198,17 +1879,41 @@
    "Cloudflare"
   ],
   "ppnExtras": [],
-  "why": "Runs the architecture practice: standards in Confluence, models in Lucid, reviews on Miro."
+  "why": "Runs the architecture practice: standards in Confluence, models in Lucid, reviews on Miro.",
+  "sfia": [
+   {
+    "code": "STPL",
+    "name": "Enterprise and business architecture"
+   },
+   {
+    "code": "ARCH",
+    "name": "Solution architecture"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   },
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   },
+   {
+    "code": "OCDV",
+    "name": "Organisational capability development"
+   }
+  ]
  },
  {
   "id": "enterprise-architecture",
   "roleFamily": "Architecture",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "ARCH",
    "STPL",
-   "DTAN",
-   "NTDS"
+   "ARCH",
+   "ITSP",
+   "GOVN",
+   "EMRG",
+   "DTAN"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -1237,17 +1942,44 @@
    "Cloudflare"
   ],
   "ppnExtras": [],
-  "why": "Capability maps, roadmaps and standards. Terraform and Cloudflare are infrastructure tools it should not need."
+  "why": "Capability maps, roadmaps and standards. Terraform and Cloudflare are infrastructure tools it should not need.",
+  "sfia": [
+   {
+    "code": "STPL",
+    "name": "Enterprise and business architecture"
+   },
+   {
+    "code": "ARCH",
+    "name": "Solution architecture"
+   },
+   {
+    "code": "ITSP",
+    "name": "Strategic planning"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   },
+   {
+    "code": "EMRG",
+    "name": "Emerging technology monitoring"
+   },
+   {
+    "code": "DTAN",
+    "name": "Data modelling and design"
+   }
+  ]
  },
  {
   "id": "network-architecture",
   "roleFamily": "Architecture",
   "ppnPriority": "Low",
   "sfiaSkills": [
+   "NTDS",
+   "IFDN",
    "ARCH",
-   "STPL",
-   "DTAN",
-   "NTDS"
+   "SCTY",
+   "CPMG"
   ],
   "repoTools": [
    "Cloudflare",
@@ -1274,17 +2006,40 @@
    "Miro"
   ],
   "ppnExtras": [],
-  "why": "Network design across cloud providers, documented as diagrams."
+  "why": "Network design across cloud providers, documented as diagrams.",
+  "sfia": [
+   {
+    "code": "NTDS",
+    "name": "Network design"
+   },
+   {
+    "code": "IFDN",
+    "name": "Infrastructure design"
+   },
+   {
+    "code": "ARCH",
+    "name": "Solution architecture"
+   },
+   {
+    "code": "SCTY",
+    "name": "Information security"
+   },
+   {
+    "code": "CPMG",
+    "name": "Capacity management"
+   }
+  ]
  },
  {
   "id": "business-analysis-practice-management",
   "roleFamily": "Business Analysis",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "REQM",
-   "BUAN",
-   "BPRE",
-   "BSMO"
+   "OCDV",
+   "METL",
+   "PDSV",
+   "QUAS",
+   "REQM"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -1309,19 +2064,40 @@
    "PostgreSQL (read-only)"
   ],
   "ppnExtras": [],
-  "why": "Runs the BA practice: templates and standards in Confluence, skills framework for capability development."
+  "why": "Runs the BA practice: templates and standards in Confluence, skills framework for capability development.",
+  "sfia": [
+   {
+    "code": "OCDV",
+    "name": "Organisational capability development"
+   },
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   },
+   {
+    "code": "PDSV",
+    "name": "Professional development"
+   },
+   {
+    "code": "QUAS",
+    "name": "Quality assurance"
+   },
+   {
+    "code": "REQM",
+    "name": "Requirements definition and management"
+   }
+  ]
  },
  {
   "id": "data-engineering",
   "roleFamily": "Data & Analytics",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "DATM",
+   "DENG",
    "DTAN",
    "DBDS",
-   "DENG",
-   "MLNG",
-   "BINT"
+   "DATM",
+   "PROG"
   ],
   "repoTools": [
    "Snowflake",
@@ -1352,19 +2128,40 @@
   "ppnExtras": [
    "Neon"
   ],
-  "why": "Builds pipelines: transformation, warehouse, version control."
+  "why": "Builds pipelines: transformation, warehouse, version control.",
+  "sfia": [
+   {
+    "code": "DENG",
+    "name": "Data engineering"
+   },
+   {
+    "code": "DTAN",
+    "name": "Data modelling and design"
+   },
+   {
+    "code": "DBDS",
+    "name": "Database design"
+   },
+   {
+    "code": "DATM",
+    "name": "Data management"
+   },
+   {
+    "code": "PROG",
+    "name": "Programming/software development"
+   }
+  ]
  },
  {
   "id": "data-operations",
   "roleFamily": "Data & Analytics",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "DATM",
-   "DTAN",
-   "DBDS",
    "DENG",
-   "MLNG",
-   "BINT"
+   "ITOP",
+   "USUP",
+   "DATM",
+   "PBMG"
   ],
   "repoTools": [
    "Snowflake",
@@ -1395,19 +2192,40 @@
    "Hugging Face"
   ],
   "ppnExtras": [],
-  "why": "Keeps data platforms running: monitoring, alerting and incident routing."
+  "why": "Keeps data platforms running: monitoring, alerting and incident routing.",
+  "sfia": [
+   {
+    "code": "DENG",
+    "name": "Data engineering"
+   },
+   {
+    "code": "ITOP",
+    "name": "Infrastructure operations"
+   },
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "DATM",
+    "name": "Data management"
+   },
+   {
+    "code": "PBMG",
+    "name": "Problem management"
+   }
+  ]
  },
  {
   "id": "data-science",
   "roleFamily": "Data & Analytics",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "DATM",
-   "DTAN",
-   "DBDS",
-   "DENG",
+   "DATS",
    "MLNG",
-   "BINT"
+   "DAAN",
+   "AIDE",
+   "DENG"
   ],
   "repoTools": [
    "Snowflake",
@@ -1434,19 +2252,40 @@
    "Grafana"
   ],
   "ppnExtras": [],
-  "why": "Analysis and modelling in notebooks against warehouse data."
+  "why": "Analysis and modelling in notebooks against warehouse data.",
+  "sfia": [
+   {
+    "code": "DATS",
+    "name": "Data science"
+   },
+   {
+    "code": "MLNG",
+    "name": "Machine learning"
+   },
+   {
+    "code": "DAAN",
+    "name": "Data analytics"
+   },
+   {
+    "code": "AIDE",
+    "name": "Artificial intelligence (AI) and data ethics"
+   },
+   {
+    "code": "DENG",
+    "name": "Data engineering"
+   }
+  ]
  },
  {
   "id": "machine-learning-engineering",
   "roleFamily": "Data & Analytics",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "DATM",
-   "DTAN",
-   "DBDS",
-   "DENG",
    "MLNG",
-   "BINT"
+   "PROG",
+   "DENG",
+   "DEPL",
+   "AIDE"
   ],
   "repoTools": [
    "Hugging Face",
@@ -1477,19 +2316,40 @@
    "Grafana"
   ],
   "ppnExtras": [],
-  "why": "Trains, deploys and monitors models."
+  "why": "Trains, deploys and monitors models.",
+  "sfia": [
+   {
+    "code": "MLNG",
+    "name": "Machine learning"
+   },
+   {
+    "code": "PROG",
+    "name": "Programming/software development"
+   },
+   {
+    "code": "DENG",
+    "name": "Data engineering"
+   },
+   {
+    "code": "DEPL",
+    "name": "Deployment"
+   },
+   {
+    "code": "AIDE",
+    "name": "Artificial intelligence (AI) and data ethics"
+   }
+  ]
  },
  {
   "id": "performance-analysis",
   "roleFamily": "Data & Analytics",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "DATM",
-   "DTAN",
-   "DBDS",
-   "DENG",
-   "MLNG",
-   "BINT"
+   "PEMT",
+   "MEAS",
+   "BINT",
+   "VISL",
+   "DAAN"
   ],
   "repoTools": [
    "Snowflake",
@@ -1520,16 +2380,40 @@
    "Grafana"
   ],
   "ppnExtras": [],
-  "why": "Measures business and service performance from dashboards and analytics."
+  "why": "Measures business and service performance from dashboards and analytics.",
+  "sfia": [
+   {
+    "code": "PEMT",
+    "name": "Performance management"
+   },
+   {
+    "code": "MEAS",
+    "name": "Measurement"
+   },
+   {
+    "code": "BINT",
+    "name": "Business intelligence"
+   },
+   {
+    "code": "VISL",
+    "name": "Data visualisation"
+   },
+   {
+    "code": "DAAN",
+    "name": "Data analytics"
+   }
+  ]
  },
  {
   "id": "devops-practice-management",
   "roleFamily": "DevOps",
   "ppnPriority": "Low",
   "sfiaSkills": [
+   "METL",
+   "SLEN",
    "DEPL",
-   "ITOP",
-   "SCAD"
+   "MEAS",
+   "OCDV"
   ],
   "repoTools": [
    "GitHub",
@@ -1558,16 +2442,39 @@
    "PagerDuty"
   ],
   "ppnExtras": [],
-  "why": "Sets DevOps standards and tracks delivery metrics."
+  "why": "Sets DevOps standards and tracks delivery metrics.",
+  "sfia": [
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   },
+   {
+    "code": "SLEN",
+    "name": "Systems and software lifecycle engineering"
+   },
+   {
+    "code": "DEPL",
+    "name": "Deployment"
+   },
+   {
+    "code": "MEAS",
+    "name": "Measurement"
+   },
+   {
+    "code": "OCDV",
+    "name": "Organisational capability development"
+   }
+  ]
  },
  {
   "id": "sales-and-sales-support",
   "roleFamily": "Digital Product Development, Sales & Marketing",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "DIGM",
    "SALE",
-   "BIDM"
+   "SSUP",
+   "BIDM",
+   "RLMT"
   ],
   "repoTools": [
    "Salesforce",
@@ -1592,18 +2499,36 @@
    "Canva"
   ],
   "ppnExtras": [],
-  "why": "CRM pipeline and proposals. Analytics and design tools belong to marketing."
+  "why": "CRM pipeline and proposals. Analytics and design tools belong to marketing.",
+  "sfia": [
+   {
+    "code": "SALE",
+    "name": "Selling"
+   },
+   {
+    "code": "SSUP",
+    "name": "Sales support"
+   },
+   {
+    "code": "BIDM",
+    "name": "Bid/proposal management"
+   },
+   {
+    "code": "RLMT",
+    "name": "Stakeholder relationship management"
+   }
+  ]
  },
  {
   "id": "content-design",
   "roleFamily": "Experience Design",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "HCEV",
+   "INCA",
+   "ICPM",
    "UNAN",
-   "USEV",
-   "ACIN",
-   "INCA"
+   "HCEV",
+   "ACIN"
   ],
   "repoTools": [
    "Figma",
@@ -1626,18 +2551,39 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Writes interface and help content in designs and pages."
+  "why": "Writes interface and help content in designs and pages.",
+  "sfia": [
+   {
+    "code": "INCA",
+    "name": "Content design and authoring"
+   },
+   {
+    "code": "ICPM",
+    "name": "Content publishing"
+   },
+   {
+    "code": "UNAN",
+    "name": "User experience analysis"
+   },
+   {
+    "code": "HCEV",
+    "name": "User experience design"
+   },
+   {
+    "code": "ACIN",
+    "name": "Accessibility and inclusion"
+   }
+  ]
  },
  {
   "id": "graphic-design-and-visual-communication",
   "roleFamily": "Experience Design",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "HCEV",
-   "UNAN",
-   "USEV",
-   "ACIN",
-   "INCA"
+   "GRDN",
+   "BRMG",
+   "INCA",
+   "ACIN"
   ],
   "repoTools": [
    "Figma",
@@ -1657,7 +2603,25 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Visual design only. Playwright, Notion and Miro are not needed."
+  "why": "Visual design only. Playwright, Notion and Miro are not needed.",
+  "sfia": [
+   {
+    "code": "GRDN",
+    "name": "Graphic design"
+   },
+   {
+    "code": "BRMG",
+    "name": "Brand management"
+   },
+   {
+    "code": "INCA",
+    "name": "Content design and authoring"
+   },
+   {
+    "code": "ACIN",
+    "name": "Accessibility and inclusion"
+   }
+  ]
  },
  {
   "id": "service-experience-design",
@@ -1665,10 +2629,11 @@
   "ppnPriority": "Low",
   "sfiaSkills": [
    "HCEV",
+   "URCH",
    "UNAN",
-   "USEV",
-   "ACIN",
-   "INCA"
+   "CEXP",
+   "BPRE",
+   "USEV"
   ],
   "repoTools": [
    "Figma",
@@ -1693,7 +2658,33 @@
    "Canva"
   ],
   "ppnExtras": [],
-  "why": "Journeys and service blueprints."
+  "why": "Journeys and service blueprints.",
+  "sfia": [
+   {
+    "code": "HCEV",
+    "name": "User experience design"
+   },
+   {
+    "code": "URCH",
+    "name": "User research"
+   },
+   {
+    "code": "UNAN",
+    "name": "User experience analysis"
+   },
+   {
+    "code": "CEXP",
+    "name": "Customer experience"
+   },
+   {
+    "code": "BPRE",
+    "name": "Business process improvement"
+   },
+   {
+    "code": "USEV",
+    "name": "User experience evaluation"
+   }
+  ]
  },
  {
   "id": "technology-finance",
@@ -1701,8 +2692,10 @@
   "ppnPriority": "Low",
   "sfiaSkills": [
    "FMIT",
-   "SORC",
-   "SUPP"
+   "BUDF",
+   "COMG",
+   "INVA",
+   "FIAN"
   ],
   "repoTools": [
    "AWS",
@@ -1727,7 +2720,29 @@
   "ppnExtras": [
    "Stripe"
   ],
-  "why": "Budgets, cloud cost and billing. Xero covers accounting, which the repo has no tool for."
+  "why": "Budgets, cloud cost and billing. Xero covers accounting, which the repo has no tool for.",
+  "sfia": [
+   {
+    "code": "FMIT",
+    "name": "Financial management"
+   },
+   {
+    "code": "BUDF",
+    "name": "Budgeting and forecasting"
+   },
+   {
+    "code": "COMG",
+    "name": "Cost management"
+   },
+   {
+    "code": "INVA",
+    "name": "Investment appraisal"
+   },
+   {
+    "code": "FIAN",
+    "name": "Financial analysis"
+   }
+  ]
  },
  {
   "id": "resource-management",
@@ -1736,7 +2751,7 @@
   "sfiaSkills": [
    "RESC",
    "WFPL",
-   "OCDV"
+   "CPMG"
   ],
   "repoTools": [
    "Workday",
@@ -1759,18 +2774,32 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Allocates people to work by skills."
+  "why": "Allocates people to work by skills.",
+  "sfia": [
+   {
+    "code": "RESC",
+    "name": "Resourcing"
+   },
+   {
+    "code": "WFPL",
+    "name": "Workforce planning"
+   },
+   {
+    "code": "CPMG",
+    "name": "Capacity management"
+   }
+  ]
  },
  {
   "id": "incident-management",
   "roleFamily": "Information & Cyber Security",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "SCTY",
-   "VUAS",
-   "PENT",
-   "AUDT",
-   "SCAD"
+   "USUP",
+   "PBMG",
+   "AVMT",
+   "RLMT",
+   "ITMG"
   ],
   "repoTools": [
    "PagerDuty",
@@ -1803,7 +2832,29 @@
    "GitHub"
   ],
   "ppnExtras": [],
-  "why": "Coordinates incidents across on-call, comms and service records."
+  "why": "Coordinates incidents across on-call, comms and service records.",
+  "sfia": [
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "PBMG",
+    "name": "Problem management"
+   },
+   {
+    "code": "AVMT",
+    "name": "Availability management"
+   },
+   {
+    "code": "RLMT",
+    "name": "Stakeholder relationship management"
+   },
+   {
+    "code": "ITMG",
+    "name": "Technology service management"
+   }
+  ]
  },
  {
   "id": "security-leadership-strategy-and-management",
@@ -1811,10 +2862,10 @@
   "ppnPriority": "Low",
   "sfiaSkills": [
    "SCTY",
-   "VUAS",
-   "PENT",
-   "AUDT",
-   "SCAD"
+   "ITSP",
+   "GOVN",
+   "BURM",
+   "INAS"
   ],
   "repoTools": [
    "Semgrep",
@@ -1845,18 +2896,40 @@
    "GitHub"
   ],
   "ppnExtras": [],
-  "why": "Security strategy and posture reporting from a compliance platform."
+  "why": "Security strategy and posture reporting from a compliance platform.",
+  "sfia": [
+   {
+    "code": "SCTY",
+    "name": "Information security"
+   },
+   {
+    "code": "ITSP",
+    "name": "Strategic planning"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   },
+   {
+    "code": "BURM",
+    "name": "Risk management"
+   },
+   {
+    "code": "INAS",
+    "name": "Information assurance"
+   }
+  ]
  },
  {
   "id": "security-operations",
   "roleFamily": "Information & Cyber Security",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "SCTY",
-   "VUAS",
-   "PENT",
-   "AUDT",
-   "SCAD"
+   "SCAD",
+   "USUP",
+   "THIN",
+   "DGFS",
+   "VUAS"
   ],
   "repoTools": [
    "Splunk",
@@ -1885,17 +2958,38 @@
    "GitHub"
   ],
   "ppnExtras": [],
-  "why": "Monitoring and response."
+  "why": "Monitoring and response.",
+  "sfia": [
+   {
+    "code": "SCAD",
+    "name": "Security operations"
+   },
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "THIN",
+    "name": "Threat intelligence"
+   },
+   {
+    "code": "DGFS",
+    "name": "Digital forensics"
+   },
+   {
+    "code": "VUAS",
+    "name": "Vulnerability assessment"
+   }
+  ]
  },
  {
   "id": "vulnerability-analysis",
   "roleFamily": "Information & Cyber Security",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "SCTY",
    "VUAS",
-   "PENT",
-   "AUDT",
+   "SCTY",
+   "THIN",
    "SCAD"
   ],
   "repoTools": [
@@ -1923,16 +3017,36 @@
    "Burp Suite"
   ],
   "ppnExtras": [],
-  "why": "Finds and triages vulnerabilities in code and dependencies."
+  "why": "Finds and triages vulnerabilities in code and dependencies.",
+  "sfia": [
+   {
+    "code": "VUAS",
+    "name": "Vulnerability assessment"
+   },
+   {
+    "code": "SCTY",
+    "name": "Information security"
+   },
+   {
+    "code": "THIN",
+    "name": "Threat intelligence"
+   },
+   {
+    "code": "SCAD",
+    "name": "Security operations"
+   }
+  ]
  },
  {
   "id": "service-ownership",
   "roleFamily": "Product Management",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "PROD",
-   "BENM",
-   "SORT"
+   "ITMG",
+   "SLMO",
+   "SCMG",
+   "RLMT",
+   "BUDF"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -1961,16 +3075,40 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Owns a live service: performance, changes and user data."
+  "why": "Owns a live service: performance, changes and user data.",
+  "sfia": [
+   {
+    "code": "ITMG",
+    "name": "Technology service management"
+   },
+   {
+    "code": "SLMO",
+    "name": "Service level management"
+   },
+   {
+    "code": "SCMG",
+    "name": "Service catalogue management"
+   },
+   {
+    "code": "RLMT",
+    "name": "Stakeholder relationship management"
+   },
+   {
+    "code": "BUDF",
+    "name": "Budgeting and forecasting"
+   }
+  ]
  },
  {
   "id": "project-delivery-practice-management",
   "roleFamily": "Project Delivery",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "PRMG",
-   "PGMG",
-   "RLMT"
+   "METL",
+   "POMG",
+   "QUAS",
+   "PDSV",
+   "PRMG"
   ],
   "repoTools": [
    "Jira + Confluence",
@@ -1990,17 +3128,40 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Project standards and portfolio reporting."
+  "why": "Project standards and portfolio reporting.",
+  "sfia": [
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   },
+   {
+    "code": "POMG",
+    "name": "Portfolio management"
+   },
+   {
+    "code": "QUAS",
+    "name": "Quality assurance"
+   },
+   {
+    "code": "PDSV",
+    "name": "Professional development"
+   },
+   {
+    "code": "PRMG",
+    "name": "Project management"
+   }
+  ]
  },
  {
   "id": "it-service-designer",
   "roleFamily": "Service Management",
   "ppnPriority": "Low",
   "sfiaSkills": [
+   "DESN",
    "SLMO",
-   "ITOP",
-   "SEEN",
-   "USUP"
+   "SCMG",
+   "SEAC",
+   "CEXP"
   ],
   "repoTools": [
    "ServiceNow",
@@ -2027,17 +3188,39 @@
    "Datadog"
   ],
   "ppnExtras": [],
-  "why": "Designs service processes and models."
+  "why": "Designs service processes and models.",
+  "sfia": [
+   {
+    "code": "DESN",
+    "name": "Systems design"
+   },
+   {
+    "code": "SLMO",
+    "name": "Service level management"
+   },
+   {
+    "code": "SCMG",
+    "name": "Service catalogue management"
+   },
+   {
+    "code": "SEAC",
+    "name": "Service acceptance"
+   },
+   {
+    "code": "CEXP",
+    "name": "Customer experience"
+   }
+  ]
  },
  {
   "id": "service-desk",
   "roleFamily": "Service Management",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "SLMO",
-   "ITOP",
-   "SEEN",
-   "USUP"
+   "CSMG",
+   "USUP",
+   "KNOW",
+   "ITMG"
   ],
   "repoTools": [
    "Zendesk",
@@ -2062,17 +3245,36 @@
    "Datadog"
   ],
   "ppnExtras": [],
-  "why": "First-line support from tickets and knowledge."
+  "why": "First-line support from tickets and knowledge.",
+  "sfia": [
+   {
+    "code": "CSMG",
+    "name": "Customer service support"
+   },
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "KNOW",
+    "name": "Knowledge management"
+   },
+   {
+    "code": "ITMG",
+    "name": "Technology service management"
+   }
+  ]
  },
  {
   "id": "service-management-architecture",
   "roleFamily": "Service Management",
   "ppnPriority": "Low",
   "sfiaSkills": [
+   "ITMG",
+   "ARCH",
+   "METL",
    "SLMO",
-   "ITOP",
-   "SEEN",
-   "USUP"
+   "CFMG"
   ],
   "repoTools": [
    "ServiceNow",
@@ -2097,17 +3299,41 @@
    "Datadog"
   ],
   "ppnExtras": [],
-  "why": "Designs the service management toolset and processes."
+  "why": "Designs the service management toolset and processes.",
+  "sfia": [
+   {
+    "code": "ITMG",
+    "name": "Technology service management"
+   },
+   {
+    "code": "ARCH",
+    "name": "Solution architecture"
+   },
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   },
+   {
+    "code": "SLMO",
+    "name": "Service level management"
+   },
+   {
+    "code": "CFMG",
+    "name": "Configuration management"
+   }
+  ]
  },
  {
   "id": "service-operations",
   "roleFamily": "Service Management",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "SLMO",
    "ITOP",
-   "SEEN",
-   "USUP"
+   "USUP",
+   "PBMG",
+   "CHMG",
+   "SLMO",
+   "AVMT"
   ],
   "repoTools": [
    "ServiceNow",
@@ -2134,16 +3360,44 @@
   "ppnExtras": [
    "Vercel"
   ],
-  "why": "Runs live services day to day."
+  "why": "Runs live services day to day.",
+  "sfia": [
+   {
+    "code": "ITOP",
+    "name": "Infrastructure operations"
+   },
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "PBMG",
+    "name": "Problem management"
+   },
+   {
+    "code": "CHMG",
+    "name": "Change control"
+   },
+   {
+    "code": "SLMO",
+    "name": "Service level management"
+   },
+   {
+    "code": "AVMT",
+    "name": "Availability management"
+   }
+  ]
  },
  {
   "id": "software-engineering-practice-management",
   "roleFamily": "Software Engineering",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "PROG",
+   "METL",
+   "QUAS",
+   "PDSV",
    "SWDN",
-   "SINT"
+   "PROG"
   ],
   "repoTools": [
    "GitHub",
@@ -2172,7 +3426,29 @@
    "Git"
   ],
   "ppnExtras": [],
-  "why": "Engineering standards and code quality across teams."
+  "why": "Engineering standards and code quality across teams.",
+  "sfia": [
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   },
+   {
+    "code": "QUAS",
+    "name": "Quality assurance"
+   },
+   {
+    "code": "PDSV",
+    "name": "Professional development"
+   },
+   {
+    "code": "SWDN",
+    "name": "Software design"
+   },
+   {
+    "code": "PROG",
+    "name": "Programming/software development"
+   }
+  ]
  },
  {
   "id": "infrastructure-engineers",
@@ -2180,8 +3456,10 @@
   "ppnPriority": "Low",
   "sfiaSkills": [
    "ITOP",
-   "ITMG",
-   "CFMG"
+   "IFDN",
+   "CFMG",
+   "SYSP",
+   "NTDS"
   ],
   "repoTools": [
    "AWS",
@@ -2208,7 +3486,29 @@
    "Grafana"
   ],
   "ppnExtras": [],
-  "why": "Builds infrastructure as code."
+  "why": "Builds infrastructure as code.",
+  "sfia": [
+   {
+    "code": "ITOP",
+    "name": "Infrastructure operations"
+   },
+   {
+    "code": "IFDN",
+    "name": "Infrastructure design"
+   },
+   {
+    "code": "CFMG",
+    "name": "Configuration management"
+   },
+   {
+    "code": "SYSP",
+    "name": "System software administration"
+   },
+   {
+    "code": "NTDS",
+    "name": "Network design"
+   }
+  ]
  },
  {
   "id": "infrastructure-operations",
@@ -2216,7 +3516,10 @@
   "ppnPriority": "Low",
   "sfiaSkills": [
    "ITOP",
-   "ITMG",
+   "SYSP",
+   "USUP",
+   "CPMG",
+   "AVMT",
    "CFMG"
   ],
   "repoTools": [
@@ -2246,16 +3549,45 @@
    "Cloudflare"
   ],
   "ppnExtras": [],
-  "why": "Runs infrastructure: monitoring, incidents, changes."
+  "why": "Runs infrastructure: monitoring, incidents, changes.",
+  "sfia": [
+   {
+    "code": "ITOP",
+    "name": "Infrastructure operations"
+   },
+   {
+    "code": "SYSP",
+    "name": "System software administration"
+   },
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "CPMG",
+    "name": "Capacity management"
+   },
+   {
+    "code": "AVMT",
+    "name": "Availability management"
+   },
+   {
+    "code": "CFMG",
+    "name": "Configuration management"
+   }
+  ]
  },
  {
   "id": "infrastructure-platform-management",
   "roleFamily": "Technology Infrastructure Platform",
   "ppnPriority": "Low",
   "sfiaSkills": [
-   "ITOP",
    "ITMG",
-   "CFMG"
+   "ITOP",
+   "CPMG",
+   "AVMT",
+   "CFMG",
+   "COPL"
   ],
   "repoTools": [
    "AWS",
@@ -2284,15 +3616,44 @@
    "Grafana"
   ],
   "ppnExtras": [],
-  "why": "Manages the hosting platform and its changes."
+  "why": "Manages the hosting platform and its changes.",
+  "sfia": [
+   {
+    "code": "ITMG",
+    "name": "Technology service management"
+   },
+   {
+    "code": "ITOP",
+    "name": "Infrastructure operations"
+   },
+   {
+    "code": "CPMG",
+    "name": "Capacity management"
+   },
+   {
+    "code": "AVMT",
+    "name": "Availability management"
+   },
+   {
+    "code": "CFMG",
+    "name": "Configuration management"
+   },
+   {
+    "code": "COPL",
+    "name": "Continuity management"
+   }
+  ]
  },
  {
   "id": "testing-practice-management",
   "roleFamily": "Testing",
   "ppnPriority": "Low",
   "sfiaSkills": [
+   "QUMG",
+   "QUAS",
    "TEST",
-   "BPTS"
+   "NFTS",
+   "METL"
   ],
   "repoTools": [
    "Playwright",
@@ -2312,14 +3673,39 @@
    "Sentry"
   ],
   "ppnExtras": [],
-  "why": "Test standards and reporting."
+  "why": "Test standards and reporting.",
+  "sfia": [
+   {
+    "code": "QUMG",
+    "name": "Quality management"
+   },
+   {
+    "code": "QUAS",
+    "name": "Quality assurance"
+   },
+   {
+    "code": "TEST",
+    "name": "Functional testing"
+   },
+   {
+    "code": "NFTS",
+    "name": "Non-functional testing"
+   },
+   {
+    "code": "METL",
+    "name": "Methods and tools"
+   }
+  ]
  },
  {
   "id": "av-installation-engineer",
   "roleFamily": "Audio-Visual",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
-   "AVSY"
+   "HSIN",
+   "NTAS",
+   "CFMG",
+   "USUP"
   ],
   "repoTools": [
    "ServiceNow",
@@ -2337,14 +3723,36 @@
    "Google Drive"
   ],
   "ppnExtras": [],
-  "why": "Installs audio-visual equipment; work orders in ServiceNow, vendor manuals via Fetch."
+  "why": "Installs audio-visual equipment; work orders in ServiceNow, vendor manuals via Fetch.",
+  "sfia": [
+   {
+    "code": "HSIN",
+    "name": "Systems installation and removal"
+   },
+   {
+    "code": "NTAS",
+    "name": "Network support"
+   },
+   {
+    "code": "CFMG",
+    "name": "Configuration management"
+   },
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   }
+  ]
  },
  {
   "id": "av-support-engineer",
   "roleFamily": "Audio-Visual",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
-   "AVSY"
+   "USUP",
+   "HSIN",
+   "CSMG",
+   "ASMG",
+   "NTAS"
   ],
   "repoTools": [
    "ServiceNow",
@@ -2362,14 +3770,40 @@
    "Google Drive"
   ],
   "ppnExtras": [],
-  "why": "Supports audio-visual systems from tickets and manuals."
+  "why": "Supports audio-visual systems from tickets and manuals.",
+  "sfia": [
+   {
+    "code": "USUP",
+    "name": "Incident management"
+   },
+   {
+    "code": "HSIN",
+    "name": "Systems installation and removal"
+   },
+   {
+    "code": "CSMG",
+    "name": "Customer service support"
+   },
+   {
+    "code": "ASMG",
+    "name": "Asset management"
+   },
+   {
+    "code": "NTAS",
+    "name": "Network support"
+   }
+  ]
  },
  {
   "id": "av-systems-designer",
   "roleFamily": "Audio-Visual",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
-   "AVSY"
+   "DESN",
+   "HWDE",
+   "SINT",
+   "HSIN",
+   "TECH"
   ],
   "repoTools": [
    "ServiceNow",
@@ -2390,14 +3824,40 @@
    "ServiceNow"
   ],
   "ppnExtras": [],
-  "why": "Designs AV systems; needs a diagramming tool more than a ticket tool."
+  "why": "Designs AV systems; needs a diagramming tool more than a ticket tool.",
+  "sfia": [
+   {
+    "code": "DESN",
+    "name": "Systems design"
+   },
+   {
+    "code": "HWDE",
+    "name": "Hardware design"
+   },
+   {
+    "code": "SINT",
+    "name": "Systems integration and build"
+   },
+   {
+    "code": "HSIN",
+    "name": "Systems installation and removal"
+   },
+   {
+    "code": "TECH",
+    "name": "Specialist advice"
+   }
+  ]
  },
  {
   "id": "computational-science",
   "roleFamily": "Computational Science",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
-   "SCMO"
+   "SCMO",
+   "NUAN",
+   "HPCC",
+   "DATS",
+   "RSCH"
   ],
   "repoTools": [
    "Jupyter",
@@ -2419,16 +3879,40 @@
   ],
   "notRecommended": [],
   "ppnExtras": [],
-  "why": "Scientific computing: notebooks, models, compute and papers."
+  "why": "Scientific computing: notebooks, models, compute and papers.",
+  "sfia": [
+   {
+    "code": "SCMO",
+    "name": "Scientific modelling"
+   },
+   {
+    "code": "NUAN",
+    "name": "Numerical analysis"
+   },
+   {
+    "code": "HPCC",
+    "name": "High-performance computing"
+   },
+   {
+    "code": "DATS",
+    "name": "Data science"
+   },
+   {
+    "code": "RSCH",
+    "name": "Formal research"
+   }
+  ]
  },
  {
   "id": "bid-management",
   "roleFamily": "Digital Product Development, Sales & Marketing",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
-   "DIGM",
+   "BIDM",
    "SALE",
-   "BIDM"
+   "SSUP",
+   "INCA",
+   "BURM"
   ],
   "repoTools": [
    "Google Drive",
@@ -2450,16 +3934,39 @@
    "Google Analytics"
   ],
   "ppnExtras": [],
-  "why": "Tender packs, CRM opportunities and bid design."
+  "why": "Tender packs, CRM opportunities and bid design.",
+  "sfia": [
+   {
+    "code": "BIDM",
+    "name": "Bid/proposal management"
+   },
+   {
+    "code": "SALE",
+    "name": "Selling"
+   },
+   {
+    "code": "SSUP",
+    "name": "Sales support"
+   },
+   {
+    "code": "INCA",
+    "name": "Content design and authoring"
+   },
+   {
+    "code": "BURM",
+    "name": "Risk management"
+   }
+  ]
  },
  {
   "id": "technology-procurement",
   "roleFamily": "Finance & Procurement",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
-   "FMIT",
    "SORC",
-   "SUPP"
+   "SUPP",
+   "ITCM",
+   "FMIT"
   ],
   "repoTools": [
    "Stripe",
@@ -2484,15 +3991,35 @@
    "AWS"
   ],
   "ppnExtras": [],
-  "why": "Supplier evaluation and contracts. Stripe and AWS are not procurement tools."
+  "why": "Supplier evaluation and contracts. Stripe and AWS are not procurement tools.",
+  "sfia": [
+   {
+    "code": "SORC",
+    "name": "Sourcing"
+   },
+   {
+    "code": "SUPP",
+    "name": "Supplier management"
+   },
+   {
+    "code": "ITCM",
+    "name": "Contract management"
+   },
+   {
+    "code": "FMIT",
+    "name": "Financial management"
+   }
+  ]
  },
  {
   "id": "organisation-design",
   "roleFamily": "Human Resource & Workforce Management",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
-   "RESC",
+   "ORDI",
+   "JADN",
    "WFPL",
+   "CIPM",
    "OCDV"
   ],
   "repoTools": [
@@ -2518,16 +4045,40 @@
    "Slack"
   ],
   "ppnExtras": [],
-  "why": "Org structures and role design."
+  "why": "Org structures and role design.",
+  "sfia": [
+   {
+    "code": "ORDI",
+    "name": "Organisation design and implementation"
+   },
+   {
+    "code": "JADN",
+    "name": "Job analysis and design"
+   },
+   {
+    "code": "WFPL",
+    "name": "Workforce planning"
+   },
+   {
+    "code": "CIPM",
+    "name": "Organisational change management"
+   },
+   {
+    "code": "OCDV",
+    "name": "Organisational capability development"
+   }
+  ]
  },
  {
   "id": "workforce-planning",
   "roleFamily": "Human Resource & Workforce Management",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
-   "RESC",
    "WFPL",
-   "OCDV"
+   "RESC",
+   "JADN",
+   "OCDV",
+   "MEAS"
   ],
   "repoTools": [
    "Workday",
@@ -2550,7 +4101,29 @@
    "Slack"
   ],
   "ppnExtras": [],
-  "why": "Workforce models and skills supply."
+  "why": "Workforce models and skills supply.",
+  "sfia": [
+   {
+    "code": "WFPL",
+    "name": "Workforce planning"
+   },
+   {
+    "code": "RESC",
+    "name": "Resourcing"
+   },
+   {
+    "code": "JADN",
+    "name": "Job analysis and design"
+   },
+   {
+    "code": "OCDV",
+    "name": "Organisational capability development"
+   },
+   {
+    "code": "MEAS",
+    "name": "Measurement"
+   }
+  ]
  },
  {
   "id": "learning-development-l-d",
@@ -2558,7 +4131,9 @@
   "ppnPriority": "Not needed",
   "sfiaSkills": [
    "TMCR",
-   "ETDL"
+   "ETMG",
+   "ETDL",
+   "LEDA"
   ],
   "repoTools": [
    "LMS",
@@ -2583,15 +4158,35 @@
    "Google Drive"
   ],
   "ppnExtras": [],
-  "why": "Learning programmes and content. Out of scope while the learning loop is out."
+  "why": "Learning programmes and content. Out of scope while the learning loop is out.",
+  "sfia": [
+   {
+    "code": "TMCR",
+    "name": "Learning design and development"
+   },
+   {
+    "code": "ETMG",
+    "name": "Learning and development management"
+   },
+   {
+    "code": "ETDL",
+    "name": "Learning delivery"
+   },
+   {
+    "code": "LEDA",
+    "name": "Competency assessment"
+   }
+  ]
  },
  {
   "id": "teaching",
   "roleFamily": "Learning & Development",
   "ppnPriority": "Not needed",
   "sfiaSkills": [
+   "TEAC",
    "TMCR",
-   "ETDL"
+   "ETDL",
+   "LEDA"
   ],
   "repoTools": [
    "LMS",
@@ -2614,7 +4209,25 @@
    "SFIA (build)"
   ],
   "ppnExtras": [],
-  "why": "Course delivery."
+  "why": "Course delivery.",
+  "sfia": [
+   {
+    "code": "TEAC",
+    "name": "Teaching"
+   },
+   {
+    "code": "TMCR",
+    "name": "Learning design and development"
+   },
+   {
+    "code": "ETDL",
+    "name": "Learning delivery"
+   },
+   {
+    "code": "LEDA",
+    "name": "Competency assessment"
+   }
+  ]
  },
  {
   "id": "chief-data-officer",
@@ -2623,7 +4236,10 @@
   "sfiaSkills": [
    "ITSP",
    "GOVN",
-   "STPL"
+   "DATM",
+   "IRMG",
+   "PEDP",
+   "AIDE"
   ],
   "repoTools": [
    "Snowflake",
@@ -2656,7 +4272,33 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Data strategy, governance and reporting."
+  "why": "Data strategy, governance and reporting.",
+  "sfia": [
+   {
+    "code": "ITSP",
+    "name": "Strategic planning"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   },
+   {
+    "code": "DATM",
+    "name": "Data management"
+   },
+   {
+    "code": "IRMG",
+    "name": "Information management"
+   },
+   {
+    "code": "PEDP",
+    "name": "Information and data compliance"
+   },
+   {
+    "code": "AIDE",
+    "name": "Artificial intelligence (AI) and data ethics"
+   }
+  ]
  },
  {
   "id": "chief-information-officer",
@@ -2665,7 +4307,10 @@
   "sfiaSkills": [
    "ITSP",
    "GOVN",
-   "STPL"
+   "POMG",
+   "FMIT",
+   "BURM",
+   "SUPP"
   ],
   "repoTools": [
    "Microsoft 365",
@@ -2692,7 +4337,33 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "IT strategy, portfolio and risk reporting."
+  "why": "IT strategy, portfolio and risk reporting.",
+  "sfia": [
+   {
+    "code": "ITSP",
+    "name": "Strategic planning"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   },
+   {
+    "code": "POMG",
+    "name": "Portfolio management"
+   },
+   {
+    "code": "FMIT",
+    "name": "Financial management"
+   },
+   {
+    "code": "BURM",
+    "name": "Risk management"
+   },
+   {
+    "code": "SUPP",
+    "name": "Supplier management"
+   }
+  ]
  },
  {
   "id": "chief-information-security-officer",
@@ -2700,8 +4371,10 @@
   "ppnPriority": "Not needed",
   "sfiaSkills": [
    "ITSP",
+   "SCTY",
    "GOVN",
-   "STPL"
+   "BURM",
+   "INAS"
   ],
   "repoTools": [
    "Splunk",
@@ -2732,7 +4405,29 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Security posture and risk."
+  "why": "Security posture and risk.",
+  "sfia": [
+   {
+    "code": "ITSP",
+    "name": "Strategic planning"
+   },
+   {
+    "code": "SCTY",
+    "name": "Information security"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   },
+   {
+    "code": "BURM",
+    "name": "Risk management"
+   },
+   {
+    "code": "INAS",
+    "name": "Information assurance"
+   }
+  ]
  },
  {
   "id": "chief-technology-officer",
@@ -2740,8 +4435,11 @@
   "ppnPriority": "Not needed",
   "sfiaSkills": [
    "ITSP",
+   "STPL",
+   "EMRG",
    "GOVN",
-   "STPL"
+   "INOV",
+   "BUDF"
   ],
   "repoTools": [
    "Microsoft 365",
@@ -2766,6 +4464,32 @@
    "Notion"
   ],
   "ppnExtras": [],
-  "why": "Technology direction and platform health."
+  "why": "Technology direction and platform health.",
+  "sfia": [
+   {
+    "code": "ITSP",
+    "name": "Strategic planning"
+   },
+   {
+    "code": "STPL",
+    "name": "Enterprise and business architecture"
+   },
+   {
+    "code": "EMRG",
+    "name": "Emerging technology monitoring"
+   },
+   {
+    "code": "GOVN",
+    "name": "Governance"
+   },
+   {
+    "code": "INOV",
+    "name": "Innovation management"
+   },
+   {
+    "code": "BUDF",
+    "name": "Budgeting and forecasting"
+   }
+  ]
  }
 ]

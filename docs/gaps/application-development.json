@@ -1,0 +1,49 @@
+{
+ "agent": "application-development",
+ "sfiaSkills": [
+  {
+   "code": "PROG",
+   "name": "Programming/software development"
+  },
+  {
+   "code": "SWDN",
+   "name": "Software design"
+  },
+  {
+   "code": "TEST",
+   "name": "Functional testing"
+  },
+  {
+   "code": "SINT",
+   "name": "Systems integration and build"
+  },
+  {
+   "code": "ASUP",
+   "name": "Application support"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Strong coverage of code, design, API, tests and quality; release/deployment notes and unit test evidence are the main gaps.",
+ "missing": [
+  {
+   "name": "Unit and integration test suite",
+   "type": "Test",
+   "system": "GitHub",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "TEST",
+   "why": "Developers are expected to ship automated unit/integration tests with features, not only browser E2E tests."
+  },
+  {
+   "name": "Release notes",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "SINT",
+   "why": "Each build/release normally carries notes describing changes, fixes and known issues for testers and support."
+  }
+ ]
+}

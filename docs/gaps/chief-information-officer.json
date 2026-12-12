@@ -1,0 +1,53 @@
+{
+ "agent": "chief-information-officer",
+ "sfiaSkills": [
+  {
+   "code": "ITSP",
+   "name": "Strategic planning"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  },
+  {
+   "code": "POMG",
+   "name": "Portfolio management"
+  },
+  {
+   "code": "FMIT",
+   "name": "Financial management"
+  },
+  {
+   "code": "BURM",
+   "name": "Risk management"
+  },
+  {
+   "code": "SUPP",
+   "name": "Supplier management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Strategy, portfolio, cost and risk are covered; IT budget and supplier/vendor strategy are missing.",
+ "missing": [
+  {
+   "name": "IT budget and investment plan",
+   "type": "Dataset",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "FMIT",
+   "why": "CIOs own the annual IT opex/capex budget and investment cases beyond cloud spend."
+  },
+  {
+   "name": "Strategic supplier and sourcing review",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "SUPP",
+   "why": "Managing key vendor contracts and sourcing strategy is a core CIO accountability."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "agent": "bid-management",
+ "sfiaSkills": [
+  {
+   "code": "BIDM",
+   "name": "Bid/proposal management"
+  },
+  {
+   "code": "SALE",
+   "name": "Selling"
+  },
+  {
+   "code": "SSUP",
+   "name": "Sales support"
+  },
+  {
+   "code": "INCA",
+   "name": "Content design and authoring"
+  },
+  {
+   "code": "BURM",
+   "name": "Risk management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Covers the response, library and graphics; lacks the bid/no-bid decision, bid plan and compliance matrix central to bid management.",
+ "missing": [
+  {
+   "name": "Bid/no-bid qualification assessment",
+   "type": "Doc",
+   "system": "Salesforce",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "BIDM",
+   "why": "Formal go/no-go decision is the first gated deliverable of any bid."
+  },
+  {
+   "name": "Bid plan and compliance matrix",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "BIDM",
+   "why": "Tracks every tender requirement to a response owner, schedule and evidence."
+  },
+  {
+   "name": "Pricing and commercial model",
+   "type": "Dataset",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "SALE",
+   "why": "Bids need an approved commercial model with risk and margin assumptions."
+  }
+ ]
+}

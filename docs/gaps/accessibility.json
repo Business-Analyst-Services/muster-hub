@@ -1,0 +1,49 @@
+{
+ "agent": "accessibility",
+ "sfiaSkills": [
+  {
+   "code": "ACIN",
+   "name": "Accessibility and inclusion"
+  },
+  {
+   "code": "USEV",
+   "name": "User experience evaluation"
+  },
+  {
+   "code": "HCEV",
+   "name": "User experience design"
+  },
+  {
+   "code": "TEST",
+   "name": "Functional testing"
+  },
+  {
+   "code": "INCA",
+   "name": "Content design and authoring"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Strong on audit, defects and statement; lacks manual assistive-technology testing and conformance reporting that procurement and compliance teams expect.",
+ "missing": [
+  {
+   "name": "Manual assistive-technology test report",
+   "type": "Test",
+   "system": "Playwright",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "USEV",
+   "why": "Automated scans catch roughly a third of WCAG failures; screen-reader and keyboard testing is core to the role."
+  },
+  {
+   "name": "Accessibility Conformance Report (VPAT/EN 301 549)",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "ACIN",
+   "why": "Buyers and government procurement routinely require a VPAT-based conformance report."
+  }
+ ]
+}

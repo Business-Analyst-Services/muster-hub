@@ -60,6 +60,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "application-development/unit-and-integration-test-suite",
+  "agent": "application-development",
+  "name": "Unit and integration test suite",
+  "type": "Test",
+  "system": "GitHub",
+  "fallback": "None \u2014 needs client repo",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "data-architecture/conceptual-logical-data-model",
   "agent": "data-architecture",
   "name": "Conceptual / logical data model",
@@ -110,6 +120,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "data-architecture/target-state-data-architecture-and-roadmap",
+  "agent": "data-architecture",
+  "name": "Target-state data architecture and roadmap",
+  "type": "Diagram",
+  "system": "Lucid",
+  "fallback": "Muster Diagrams (Mermaid/BPMN/C4 \u2192 SVG/.drawio)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "solution-architecture/solution-architecture-document",
   "agent": "solution-architecture",
   "name": "Solution architecture document",
@@ -158,6 +178,16 @@
   "fallback": "Muster Docs (CSV import to tracker)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "solution-architecture/integration-and-interface-specification",
+  "agent": "solution-architecture",
+  "name": "Integration and interface specification",
+  "type": "Design",
+  "system": "Jira + Confluence",
+  "fallback": "None \u2014 needs client design tool",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "business-analysis/user-stories-with-acceptance-criteria",
@@ -240,6 +270,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "business-analysis/business-case-options-analysis",
+  "agent": "business-analysis",
+  "name": "Business case / options analysis",
+  "type": "Doc",
+  "system": "Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "devops-automation-engineer/ci-cd-pipeline-definition",
   "agent": "devops-automation-engineer",
   "name": "CI/CD pipeline definition",
@@ -290,6 +330,16 @@
   "buildDays": 1
  },
  {
+  "id": "devops-automation-engineer/deployment-runbook-and-rollback-procedure",
+  "agent": "devops-automation-engineer",
+  "name": "Deployment runbook and rollback procedure",
+  "type": "Doc",
+  "system": "GitHub",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
   "id": "user-experience/wireframes-and-prototypes",
   "agent": "user-experience",
   "name": "Wireframes and prototypes",
@@ -328,6 +378,16 @@
   "fallback": "Muster Docs (chart page)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "user-experience/user-research-synthesis-and-personas",
+  "agent": "user-experience",
+  "name": "User research synthesis and personas",
+  "type": "Doc",
+  "system": "Miro",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "security-risk-management-audit-and-compliance/risk-register-entries",
@@ -380,6 +440,26 @@
   "buildDays": 0.5
  },
  {
+  "id": "security-risk-management-audit-and-compliance/statement-of-applicability-controls-register",
+  "agent": "security-risk-management-audit-and-compliance",
+  "name": "Statement of Applicability / controls register",
+  "type": "Record",
+  "system": "Vanta",
+  "fallback": "Muster Register",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "security-risk-management-audit-and-compliance/internal-audit-plan-and-audit-report",
+  "agent": "security-risk-management-audit-and-compliance",
+  "name": "Internal audit plan and audit report",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "product-management/product-roadmap",
   "agent": "product-management",
   "name": "Product roadmap",
@@ -430,6 +510,26 @@
   "buildDays": 0.5
  },
  {
+  "id": "product-management/product-vision-and-strategy",
+  "agent": "product-management",
+  "name": "Product vision and strategy",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "product-management/prioritised-product-backlog",
+  "agent": "product-management",
+  "name": "Prioritised product backlog",
+  "type": "Backlog",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (CSV import to tracker)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "project-delivery/project-plan-and-schedule",
   "agent": "project-delivery",
   "name": "Project plan and schedule",
@@ -476,6 +576,26 @@
   "type": "Design",
   "system": "Miro",
   "fallback": "None \u2014 needs client design tool",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "project-delivery/project-initiation-document-charter",
+  "agent": "project-delivery",
+  "name": "Project initiation document / charter",
+  "type": "Doc",
+  "system": "Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "project-delivery/budget-and-cost-tracker",
+  "agent": "project-delivery",
+  "name": "Budget and cost tracker",
+  "type": "Dataset",
+  "system": "Microsoft 365",
+  "fallback": "Muster Catalogue Lite",
   "size": "S",
   "buildDays": 0.5
  },
@@ -590,6 +710,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "agile-product-management/product-vision-and-roadmap",
+  "agent": "agile-product-management",
+  "name": "Product vision and roadmap",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "delivery-management/delivery-plan",
   "agent": "delivery-management",
   "name": "Delivery plan",
@@ -626,6 +756,16 @@
   "type": "Doc",
   "system": "Slack / Microsoft 365",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "delivery-management/risks-issues-and-dependencies-log",
+  "agent": "delivery-management",
+  "name": "Risks, issues and dependencies log",
+  "type": "Record",
+  "system": "Jira",
+  "fallback": "Muster Register",
   "size": "S",
   "buildDays": 0.5
  },
@@ -678,6 +818,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "M",
   "buildDays": 1
+ },
+ {
+  "id": "technical-architecture/architecture-decision-records",
+  "agent": "technical-architecture",
+  "name": "Architecture decision records",
+  "type": "Record",
+  "system": "GitHub",
+  "fallback": "Muster Register",
+  "size": "S",
+  "buildDays": 0.5
  },
  {
   "id": "change-management/change-impact-assessment",
@@ -736,6 +886,26 @@
   "type": "Backlog",
   "system": "Jira",
   "fallback": "Muster Docs (CSV import to tracker)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "change-management/change-management-strategy-and-plan",
+  "agent": "change-management",
+  "name": "Change management strategy and plan",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "change-management/stakeholder-analysis-and-engagement-map",
+  "agent": "change-management",
+  "name": "Stakeholder analysis and engagement map",
+  "type": "Diagram",
+  "system": "Miro",
+  "fallback": "Muster Diagrams (Mermaid/BPMN/C4 \u2192 SVG/.drawio)",
   "size": "S",
   "buildDays": 0.5
  },
@@ -840,6 +1010,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "data-governance/data-classification-and-sensitivity-register",
+  "agent": "data-governance",
+  "name": "Data classification and sensitivity register",
+  "type": "Record",
+  "system": "Atlan",
+  "fallback": "Muster Register",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "platform-engineer/platform-infrastructure-as-code",
   "agent": "platform-engineer",
   "name": "Platform infrastructure-as-code",
@@ -890,6 +1070,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "platform-engineer/ci-cd-pipeline-templates",
+  "agent": "platform-engineer",
+  "name": "CI/CD pipeline templates",
+  "type": "Code",
+  "system": "GitHub Actions",
+  "fallback": "None \u2014 needs client repo",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "site-reliability-engineer-sre/slo-definitions-and-error-budgets",
   "agent": "site-reliability-engineer-sre",
   "name": "SLO definitions and error budgets",
@@ -936,6 +1126,16 @@
   "type": "Code",
   "system": "GitHub",
   "fallback": "None \u2014 needs client repo",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "site-reliability-engineer-sre/runbooks-and-automated-remediation",
+  "agent": "site-reliability-engineer-sre",
+  "name": "Runbooks and automated remediation",
+  "type": "Doc",
+  "system": "GitHub",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "M",
   "buildDays": 1
  },
@@ -990,6 +1190,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "digital-marketing/seo-and-paid-search-plan",
+  "agent": "digital-marketing",
+  "name": "SEO and paid search plan",
+  "type": "Doc",
+  "system": "Google Ads / Google Search Console",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "accessibility/automated-wcag-audit-report",
   "agent": "accessibility",
   "name": "Automated WCAG audit report",
@@ -1028,6 +1238,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "accessibility/manual-assistive-technology-test-report",
+  "agent": "accessibility",
+  "name": "Manual assistive-technology test report",
+  "type": "Test",
+  "system": "Playwright",
+  "fallback": "None \u2014 needs client repo",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "interaction-design/interaction-flows",
@@ -1070,6 +1290,16 @@
   "buildDays": 1
  },
  {
+  "id": "interaction-design/interaction-specification-and-developer-handoff",
+  "agent": "interaction-design",
+  "name": "Interaction specification and developer handoff",
+  "type": "Doc",
+  "system": "Figma",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "technical-writing/release-notes",
   "agent": "technical-writing",
   "name": "Release notes",
@@ -1108,6 +1338,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "technical-writing/procedures-and-runbooks-knowledge-base-articles",
+  "agent": "technical-writing",
+  "name": "Procedures and runbooks / knowledge base articles",
+  "type": "Doc",
+  "system": "Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "user-research/research-plan",
@@ -1155,6 +1395,16 @@
   "name": "Research-led design notes",
   "type": "Doc",
   "system": "Figma",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "user-research/usability-test-report",
+  "agent": "user-research",
+  "name": "Usability test report",
+  "type": "Doc",
+  "system": "Jira + Confluence",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
@@ -1210,6 +1460,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "penetration-testing/rules-of-engagement-and-testing-authorisation",
+  "agent": "penetration-testing",
+  "name": "Rules of engagement and testing authorisation",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
   "id": "security-architecture/threat-model",
   "agent": "security-architecture",
   "name": "Threat model",
@@ -1255,6 +1515,16 @@
   "name": "Cloud security configuration review",
   "type": "Doc",
   "system": "AWS",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "security-architecture/security-controls-mapping-and-patterns",
+  "agent": "security-architecture",
+  "name": "Security controls mapping and patterns",
+  "type": "Doc",
+  "system": "Jira + Confluence",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "M",
   "buildDays": 1
@@ -1306,6 +1576,16 @@
   "type": "Dashboard",
   "system": "Datadog",
   "fallback": "Muster Docs (chart page)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "service-introduction/draft-sla-service-level-targets",
+  "agent": "service-introduction",
+  "name": "Draft SLA / service level targets",
+  "type": "Doc",
+  "system": "ServiceNow",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
  },
@@ -1410,6 +1690,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "agile-change-agents/agile-maturity-assessment-and-coaching-plan",
+  "agent": "agile-change-agents",
+  "name": "Agile maturity assessment and coaching plan",
+  "type": "Doc",
+  "system": "Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "application-platform-management/release-plan",
   "agent": "application-platform-management",
   "name": "Release plan",
@@ -1458,6 +1748,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "application-platform-management/problem-records-and-known-error-log",
+  "agent": "application-platform-management",
+  "name": "Problem records and known error log",
+  "type": "Record",
+  "system": "ServiceNow",
+  "fallback": "Muster Register",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "application-support/incident-diagnosis-notes",
@@ -1510,6 +1810,26 @@
   "buildDays": 0.5
  },
  {
+  "id": "application-support/problem-record-and-root-cause-analysis",
+  "agent": "application-support",
+  "name": "Problem record and root-cause analysis",
+  "type": "Record",
+  "system": "ServiceNow",
+  "fallback": "Muster Register",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "application-support/application-support-runbook",
+  "agent": "application-support",
+  "name": "Application support runbook",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "architecture-practice-management/architecture-standards-and-principles",
   "agent": "architecture-practice-management",
   "name": "Architecture standards and principles",
@@ -1546,6 +1866,16 @@
   "type": "Design",
   "system": "Miro",
   "fallback": "None \u2014 needs client design tool",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "architecture-practice-management/architecture-decision-and-dispensation-register",
+  "agent": "architecture-practice-management",
+  "name": "Architecture decision and dispensation register",
+  "type": "Record",
+  "system": "Confluence",
+  "fallback": "Muster Register",
   "size": "S",
   "buildDays": 0.5
  },
@@ -1600,6 +1930,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "enterprise-architecture/architecture-principles-and-decision-register",
+  "agent": "enterprise-architecture",
+  "name": "Architecture principles and decision register",
+  "type": "Record",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Register",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
   "id": "network-architecture/network-design-document",
   "agent": "network-architecture",
   "name": "Network design document",
@@ -1646,6 +1986,16 @@
   "type": "Doc",
   "system": "AWS / Azure",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "network-architecture/network-security-and-segmentation-design",
+  "agent": "network-architecture",
+  "name": "Network security and segmentation design",
+  "type": "Design",
+  "system": "Lucid",
+  "fallback": "None \u2014 needs client design tool",
   "size": "M",
   "buildDays": 1
  },
@@ -1740,6 +2090,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "data-engineering/data-quality-tests",
+  "agent": "data-engineering",
+  "name": "Data quality tests",
+  "type": "Test",
+  "system": "dbt",
+  "fallback": "None \u2014 needs client repo",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
   "id": "data-operations/data-platform-health-dashboard",
   "agent": "data-operations",
   "name": "Data platform health dashboard",
@@ -1788,6 +2148,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "data-operations/data-quality-rules-and-test-suite",
+  "agent": "data-operations",
+  "name": "Data quality rules and test suite",
+  "type": "Test",
+  "system": "dbt / Great Expectations",
+  "fallback": "None \u2014 needs client repo",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "data-science/analysis-notebook",
@@ -1840,6 +2210,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "data-science/model-evaluation-and-experiment-report",
+  "agent": "data-science",
+  "name": "Model evaluation and experiment report",
+  "type": "Test",
+  "system": "Jupyter",
+  "fallback": "None \u2014 needs client repo",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "machine-learning-engineering/model-training-pipeline",
   "agent": "machine-learning-engineering",
   "name": "Model training pipeline",
@@ -1890,6 +2270,16 @@
   "buildDays": 1
  },
  {
+  "id": "machine-learning-engineering/model-evaluation-report",
+  "agent": "machine-learning-engineering",
+  "name": "Model evaluation report",
+  "type": "Doc",
+  "system": "MLflow / Jupyter",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "performance-analysis/performance-dashboard",
   "agent": "performance-analysis",
   "name": "Performance dashboard",
@@ -1928,6 +2318,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "performance-analysis/performance-measurement-framework-and-baseline",
+  "agent": "performance-analysis",
+  "name": "Performance measurement framework and baseline",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "devops-practice-management/devops-standards",
@@ -1970,6 +2370,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "devops-practice-management/devops-maturity-assessment-and-practice-roadmap",
+  "agent": "devops-practice-management",
+  "name": "DevOps maturity assessment and practice roadmap",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "sales-and-sales-support/opportunity-and-pipeline-updates",
   "agent": "sales-and-sales-support",
   "name": "Opportunity and pipeline updates",
@@ -2006,6 +2416,16 @@
   "type": "Doc",
   "system": "Slack",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "sales-and-sales-support/sales-forecast",
+  "agent": "sales-and-sales-support",
+  "name": "Sales forecast",
+  "type": "Dashboard",
+  "system": "Salesforce",
+  "fallback": "Muster Docs (chart page)",
   "size": "S",
   "buildDays": 0.5
  },
@@ -2080,6 +2500,16 @@
   "buildDays": 1
  },
  {
+  "id": "graphic-design-and-visual-communication/brand-and-visual-style-guidelines",
+  "agent": "graphic-design-and-visual-communication",
+  "name": "Brand and visual style guidelines",
+  "type": "Doc",
+  "system": "Figma",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "service-experience-design/service-blueprint",
   "agent": "service-experience-design",
   "name": "Service blueprint",
@@ -2118,6 +2548,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "service-experience-design/user-research-plan-and-synthesis",
+  "agent": "service-experience-design",
+  "name": "User research plan and synthesis",
+  "type": "Doc",
+  "system": "Miro",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "technology-finance/technology-budget-and-forecast",
@@ -2200,6 +2640,26 @@
   "buildDays": 0.5
  },
  {
+  "id": "resource-management/demand-and-capacity-forecast",
+  "agent": "resource-management",
+  "name": "Demand and capacity forecast",
+  "type": "Dataset",
+  "system": "Microsoft 365",
+  "fallback": "Muster Catalogue Lite",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "resource-management/utilisation-and-bench-report",
+  "agent": "resource-management",
+  "name": "Utilisation and bench report",
+  "type": "Dashboard",
+  "system": "Workday",
+  "fallback": "Muster Docs (chart page)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
   "id": "incident-management/major-incident-record",
   "agent": "incident-management",
   "name": "Major incident record",
@@ -2250,6 +2710,16 @@
   "buildDays": 1
  },
  {
+  "id": "incident-management/problem-record-and-known-error",
+  "agent": "incident-management",
+  "name": "Problem record and known error",
+  "type": "Record",
+  "system": "ServiceNow",
+  "fallback": "Muster Register",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
   "id": "security-leadership-strategy-and-management/security-strategy",
   "agent": "security-leadership-strategy-and-management",
   "name": "Security strategy",
@@ -2286,6 +2756,16 @@
   "type": "Doc",
   "system": "Microsoft 365",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "security-leadership-strategy-and-management/cyber-risk-register-and-treatment-plan",
+  "agent": "security-leadership-strategy-and-management",
+  "name": "Cyber risk register and treatment plan",
+  "type": "Record",
+  "system": "Vanta",
+  "fallback": "Muster Register",
   "size": "M",
   "buildDays": 1
  },
@@ -2340,6 +2820,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "security-operations/detection-rules-and-use-cases",
+  "agent": "security-operations",
+  "name": "Detection rules and use cases",
+  "type": "Code",
+  "system": "Splunk",
+  "fallback": "None \u2014 needs client repo",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "vulnerability-analysis/vulnerability-triage-report",
   "agent": "vulnerability-analysis",
   "name": "Vulnerability triage report",
@@ -2376,6 +2866,16 @@
   "type": "Backlog",
   "system": "GitHub",
   "fallback": "Muster Docs (CSV import to tracker)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "vulnerability-analysis/vulnerability-management-metrics-and-sla-report",
+  "agent": "vulnerability-analysis",
+  "name": "Vulnerability management metrics and SLA report",
+  "type": "Dashboard",
+  "system": "GitHub",
+  "fallback": "Muster Docs (chart page)",
   "size": "S",
   "buildDays": 0.5
  },
@@ -2430,6 +2930,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "service-ownership/service-level-agreement-and-catalogue-entry",
+  "agent": "service-ownership",
+  "name": "Service level agreement and catalogue entry",
+  "type": "Doc",
+  "system": "ServiceNow",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "project-delivery-practice-management/project-delivery-standards-and-templates",
   "agent": "project-delivery-practice-management",
   "name": "Project delivery standards and templates",
@@ -2456,6 +2966,16 @@
   "type": "Doc",
   "system": "Microsoft 365",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "project-delivery-practice-management/project-assurance-health-check",
+  "agent": "project-delivery-practice-management",
+  "name": "Project assurance health check",
+  "type": "Record",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Register",
   "size": "S",
   "buildDays": 0.5
  },
@@ -2496,6 +3016,16 @@
   "type": "Design",
   "system": "Miro",
   "fallback": "None \u2014 needs client design tool",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "it-service-designer/service-level-targets-and-sla-ola-draft",
+  "agent": "it-service-designer",
+  "name": "Service level targets and SLA/OLA draft",
+  "type": "Doc",
+  "system": "ServiceNow",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
  },
@@ -2580,6 +3110,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "service-management-architecture/cmdb-and-service-data-model",
+  "agent": "service-management-architecture",
+  "name": "CMDB and service data model",
+  "type": "Diagram",
+  "system": "ServiceNow",
+  "fallback": "Muster Diagrams (Mermaid/BPMN/C4 \u2192 SVG/.drawio)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "service-operations/operational-health-dashboard",
   "agent": "service-operations",
   "name": "Operational health dashboard",
@@ -2626,6 +3166,26 @@
   "type": "Doc",
   "system": "Confluence",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "service-operations/problem-record-and-post-incident-review",
+  "agent": "service-operations",
+  "name": "Problem record and post-incident review",
+  "type": "Record",
+  "system": "ServiceNow",
+  "fallback": "Muster Register",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "service-operations/service-level-performance-report",
+  "agent": "service-operations",
+  "name": "Service level performance report",
+  "type": "Dashboard",
+  "system": "ServiceNow",
+  "fallback": "Muster Docs (chart page)",
   "size": "S",
   "buildDays": 0.5
  },
@@ -2720,6 +3280,26 @@
   "buildDays": 1
  },
  {
+  "id": "infrastructure-engineers/infrastructure-design-document",
+  "agent": "infrastructure-engineers",
+  "name": "Infrastructure design document",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "infrastructure-engineers/operational-runbooks",
+  "agent": "infrastructure-engineers",
+  "name": "Operational runbooks",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "infrastructure-operations/infrastructure-health-dashboard",
   "agent": "infrastructure-operations",
   "name": "Infrastructure health dashboard",
@@ -2758,6 +3338,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "M",
   "buildDays": 1
+ },
+ {
+  "id": "infrastructure-operations/patch-and-maintenance-schedule",
+  "agent": "infrastructure-operations",
+  "name": "Patch and maintenance schedule",
+  "type": "Record",
+  "system": "ServiceNow",
+  "fallback": "Muster Register",
+  "size": "S",
+  "buildDays": 0.5
  },
  {
   "id": "infrastructure-platform-management/platform-roadmap",
@@ -2810,6 +3400,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "infrastructure-platform-management/disaster-recovery-and-continuity-plan",
+  "agent": "infrastructure-platform-management",
+  "name": "Disaster recovery and continuity plan",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "testing-practice-management/test-standards-and-templates",
   "agent": "testing-practice-management",
   "name": "Test standards and templates",
@@ -2836,6 +3436,26 @@
   "type": "Code",
   "system": "GitHub + Playwright",
   "fallback": "None \u2014 needs client repo",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "testing-practice-management/test-strategy",
+  "agent": "testing-practice-management",
+  "name": "Test strategy",
+  "type": "Doc",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "testing-practice-management/quality-metrics-dashboard",
+  "agent": "testing-practice-management",
+  "name": "Quality metrics dashboard",
+  "type": "Dashboard",
+  "system": "Jira + Confluence",
+  "fallback": "Muster Docs (chart page)",
   "size": "M",
   "buildDays": 1
  },
@@ -2870,6 +3490,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "av-installation-engineer/as-built-documentation-and-handover-pack",
+  "agent": "av-installation-engineer",
+  "name": "As-built documentation and handover pack",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "av-support-engineer/support-ticket-resolution-notes",
   "agent": "av-support-engineer",
   "name": "Support ticket resolution notes",
@@ -2896,6 +3526,26 @@
   "type": "Doc",
   "system": "Fetch",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "av-support-engineer/av-asset-and-room-inventory-register",
+  "agent": "av-support-engineer",
+  "name": "AV asset and room inventory register",
+  "type": "Record",
+  "system": "ServiceNow",
+  "fallback": "Muster Register",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "av-support-engineer/preventive-maintenance-and-room-check-log",
+  "agent": "av-support-engineer",
+  "name": "Preventive maintenance and room check log",
+  "type": "Record",
+  "system": "ServiceNow",
+  "fallback": "Muster Register",
   "size": "S",
   "buildDays": 0.5
  },
@@ -2938,6 +3588,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "av-systems-designer/av-signal-flow-and-cable-schedule",
+  "agent": "av-systems-designer",
+  "name": "AV signal flow and cable schedule",
+  "type": "Diagram",
+  "system": "AutoCAD / Visio",
+  "fallback": "Muster Diagrams (Mermaid/BPMN/C4 \u2192 SVG/.drawio)",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "computational-science/scientific-computing-notebook",
@@ -2990,6 +3650,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "computational-science/model-verification-and-validation-report",
+  "agent": "computational-science",
+  "name": "Model verification and validation report",
+  "type": "Doc",
+  "system": "Jupyter",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "bid-management/bid-response-document",
   "agent": "bid-management",
   "name": "Bid response document",
@@ -3028,6 +3698,26 @@
   "fallback": "None \u2014 needs client design tool",
   "size": "S",
   "buildDays": 0.5
+ },
+ {
+  "id": "bid-management/bid-no-bid-qualification-assessment",
+  "agent": "bid-management",
+  "name": "Bid/no-bid qualification assessment",
+  "type": "Doc",
+  "system": "Salesforce",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "S",
+  "buildDays": 0.5
+ },
+ {
+  "id": "bid-management/bid-plan-and-compliance-matrix",
+  "agent": "bid-management",
+  "name": "Bid plan and compliance matrix",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
  },
  {
   "id": "technology-procurement/supplier-evaluation-matrix",
@@ -3080,6 +3770,26 @@
   "buildDays": 1
  },
  {
+  "id": "technology-procurement/rfx-approach-to-market-documents",
+  "agent": "technology-procurement",
+  "name": "RFx / approach-to-market documents",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "technology-procurement/evaluation-and-recommendation-report",
+  "agent": "technology-procurement",
+  "name": "Evaluation and recommendation report",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "organisation-design/organisation-structure-chart",
   "agent": "organisation-design",
   "name": "Organisation structure chart",
@@ -3123,6 +3833,26 @@
   "id": "organisation-design/org-design-paper",
   "agent": "organisation-design",
   "name": "Org design paper",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "organisation-design/target-operating-model",
+  "agent": "organisation-design",
+  "name": "Target operating model",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "L",
+  "buildDays": 2
+ },
+ {
+  "id": "organisation-design/transition-and-implementation-plan-people-impact-role-mapping",
+  "agent": "organisation-design",
+  "name": "Transition and implementation plan (people impact / role mapping)",
   "type": "Doc",
   "system": "Microsoft 365",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
@@ -3220,6 +3950,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "learning-development-l-d/learning-evaluation-report-kirkpatrick",
+  "agent": "learning-development-l-d",
+  "name": "Learning evaluation report (Kirkpatrick)",
+  "type": "Dashboard",
+  "system": "LMS",
+  "fallback": "Muster Docs (chart page)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "teaching/lesson-plans",
   "agent": "teaching",
   "name": "Lesson plans",
@@ -3260,6 +4000,16 @@
   "buildDays": 0.5
  },
  {
+  "id": "teaching/assessment-tasks-and-marking-rubrics",
+  "agent": "teaching",
+  "name": "Assessment tasks and marking rubrics",
+  "type": "Doc",
+  "system": "LMS (Canvas / Moodle)",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "chief-data-officer/data-strategy",
   "agent": "chief-data-officer",
   "name": "Data strategy",
@@ -3298,6 +4048,16 @@
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "M",
   "buildDays": 1
+ },
+ {
+  "id": "chief-data-officer/data-governance-policy-and-standards-framework",
+  "agent": "chief-data-officer",
+  "name": "Data governance policy and standards framework",
+  "type": "Doc",
+  "system": "Confluence",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "L",
+  "buildDays": 2
  },
  {
   "id": "chief-information-officer/it-strategy",
@@ -3346,6 +4106,16 @@
   "type": "Doc",
   "system": "Microsoft 365",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "chief-information-officer/it-budget-and-investment-plan",
+  "agent": "chief-information-officer",
+  "name": "IT budget and investment plan",
+  "type": "Dataset",
+  "system": "Microsoft 365",
+  "fallback": "Muster Catalogue Lite",
   "size": "M",
   "buildDays": 1
  },
@@ -3400,6 +4170,26 @@
   "buildDays": 1
  },
  {
+  "id": "chief-information-security-officer/information-security-strategy-and-roadmap",
+  "agent": "chief-information-security-officer",
+  "name": "Information security strategy and roadmap",
+  "type": "Doc",
+  "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "L",
+  "buildDays": 2
+ },
+ {
+  "id": "chief-information-security-officer/enterprise-cyber-risk-register-and-risk-appetite-statement",
+  "agent": "chief-information-security-officer",
+  "name": "Enterprise cyber risk register and risk appetite statement",
+  "type": "Record",
+  "system": "Vanta",
+  "fallback": "Muster Register",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
   "id": "chief-technology-officer/technology-strategy",
   "agent": "chief-technology-officer",
   "name": "Technology strategy",
@@ -3445,6 +4235,16 @@
   "name": "Board technology paper",
   "type": "Doc",
   "system": "Microsoft 365",
+  "fallback": "Muster Docs (publish to Confluence/SharePoint)",
+  "size": "M",
+  "buildDays": 1
+ },
+ {
+  "id": "chief-technology-officer/technology-roadmap",
+  "agent": "chief-technology-officer",
+  "name": "Technology roadmap",
+  "type": "Doc",
+  "system": "Jira + Confluence",
   "fallback": "Muster Docs (publish to Confluence/SharePoint)",
   "size": "M",
   "buildDays": 1

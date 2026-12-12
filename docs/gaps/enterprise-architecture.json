@@ -1,0 +1,53 @@
+{
+ "agent": "enterprise-architecture",
+ "sfiaSkills": [
+  {
+   "code": "STPL",
+   "name": "Enterprise and business architecture"
+  },
+  {
+   "code": "ARCH",
+   "name": "Solution architecture"
+  },
+  {
+   "code": "ITSP",
+   "name": "Strategic planning"
+  },
+  {
+   "code": "GOVN",
+   "name": "Governance"
+  },
+  {
+   "code": "EMRG",
+   "name": "Emerging technology monitoring"
+  },
+  {
+   "code": "DTAN",
+   "name": "Data modelling and design"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Strong core EA artefacts; missing architecture governance decisions and principles.",
+ "missing": [
+  {
+   "name": "Architecture principles and decision register",
+   "type": "Record",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "GOVN",
+   "why": "EA runs architecture review boards and records decisions against agreed principles."
+  },
+  {
+   "name": "Current-state (baseline) architecture",
+   "type": "Diagram",
+   "system": "Lucid",
+   "size": "M",
+   "priority": "Should",
+   "sfia": "STPL",
+   "why": "Gap analysis needs a baseline view to compare with the target state."
+  }
+ ]
+}

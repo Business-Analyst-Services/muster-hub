@@ -1,0 +1,54 @@
+{
+ "agent": "change-management",
+ "sfiaSkills": [
+  {
+   "code": "CIPM",
+   "name": "Organisational change management"
+  },
+  {
+   "code": "OCEN",
+   "name": "Organisational change enablement"
+  },
+  {
+   "code": "RLMT",
+   "name": "Stakeholder relationship management"
+  },
+  {
+   "code": "BENM",
+   "name": "Benefits management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Good coverage of impact, comms, training and readiness; the change strategy/plan, stakeholder analysis and adoption reinforcement measures are missing.",
+ "missing": [
+  {
+   "name": "Change management strategy and plan",
+   "type": "Doc",
+   "system": "Microsoft 365",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "CIPM",
+   "why": "The overarching change approach, roadmap and activities is the first deliverable any change manager is accountable for."
+  },
+  {
+   "name": "Stakeholder analysis and engagement map",
+   "type": "Diagram",
+   "system": "Miro",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "RLMT",
+   "why": "Stakeholder/impacted-group mapping underpins the comms and training plans and is expected in every engagement."
+  },
+  {
+   "name": "Adoption and benefits tracking report",
+   "type": "Dashboard",
+   "system": "Microsoft 365",
+   "size": "S",
+   "priority": "Should",
+   "sfia": "BENM",
+   "why": "Post-go-live adoption measures and reinforcement show the change landed and benefits are being realised."
+  }
+ ]
+}

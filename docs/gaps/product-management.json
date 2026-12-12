@@ -1,0 +1,49 @@
+{
+ "agent": "product-management",
+ "sfiaSkills": [
+  {
+   "code": "PROD",
+   "name": "Product management"
+  },
+  {
+   "code": "BENM",
+   "name": "Benefits management"
+  },
+  {
+   "code": "REQM",
+   "name": "Requirements definition and management"
+  },
+  {
+   "code": "MRCH",
+   "name": "Market research"
+  },
+  {
+   "code": "RLMT",
+   "name": "Stakeholder relationship management"
+  }
+ ],
+ "sfiaSources": [
+  "https://sfia-online.org/en/sfia-9/all-skills-a-z"
+ ],
+ "coverage": "Roadmap, PRD, discovery, metrics and comms are covered; product vision/strategy and prioritised backlog are missing.",
+ "missing": [
+  {
+   "name": "Product vision and strategy",
+   "type": "Doc",
+   "system": "Jira + Confluence",
+   "size": "S",
+   "priority": "Must",
+   "sfia": "PROD",
+   "why": "Product managers own the vision, target customers and outcome goals behind the roadmap."
+  },
+  {
+   "name": "Prioritised product backlog",
+   "type": "Backlog",
+   "system": "Jira + Confluence",
+   "size": "M",
+   "priority": "Must",
+   "sfia": "REQM",
+   "why": "Ordered, refined backlog is the day-to-day product management artefact."
+  }
+ ]
+}
