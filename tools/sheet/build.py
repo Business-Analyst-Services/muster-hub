@@ -125,6 +125,21 @@ for a in order:
         r+=1
     ws.column_dimensions['A'].width=34
     for col in 'BCDE': ws.column_dimensions[col].width=34
+# one-page summary tab, first in the workbook
+sm=wb.create_sheet('Summary',0);sm.append(['Agent','Role family','Artefacts','Main systems','Artefacts generated'])
+from collections import Counter,OrderedDict
+G=OrderedDict()
+for o in OUTS: G.setdefault(o['agent'],[]).append(o)
+import re as _re
+for a in sorted(G,key=lambda a:(AG[a]['roleFamily'],a)):
+    L=G[a];cnt=Counter(s for o in L for s in _re.split(r' \+ |, ',o['system']))
+    sm.append([a,AG[a]['roleFamily'],len(L),', '.join(k for k,_ in cnt.most_common(3)),' · '.join(o['name'] for o in L)])
+n=sm.max_row;sm.append([f'TOTAL: {len(G)} agents',None,f'=SUM(C2:C{n})',None,None])
+for c in sm[1]+sm[n+1]: c.font=Font(bold=True)
+for c,wd in zip('ABCDE',[34,26,10,30,110]): sm.column_dimensions[c].width=wd
+for row in sm.iter_rows(min_row=2,max_row=n):
+    for c in row: c.alignment=Alignment(wrap_text=True,vertical='top')
+sm.freeze_panes='B2'
 sy=wb.create_sheet('Sync',0); sy.append(['Output id','Agent','Output','Fingerprint'])
 for it in items: sy.append([it['id'],it['agent'],it['output'],sha(it['sample'])])
 for c in sy[1]: c.font=Font(bold=True)

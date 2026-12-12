@@ -41,7 +41,7 @@ const statusCol = (h) => /status|state|priority|severity|result|outcome|rag|heal
 
 function page(title, body, depth = 0, active = '') {
   const up = '../'.repeat(depth);
-  const nav = [['index.html', 'Home'], ['try.html', 'Try it'], ['outputs.html', 'Outputs']]
+  const nav = [['index.html', 'Home'], ['try.html', 'Try it'], ['outputs.html', 'Outputs'], ['summary.html', 'Summary']]
     .map(([h, t]) => `<a href="${up}${h}" class="${active === h ? 'on' : ''}">${t}</a>`).join('');
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Muster Hub</title><link rel="stylesheet" href="${up}style.css"><link rel="icon" href="${up}favicon.svg"></head>
 <body><header class="top"><a class="brand" href="${up}index.html">Muster Hub</a><nav>${nav}</nav></header><main>${body}</main>
@@ -158,11 +158,23 @@ ${t.unavailable.length ? `<p class="warn">Not connected, no fallback: ${t.unavai
   const { createHash } = await_crypto(); const rawSamples = JSON.parse(readFileSync(join(DATA, 'samples.json'), 'utf8'));
   writeFileSync(join(outDir, 'sync.json'), JSON.stringify({ outputs: r.outputs.map((o) => ({ id: o.id, name: o.name, sha: createHash('sha256').update(JSON.stringify(rawSamples[o.id])).digest('hex').slice(0, 12) })) }, null, 1));
 
+  // one-page summary of all agents and artefacts
+  {
+    const famList = [...new Set(r.agents.map((a) => a.roleFamily))].sort();
+    const body = famList.map((f) => {
+      const ags = r.agents.filter((a) => a.roleFamily === f).sort((x, y) => x.id.localeCompare(y.id));
+      return `<section class="sum-fam"><h2>${esc(f)} <span class="small">${ags.length} agent${ags.length > 1 ? 's' : ''} · ${r.outputs.filter((o) => ags.some((a) => a.id === o.agent)).length} artefacts</span></h2><div class="sum-grid">${ags.map((a) => {
+        const outs = r.outputs.filter((o) => o.agent === a.id);
+        return `<div class="sum-card"><h3><a href="agents/${a.id}.html">${esc(a.id)}</a> <span class="small">(${outs.length})</span></h3><ul>${outs.map((o) => `<li><a href="outputs/${a.id}/${slug(o.name)}.html">${esc(o.name)}</a> <span class="small">${esc(o.system)}</span></li>`).join('')}</ul></div>`;
+      }).join('')}</div></section>`;
+    }).join('');
+    put('summary.html', page('Summary', `<h1>Summary</h1><p class="lead">All ${r.agents.length} agents and the ${r.outputs.length} artefacts they generate, on one page, grouped by role family.</p><input id="q" placeholder="Filter by agent, artefact or system" oninput="const v=this.value.toLowerCase();for(const c of document.querySelectorAll('.sum-card'))c.hidden=!c.textContent.toLowerCase().includes(v);for(const s of document.querySelectorAll('.sum-fam'))s.hidden=![...s.querySelectorAll('.sum-card')].some(c=>!c.hidden)">${body}`, 0, 'summary.html'));
+  }
   // home
   const types = [...new Set(r.outputs.map((o) => o.type))];
   put('index.html', page('Home', `<h1>Muster Hub</h1><p class="lead">The tools and outputs platform for Muster's ${r.agents.length} SFIA 9 role agents: which tools each agent may use for a client, what each agent produces, and every output rendered and published.</p>
 <div class="kpis"><div><b>${r.agents.length}</b>agents</div><div><b>${r.outputs.length}</b>outputs</div><div><b>${r.tools.length}</b>tools catalogued</div><div><b>${fams.length}</b>role families</div></div>
-<div class="cards"><a class="card big" href="try.html"><b>Try it</b><span>Ask for something and watch Muster produce it</span></a><a class="card big" href="outputs.html"><b>Outputs</b><span>All ${r.outputs.length} outputs from ${r.agents.length} agents</span></a></div>
+<div class="cards"><a class="card big" href="try.html"><b>Try it</b><span>Ask for something and watch Muster produce it</span></a><a class="card big" href="outputs.html"><b>Outputs</b><span>All ${r.outputs.length} outputs from ${r.agents.length} agents</span></a><a class="card big" href="summary.html"><b>Summary</b><span>Every agent and its artefacts on one page</span></a></div>
 <h2>Downloads</h2><p class="small">Built from the same data as this site on every publish: <a href="downloads/Muster_Agent_Output_Mockups.pptx">PowerPoint mockups</a> · <a href="downloads/Muster_Agent_Output_Tabs.xlsx">Excel workbook</a> · <a href="sync.json">sync fingerprints</a> · <a href="https://github.com/Business-Analyst-Services/muster-hub/tree/main/docs/reviews">review reports</a></p><h2>Platform details</h2><p class="small"><a href="agents.html">Agents</a> · <a href="router.html">Tool router</a> · <a href="estimate.html">Estimate</a> · <a href="risk.html">Risk register</a> · <a href="catalog.html">Data catalogue</a></p>`, 0, 'index.html'));
   return pages;
 }

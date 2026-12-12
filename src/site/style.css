@@ -97,3 +97,5 @@ button.tool{border:1px solid transparent;cursor:pointer;font:inherit;font-size:1
 .gherkin b{color:#6D5BA8}.gherkin .sc b{color:#0E4D57}.gherkin .g{padding-left:18px}
 .doc h3{color:#1F5F7A;margin:16px 0 6px;font-size:17px}.doc table{margin:6px 0 10px}
 .tile em{font-style:normal;font-size:12px}.tile em.up{color:#1E6B34}.tile em.dn{color:#9B2C22}
+
+.sum-fam{margin-top:1.4rem}.sum-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.8rem}.sum-card{border:1px solid #DCE4E7;border-radius:8px;padding:.6rem .8rem;background:#F8FAFB}.sum-card h3{margin:.1rem 0 .4rem;font-size:1rem}.sum-card ul{margin:0;padding-left:1.1rem}.sum-card li{margin:.15rem 0;font-size:.9rem}.sum-card li .small{color:#5B6C75}
