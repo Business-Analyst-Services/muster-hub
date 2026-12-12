@@ -1,6 +1,8 @@
 // Static site for GitHub Pages: every agent, every output (rendered inside a mockup of its system),
 // the tool router matrix, the estimate, the risk register and the data catalogue.
 import { mkdirSync, writeFileSync, rmSync, readFileSync, readdirSync } from 'node:fs';
+import * as nodeCrypto from 'node:crypto';
+const await_crypto = () => nodeCrypto;
 import { loadClient, DATA } from '../registry.js';
 import { resolveTools, systemFor } from '../router.js';
 import { join, dirname } from 'node:path';
@@ -152,11 +154,15 @@ ${t.unavailable.length ? `<p class="warn">Not connected, no fallback: ${t.unavai
 <div class="col wide"><section id="work"></section></div></div>
 <script src="app-data.js"></script><script type="module" src="app.js"></script>`, 0, 'try.html'));
 
+  // sync manifest: one fingerprint per output, shared with the deck notes and the Sheet's Sync tab
+  const { createHash } = await_crypto(); const rawSamples = JSON.parse(readFileSync(join(DATA, 'samples.json'), 'utf8'));
+  writeFileSync(join(outDir, 'sync.json'), JSON.stringify({ outputs: r.outputs.map((o) => ({ id: o.id, name: o.name, sha: createHash('sha256').update(JSON.stringify(rawSamples[o.id])).digest('hex').slice(0, 12) })) }, null, 1));
+
   // home
   const types = [...new Set(r.outputs.map((o) => o.type))];
   put('index.html', page('Home', `<h1>Muster Hub</h1><p class="lead">The tools and outputs platform for Muster's ${r.agents.length} SFIA 9 role agents: which tools each agent may use for a client, what each agent produces, and every output rendered and published.</p>
 <div class="kpis"><div><b>${r.agents.length}</b>agents</div><div><b>${r.outputs.length}</b>outputs</div><div><b>${r.tools.length}</b>tools catalogued</div><div><b>${fams.length}</b>role families</div></div>
 <div class="cards"><a class="card big" href="try.html"><b>Try it</b><span>Ask for something and watch Muster produce it</span></a><a class="card big" href="outputs.html"><b>Outputs</b><span>All ${r.outputs.length} outputs from ${r.agents.length} agents</span></a></div>
-<h2>Platform details</h2><p class="small"><a href="agents.html">Agents</a> · <a href="router.html">Tool router</a> · <a href="estimate.html">Estimate</a> · <a href="risk.html">Risk register</a> · <a href="catalog.html">Data catalogue</a></p>`, 0, 'index.html'));
+<h2>Downloads</h2><p class="small">Built from the same data as this site on every publish: <a href="downloads/Muster_Agent_Output_Mockups.pptx">PowerPoint mockups</a> · <a href="downloads/Muster_Agent_Output_Tabs.xlsx">Excel workbook</a> · <a href="sync.json">sync fingerprints</a> · <a href="https://github.com/Business-Analyst-Services/muster-hub/tree/main/docs/reviews">review reports</a></p><h2>Platform details</h2><p class="small"><a href="agents.html">Agents</a> · <a href="router.html">Tool router</a> · <a href="estimate.html">Estimate</a> · <a href="risk.html">Risk register</a> · <a href="catalog.html">Data catalogue</a></p>`, 0, 'index.html'));
   return pages;
 }

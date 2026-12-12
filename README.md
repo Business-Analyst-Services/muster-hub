@@ -19,6 +19,12 @@ It also includes two lite tools for clients without the paid products:
 
 The published site has an interactive console at `try.html`: ask Muster for something in plain words, see which agent and tools it picks for the client, edit the draft, take it through review to publication and download the files. **▶ Play guided demo** walks through the whole flow. A second demo client (`northside-gov`) shows how tool choices change per client. It runs entirely in the browser.
 
+## Website, deck and workbook stay in sync
+
+Every push to `main` rebuilds the website, the PowerPoint mockups deck (`tools/deck/build.cjs`) and the Excel workbook (`tools/sheet/build.py`) from `data/`, then runs `npm run sync-check`. The check compares a fingerprint of every output on the website (`sync.json`), in the deck's speaker notes and in the workbook's Sync tab, and fails the publish if anything is missing or out of date. The deck and workbook are published at `downloads/` on the site.
+
+Review reports for all 75 agents are in [docs/reviews](docs/reviews/README.md).
+
 ## Quick start
 
 ```bash

@@ -13,7 +13,10 @@
     "export": "node src/cli.js export --client example-co --out dist/outputs",
     "site": "node src/cli.js site --client example-co --out site",
     "mcp": "node src/mcp/server.js",
-    "start": "node src/cli.js site --client example-co --out site && npx --yes serve site"
+    "start": "node src/cli.js site --client example-co --out site && npx --yes serve site",
+    "deck": "node tools/deck/build.cjs dist/Muster_Agent_Output_Mockups.pptx",
+    "sheet": "python3 tools/sheet/build.py dist/Muster_Agent_Output_Tabs.xlsx",
+    "sync-check": "node tools/sync-check.mjs --site site --deck dist/Muster_Agent_Output_Mockups.pptx --sheet dist/Muster_Agent_Output_Tabs.xlsx"
   },
   "engines": {
     "node": ">=20"
@@ -23,7 +26,8 @@
     "zod": "^3.23.8"
   },
   "devDependencies": {
-    "vitest": "^2.1.8"
+    "vitest": "^2.1.8",
+    "pptxgenjs": "^3.12.0"
   },
   "license": "UNLICENSED"
 }
