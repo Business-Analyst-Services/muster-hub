@@ -1,0 +1,530 @@
+{
+ "_note": "Estimates for the cost workbook. Salaries and day rates benchmarked against 2026 Sydney salary guides (Robert Half, Hays, Morgan McKinley, Payscale); enterprise headcount and agent share are assumptions.",
+ "roles": {
+  "application-development": {
+   "role": "Senior Software Developer",
+   "baseSalary": 150000,
+   "dayRate": 950,
+   "enterpriseHeadcount": 80,
+   "agentShare": 0.4
+  },
+  "data-architecture": {
+   "role": "Data Architect",
+   "baseSalary": 195000,
+   "dayRate": 1300,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.35
+  },
+  "solution-architecture": {
+   "role": "Solution Architect",
+   "baseSalary": 200000,
+   "dayRate": 1350,
+   "enterpriseHeadcount": 15,
+   "agentShare": 0.35
+  },
+  "business-analysis": {
+   "role": "Senior Business Analyst",
+   "baseSalary": 145000,
+   "dayRate": 1000,
+   "enterpriseHeadcount": 40,
+   "agentShare": 0.5
+  },
+  "devops-automation-engineer": {
+   "role": "DevOps Engineer",
+   "baseSalary": 165000,
+   "dayRate": 1050,
+   "enterpriseHeadcount": 20,
+   "agentShare": 0.45
+  },
+  "user-experience": {
+   "role": "UX Designer",
+   "baseSalary": 135000,
+   "dayRate": 900,
+   "enterpriseHeadcount": 15,
+   "agentShare": 0.4
+  },
+  "security-risk-management-audit-and-compliance": {
+   "role": "GRC / Security Risk Consultant",
+   "baseSalary": 160000,
+   "dayRate": 1100,
+   "enterpriseHeadcount": 12,
+   "agentShare": 0.5
+  },
+  "product-management": {
+   "role": "Product Manager",
+   "baseSalary": 175000,
+   "dayRate": 1150,
+   "enterpriseHeadcount": 15,
+   "agentShare": 0.35
+  },
+  "project-delivery": {
+   "role": "Senior Project Manager",
+   "baseSalary": 170000,
+   "dayRate": 1200,
+   "enterpriseHeadcount": 30,
+   "agentShare": 0.4
+  },
+  "testing": {
+   "role": "Test Analyst / Automation Tester",
+   "baseSalary": 130000,
+   "dayRate": 850,
+   "enterpriseHeadcount": 50,
+   "agentShare": 0.5
+  },
+  "agile-product-management": {
+   "role": "Product Owner",
+   "baseSalary": 160000,
+   "dayRate": 1100,
+   "enterpriseHeadcount": 25,
+   "agentShare": 0.35
+  },
+  "delivery-management": {
+   "role": "Delivery Manager",
+   "baseSalary": 175000,
+   "dayRate": 1200,
+   "enterpriseHeadcount": 20,
+   "agentShare": 0.35
+  },
+  "technical-architecture": {
+   "role": "Technical Architect",
+   "baseSalary": 195000,
+   "dayRate": 1300,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.35
+  },
+  "change-management": {
+   "role": "Change Manager",
+   "baseSalary": 150000,
+   "dayRate": 1050,
+   "enterpriseHeadcount": 15,
+   "agentShare": 0.45
+  },
+  "data-analytics": {
+   "role": "Data Analyst",
+   "baseSalary": 125000,
+   "dayRate": 850,
+   "enterpriseHeadcount": 30,
+   "agentShare": 0.5
+  },
+  "data-governance": {
+   "role": "Data Governance Lead",
+   "baseSalary": 160000,
+   "dayRate": 1100,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.5
+  },
+  "platform-engineer": {
+   "role": "Platform Engineer",
+   "baseSalary": 165000,
+   "dayRate": 1050,
+   "enterpriseHeadcount": 20,
+   "agentShare": 0.4
+  },
+  "site-reliability-engineer-sre": {
+   "role": "Site Reliability Engineer",
+   "baseSalary": 175000,
+   "dayRate": 1100,
+   "enterpriseHeadcount": 15,
+   "agentShare": 0.4
+  },
+  "digital-marketing": {
+   "role": "Digital Marketing Manager",
+   "baseSalary": 130000,
+   "dayRate": 850,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.5
+  },
+  "accessibility": {
+   "role": "Accessibility Specialist",
+   "baseSalary": 130000,
+   "dayRate": 900,
+   "enterpriseHeadcount": 4,
+   "agentShare": 0.5
+  },
+  "interaction-design": {
+   "role": "Interaction Designer",
+   "baseSalary": 135000,
+   "dayRate": 900,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.4
+  },
+  "technical-writing": {
+   "role": "Technical Writer",
+   "baseSalary": 115000,
+   "dayRate": 750,
+   "enterpriseHeadcount": 10,
+   "agentShare": 0.6
+  },
+  "user-research": {
+   "role": "User Researcher",
+   "baseSalary": 135000,
+   "dayRate": 900,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.4
+  },
+  "penetration-testing": {
+   "role": "Penetration Tester",
+   "baseSalary": 160000,
+   "dayRate": 1150,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.35
+  },
+  "security-architecture": {
+   "role": "Security Architect",
+   "baseSalary": 210000,
+   "dayRate": 1400,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.35
+  },
+  "service-introduction": {
+   "role": "Service Transition Manager",
+   "baseSalary": 145000,
+   "dayRate": 1000,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.45
+  },
+  "software-engineering": {
+   "role": "Senior Software Engineer",
+   "baseSalary": 165000,
+   "dayRate": 1050,
+   "enterpriseHeadcount": 80,
+   "agentShare": 0.4
+  },
+  "agile-change-agents": {
+   "role": "Agile Coach",
+   "baseSalary": 170000,
+   "dayRate": 1200,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.3
+  },
+  "application-platform-management": {
+   "role": "Application Platform Manager",
+   "baseSalary": 170000,
+   "dayRate": 1150,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.3
+  },
+  "application-support": {
+   "role": "Application Support Analyst",
+   "baseSalary": 105000,
+   "dayRate": 700,
+   "enterpriseHeadcount": 40,
+   "agentShare": 0.5
+  },
+  "architecture-practice-management": {
+   "role": "Head of Architecture",
+   "baseSalary": 250000,
+   "dayRate": 1600,
+   "enterpriseHeadcount": 1,
+   "agentShare": 0.15
+  },
+  "enterprise-architecture": {
+   "role": "Enterprise Architect",
+   "baseSalary": 230000,
+   "dayRate": 1500,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.3
+  },
+  "network-architecture": {
+   "role": "Network Architect",
+   "baseSalary": 185000,
+   "dayRate": 1250,
+   "enterpriseHeadcount": 4,
+   "agentShare": 0.3
+  },
+  "business-analysis-practice-management": {
+   "role": "BA Practice Lead",
+   "baseSalary": 185000,
+   "dayRate": 1300,
+   "enterpriseHeadcount": 1,
+   "agentShare": 0.25
+  },
+  "data-engineering": {
+   "role": "Data Engineer",
+   "baseSalary": 160000,
+   "dayRate": 1050,
+   "enterpriseHeadcount": 35,
+   "agentShare": 0.45
+  },
+  "data-operations": {
+   "role": "DataOps Engineer",
+   "baseSalary": 140000,
+   "dayRate": 950,
+   "enterpriseHeadcount": 10,
+   "agentShare": 0.45
+  },
+  "data-science": {
+   "role": "Data Scientist",
+   "baseSalary": 165000,
+   "dayRate": 1100,
+   "enterpriseHeadcount": 15,
+   "agentShare": 0.4
+  },
+  "machine-learning-engineering": {
+   "role": "Machine Learning Engineer",
+   "baseSalary": 180000,
+   "dayRate": 1200,
+   "enterpriseHeadcount": 12,
+   "agentShare": 0.4
+  },
+  "performance-analysis": {
+   "role": "Performance Analyst",
+   "baseSalary": 140000,
+   "dayRate": 950,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.45
+  },
+  "devops-practice-management": {
+   "role": "Head of DevOps / Engineering Manager",
+   "baseSalary": 220000,
+   "dayRate": 1450,
+   "enterpriseHeadcount": 2,
+   "agentShare": 0.2
+  },
+  "sales-and-sales-support": {
+   "role": "Technology Account Manager",
+   "baseSalary": 140000,
+   "dayRate": 900,
+   "enterpriseHeadcount": 15,
+   "agentShare": 0.35
+  },
+  "content-design": {
+   "role": "Content Designer",
+   "baseSalary": 120000,
+   "dayRate": 800,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.55
+  },
+  "graphic-design-and-visual-communication": {
+   "role": "Graphic / Visual Designer",
+   "baseSalary": 100000,
+   "dayRate": 650,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.45
+  },
+  "service-experience-design": {
+   "role": "Service Designer",
+   "baseSalary": 145000,
+   "dayRate": 1000,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.35
+  },
+  "technology-finance": {
+   "role": "Technology Finance Business Partner / FinOps",
+   "baseSalary": 150000,
+   "dayRate": 1000,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.5
+  },
+  "resource-management": {
+   "role": "Resource Manager",
+   "baseSalary": 120000,
+   "dayRate": 800,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.5
+  },
+  "incident-management": {
+   "role": "Security Incident Response Lead",
+   "baseSalary": 165000,
+   "dayRate": 1150,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.35
+  },
+  "security-leadership-strategy-and-management": {
+   "role": "Security Manager",
+   "baseSalary": 210000,
+   "dayRate": 1400,
+   "enterpriseHeadcount": 3,
+   "agentShare": 0.2
+  },
+  "security-operations": {
+   "role": "SOC Analyst",
+   "baseSalary": 120000,
+   "dayRate": 850,
+   "enterpriseHeadcount": 25,
+   "agentShare": 0.5
+  },
+  "vulnerability-analysis": {
+   "role": "Vulnerability Analyst",
+   "baseSalary": 140000,
+   "dayRate": 950,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.55
+  },
+  "service-ownership": {
+   "role": "Service Owner",
+   "baseSalary": 160000,
+   "dayRate": 1100,
+   "enterpriseHeadcount": 12,
+   "agentShare": 0.35
+  },
+  "project-delivery-practice-management": {
+   "role": "PMO Lead",
+   "baseSalary": 190000,
+   "dayRate": 1300,
+   "enterpriseHeadcount": 3,
+   "agentShare": 0.35
+  },
+  "it-service-designer": {
+   "role": "IT Service Designer",
+   "baseSalary": 140000,
+   "dayRate": 950,
+   "enterpriseHeadcount": 5,
+   "agentShare": 0.45
+  },
+  "service-desk": {
+   "role": "Service Desk Analyst",
+   "baseSalary": 75000,
+   "dayRate": 450,
+   "enterpriseHeadcount": 60,
+   "agentShare": 0.55
+  },
+  "service-management-architecture": {
+   "role": "ITSM Architect",
+   "baseSalary": 175000,
+   "dayRate": 1200,
+   "enterpriseHeadcount": 3,
+   "agentShare": 0.35
+  },
+  "service-operations": {
+   "role": "IT Operations Manager",
+   "baseSalary": 150000,
+   "dayRate": 1000,
+   "enterpriseHeadcount": 15,
+   "agentShare": 0.4
+  },
+  "software-engineering-practice-management": {
+   "role": "Head of Software Engineering",
+   "baseSalary": 240000,
+   "dayRate": 1550,
+   "enterpriseHeadcount": 3,
+   "agentShare": 0.2
+  },
+  "infrastructure-engineers": {
+   "role": "Infrastructure / Cloud Engineer",
+   "baseSalary": 145000,
+   "dayRate": 950,
+   "enterpriseHeadcount": 40,
+   "agentShare": 0.4
+  },
+  "infrastructure-operations": {
+   "role": "Infrastructure Operations Analyst",
+   "baseSalary": 120000,
+   "dayRate": 800,
+   "enterpriseHeadcount": 25,
+   "agentShare": 0.5
+  },
+  "infrastructure-platform-management": {
+   "role": "Infrastructure Manager",
+   "baseSalary": 190000,
+   "dayRate": 1250,
+   "enterpriseHeadcount": 5,
+   "agentShare": 0.3
+  },
+  "testing-practice-management": {
+   "role": "Test Manager",
+   "baseSalary": 170000,
+   "dayRate": 1150,
+   "enterpriseHeadcount": 4,
+   "agentShare": 0.3
+  },
+  "av-installation-engineer": {
+   "role": "AV Installation Technician",
+   "baseSalary": 90000,
+   "dayRate": 550,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.1
+  },
+  "av-support-engineer": {
+   "role": "AV Support Engineer",
+   "baseSalary": 95000,
+   "dayRate": 600,
+   "enterpriseHeadcount": 10,
+   "agentShare": 0.25
+  },
+  "av-systems-designer": {
+   "role": "AV Systems Designer",
+   "baseSalary": 130000,
+   "dayRate": 850,
+   "enterpriseHeadcount": 3,
+   "agentShare": 0.3
+  },
+  "computational-science": {
+   "role": "Research Software Engineer / Computational Scientist",
+   "baseSalary": 150000,
+   "dayRate": 1000,
+   "enterpriseHeadcount": 4,
+   "agentShare": 0.35
+  },
+  "bid-management": {
+   "role": "Bid Manager",
+   "baseSalary": 150000,
+   "dayRate": 1050,
+   "enterpriseHeadcount": 4,
+   "agentShare": 0.5
+  },
+  "technology-procurement": {
+   "role": "Technology Procurement Specialist",
+   "baseSalary": 140000,
+   "dayRate": 950,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.5
+  },
+  "organisation-design": {
+   "role": "Organisation Design Lead",
+   "baseSalary": 170000,
+   "dayRate": 1200,
+   "enterpriseHeadcount": 3,
+   "agentShare": 0.35
+  },
+  "workforce-planning": {
+   "role": "Workforce Planning Analyst",
+   "baseSalary": 130000,
+   "dayRate": 850,
+   "enterpriseHeadcount": 4,
+   "agentShare": 0.5
+  },
+  "learning-development-l-d": {
+   "role": "L&D Specialist",
+   "baseSalary": 120000,
+   "dayRate": 800,
+   "enterpriseHeadcount": 8,
+   "agentShare": 0.5
+  },
+  "teaching": {
+   "role": "Technical Trainer",
+   "baseSalary": 110000,
+   "dayRate": 750,
+   "enterpriseHeadcount": 6,
+   "agentShare": 0.35
+  },
+  "chief-data-officer": {
+   "role": "Chief Data Officer",
+   "baseSalary": 290000,
+   "dayRate": null,
+   "enterpriseHeadcount": 1,
+   "agentShare": 0.1
+  },
+  "chief-information-officer": {
+   "role": "Chief Information Officer",
+   "baseSalary": 310000,
+   "dayRate": null,
+   "enterpriseHeadcount": 1,
+   "agentShare": 0.1
+  },
+  "chief-information-security-officer": {
+   "role": "Chief Information Security Officer",
+   "baseSalary": 280000,
+   "dayRate": null,
+   "enterpriseHeadcount": 1,
+   "agentShare": 0.1
+  },
+  "chief-technology-officer": {
+   "role": "Chief Technology Officer",
+   "baseSalary": 300000,
+   "dayRate": null,
+   "enterpriseHeadcount": 1,
+   "agentShare": 0.1
+  }
+ }
+}

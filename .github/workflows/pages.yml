@@ -25,9 +25,10 @@ jobs:
       - run: pip install openpyxl
       - run: npm run deck
       - run: npm run sheet
+      - run: npm run cost
       - name: Check website, deck and sheet are in sync
         run: npm run sync-check
-      - run: mkdir -p site/downloads && cp dist/Muster_Agent_Output_Mockups.pptx dist/Muster_Agent_Output_Tabs.xlsx site/downloads/
+      - run: mkdir -p site/downloads && cp dist/Muster_Agent_Output_Mockups.pptx dist/Muster_Agent_Catalogue.xlsx dist/Muster_Cost_Estimates.xlsx site/downloads/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

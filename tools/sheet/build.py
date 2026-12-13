@@ -7,42 +7,25 @@ J=lambda f:json.load(open(os.path.join(D,f)))
 AG={a['id']:a for a in J('agents.json')};SM=J('samples.json');ORD={'High':0,'Medium':1,'Low':2,'Not needed':3}
 sha=lambda o:hashlib.sha256(json.dumps(o,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()[:12]
 items=sorted([dict(id=o['id'],agent=o['agent'],role_family=AG[o['agent']]['roleFamily'],output=o['name'],system=o['system'],output_type=o['type'],sample=SM[o['id']]) for o in J('outputs.json')],key=lambda x:(x['role_family'],ORD[AG[x['agent']]['ppnPriority']],x['agent']))
-OUT=sys.argv[1] if len(sys.argv)>1 else 'dist/Muster_Agent_Output_Tabs.xlsx'; os.makedirs(os.path.dirname(os.path.abspath(OUT)),exist_ok=True)
+OUT=sys.argv[1] if len(sys.argv)>1 else 'dist/Muster_Agent_Catalogue.xlsx'; os.makedirs(os.path.dirname(os.path.abspath(OUT)),exist_ok=True)
 wb=openpyxl.Workbook();wb.remove(wb.active)
 from openpyxl.worksheet.table import Table, TableStyleInfo
 OUTS=J('outputs.json');PO={a:AG[a]['ppnPriority'] for a in AG}
-es=wb.create_sheet('Estimate');ow=wb.create_sheet('Outputs');sw=wb.create_sheet('Agent summary')
-ow.append(['Agent','Output','Generating system','Size','Build days','PPN priority','Output type','Built-in fallback (if client lacks the tool)','Role family'])
+ow=wb.create_sheet('Outputs');sw=wb.create_sheet('Agent summary')
+ow.append(['Agent','Output','Generating system','Size','PPN priority','Output type','Built-in fallback (if client lacks the tool)','Role family'])
 ro=sorted(OUTS,key=lambda o:(ORD[PO[o['agent']]],o['agent']))
-for i,o in enumerate(ro,start=2): ow.append([o['agent'],o['name'],o['system'],o['size'],f'=IF(D{i}="S",Estimate!$B$4,IF(D{i}="M",Estimate!$B$5,Estimate!$B$6))',PO[o['agent']],o['type'],o['fallback'],AG[o['agent']]['roleFamily']])
-ow.add_table(Table(displayName='Outputs',ref=f'A1:I{len(ro)+1}',tableStyleInfo=TableStyleInfo(name='TableStyleLight1')))
-for c,wd in zip('ABCDEFGHI',[30,44,26,7,10,12,12,40,26]): ow.column_dimensions[c].width=wd
+for i,o in enumerate(ro,start=2): ow.append([o['agent'],o['name'],o['system'],o['size'],PO[o['agent']],o['type'],o['fallback'],AG[o['agent']]['roleFamily']])
+ow.add_table(Table(displayName='Outputs',ref=f'A1:H{len(ro)+1}',tableStyleInfo=TableStyleInfo(name='TableStyleLight1')))
+for c,wd in zip('ABCDEFGH',[30,44,26,7,12,12,40,26]): ow.column_dimensions[c].width=wd
 ow.freeze_panes='B2'
-sw.append(['Agent','Outputs','Build days','PPN priority','SFIA 9 skills','Systems that generate outputs','Role family'])
+sw.append(['Agent','Outputs','PPN priority','SFIA 9 skills','Systems that generate outputs','Role family'])
 al=sorted(AG,key=lambda a:(ORD[PO[a]],a))
 for i,a in enumerate(al,start=2):
     sk=', '.join(f"{x['code']} {x['name']}" for x in AG[a].get('sfia',[])) or ', '.join(AG[a]['sfiaSkills'])
-    sw.append([a,f'=COUNTIF(Outputs!A:A,A{i})',f'=SUMIF(Outputs!A:A,A{i},Outputs!E:E)',PO[a],sk,', '.join(sorted({o['system'] for o in OUTS if o['agent']==a})),AG[a]['roleFamily']])
-sw.add_table(Table(displayName='AgentSummary',ref=f'A1:G{len(al)+1}',tableStyleInfo=TableStyleInfo(name='TableStyleLight1')))
-for c,wd in zip('ABCDEFG',[34,9,10,12,60,50,26]): sw.column_dimensions[c].width=wd
+    sw.append([a,f'=COUNTIF(Outputs!A:A,A{i})',PO[a],sk,', '.join(sorted({o['system'] for o in OUTS if o['agent']==a})),AG[a]['roleFamily']])
+sw.add_table(Table(displayName='AgentSummary',ref=f'A1:F{len(al)+1}',tableStyleInfo=TableStyleInfo(name='TableStyleLight1')))
+for c,wd in zip('ABCDEF',[34,9,12,60,50,26]): sw.column_dimensions[c].width=wd
 sw.freeze_panes='B2'
-for r in [['Inputs (change these)'],['Day rate (AUD)',1200],['Days to build one output template, by size'],['S — short document or record',0.5],['M — structured document, diagram or dataset',1],['L — code, test suite, dashboard or prototype',2],[],['Output templates by PPN priority','Outputs','Build days','Cost (AUD)']]: es.append(r)
-for i,pp in enumerate(['High','Medium','Low','Not needed'],start=9): es.append([pp,f'=COUNTIF(Outputs!F:F,A{i})',f'=SUMIF(Outputs!F:F,A{i},Outputs!E:E)',f'=C{i}*$B$2'])
-es.append(['Total templates','=SUM(B9:B12)','=SUM(C9:C12)','=SUM(D9:D12)']);es.append([])
-es.append(['Muster Hub platform','Days','Cost (AUD)'])
-pl=[('Foundation: registry, client profiles, vault, login',8),('Tool router (MCP proxy, read-only defaults, logging)',8),('Output store and publishing',8),('Muster Diagrams',6),('Muster Risk Register',12),('Muster Catalogue Lite',12),('Hardening, security review, pilot',8)]
-p0=es.max_row+1
-for t,d in pl: r=es.max_row+1; es.append([t,d,f'=B{r}*$B$2'])
-p1=es.max_row; es.append(['Platform total',f'=SUM(B{p0}:B{p1})',f'=SUM(C{p0}:C{p1})']); pt=es.max_row
-es.append([]); es.append(['GRAND TOTAL (platform + all output templates)',f'=B{pt}+C13',f'=C{pt}+D13'])
-for rr in [1,3,8,15,pt,pt+2]:
-    for c in es[rr]: c.font=Font(bold=True)
-for rr in range(9,pt+3):
-    for col in 'CD':
-        v=es[f'{col}{rr}'].value
-        if isinstance(v,str) and '$B$2' in v: es[f'{col}{rr}'].number_format='$#,##0'
-es[f'C{pt+2}'].number_format='$#,##0'; es['B2'].number_format='$#,##0'
-for c,wd in zip('ABCD',[52,10,12,14]): es.column_dimensions[c].width=wd
 HF=PatternFill('solid',fgColor='0E7C86');OF=PatternFill('solid',fgColor='EEF3F4')
 used=set();order=[]
 for it in items:

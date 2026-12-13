@@ -15,8 +15,9 @@
     "mcp": "node src/mcp/server.js",
     "start": "node src/cli.js site --client example-co --out site && npx --yes serve site",
     "deck": "node tools/deck/build.cjs dist/Muster_Agent_Output_Mockups.pptx",
-    "sheet": "python3 tools/sheet/build.py dist/Muster_Agent_Output_Tabs.xlsx",
-    "sync-check": "node tools/sync-check.mjs --site site --deck dist/Muster_Agent_Output_Mockups.pptx --sheet dist/Muster_Agent_Output_Tabs.xlsx"
+    "sheet": "python3 tools/sheet/build.py dist/Muster_Agent_Catalogue.xlsx",
+    "cost": "python3 tools/cost/build.py dist/Muster_Cost_Estimates.xlsx",
+    "sync-check": "node tools/sync-check.mjs --site site --deck dist/Muster_Agent_Output_Mockups.pptx --sheet dist/Muster_Agent_Catalogue.xlsx"
   },
   "engines": {
     "node": ">=20"

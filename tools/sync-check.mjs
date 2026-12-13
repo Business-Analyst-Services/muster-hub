@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Checks that the website, the PowerPoint deck and the Sheet workbook all hold the same 345 outputs
 // with the same content as data/samples.json.
-//   node tools/sync-check.mjs --site site --deck dist/Muster_Agent_Output_Mockups.pptx --sheet dist/Muster_Agent_Output_Tabs.xlsx
+//   node tools/sync-check.mjs --site site --deck dist/Muster_Agent_Output_Mockups.pptx --sheet dist/Muster_Agent_Catalogue.xlsx
 import { readFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
