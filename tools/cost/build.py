@@ -126,6 +126,125 @@ for rr in range(et,et+4):
 for rr in range(5,et+3):
   for cc in (4,5,9,10): S.cell(rr,cc).number_format=CUR
 S.freeze_panes='B5';widths(S,{'A':40,'B':36,'C':14,'D':14,'E':17,'F':12,'G':13,'H':12,'I':17,'J':16})
+# ---------- Licensing
+Lc=wb.create_sheet('Licensing',4);title(Lc,'Licensing: software and AI costs','Per-person tool licences by role family, org-wide platforms, agent accounts and AI model usage. Blue cells are prices or assumptions you can change.')
+# A) assumptions
+Lc['A4']='Licensing assumptions';Lc['A4'].font=Font(name=AR,bold=True,color='0E4D57',size=12)
+la=[('AUD per 1 USD',1.52,'0.00','Exchange-rate assumption; update to today\'s rate.'),
+('Share of agent copies that need their own paid tool seat',0.5,PCT,'Many tools license agents as users or service accounts; the rest work through the API or a shared integration. Assumption.'),
+('Artefacts generated per agent copy per month',60,'0','Assumption.'),
+('Input tokens per artefact (incl. context, tool results, retries)',200000,'#,##0','Assumption; agents read a lot of context.'),
+('Output tokens per artefact',25000,'#,##0','Assumption.'),
+('Model input price (USD per million tokens)',4,'$0.00','Claude Opus 5.5 list price, Nov 2026.'),
+('Model output price (USD per million tokens)',20,'$0.00','Claude Opus 5.5 list price, Nov 2026.'),
+('Include org-wide platforms (1 = yes, 0 = no)',1,'0','Set to 0 if the client already owns these and they do not change with headcount.')]
+LA={}
+for i,(lab,v,fmt,note) in enumerate(la,5):
+  Lc.cell(i,1,lab);c=Lc.cell(i,2,v);c.font=BLUE;c.fill=YF;c.number_format=fmt;Lc.cell(i,3,note).font=SUB;LA[len(LA)]=f'$B${i}'
+FX,ASH,APM,TIN,TOUT,PIN,POUT,ORGON=[LA[k] for k in range(8)]
+# B) price list
+r0=15;Lc.cell(r0-1,1,'Per-person tool prices (list, per user per month)').font=Font(name=AR,bold=True,color='0E4D57',size=12)
+head(Lc,r0,['Tool','Plan','Price','Currency','Price in AUD','Source / basis'])
+tools=[('Microsoft 365','E3',58.40,'AUD','Microsoft AU list price, paid yearly (Dec 2026)'),
+('Claude','Enterprise seat (usage billed separately)',20,'USD','Anthropic, $20/seat/month billed annually (2026)'),
+('Jira','Premium (~1,000 users)',14.90,'USD','Atlassian: 1,000 users USD 179,000/yr from 13 Oct 2026'),
+('Confluence','Premium (~1,000 users)',11,'USD','Estimate; Atlassian publishes tiered rates similar to Jira'),
+('GitHub','Enterprise',21,'USD','GitHub list price'),
+('GitHub Copilot','Business',19,'USD','GitHub docs: $19/user/month'),
+('Figma','Organization, Full seat',55,'USD','Figma pricing, annual'),
+('Figma','Organization, Collab seat',5,'USD','Figma pricing, annual'),
+('Miro','Business',20,'USD','Third-party comparison of Miro list price'),
+('Lucid','Enterprise (est.)',11,'USD','Estimate'),
+('ServiceNow','ITSM fulfiller, 500-999 band, Professional',95,'USD','Redress Compliance benchmark; ServiceNow publishes no list price'),
+('PagerDuty','Business (est.)',41,'USD','Estimate within published $0-49 range'),
+('Salesforce','Enterprise (est.)',165,'USD','Estimate'),
+('Workday / HR suite','Per HR user (est.)',40,'USD','Estimate; usually priced per employee by quote')]
+for i,(t,p,pr,cur,src) in enumerate(tools,r0+1):
+  Lc.cell(i,1,t);Lc.cell(i,2,p);c=Lc.cell(i,3,pr);c.font=BLUE;c.number_format='#,##0.00';Lc.cell(i,4,cur);Lc.cell(i,5,f'=IF(D{i}="AUD",C{i},C{i}*{FX})').number_format='$#,##0.00';Lc.cell(i,6,src).font=SUB
+pt0,pt1=r0+1,r0+len(tools)
+# C) family x tool matrix
+m0=pt1+3;Lc.cell(m0-1,1,'Which tools each role family needs (1 = licensed per person)').font=Font(name=AR,bold=True,color='0E4D57',size=12)
+tl=[f'{t} ({p.split(",")[0].split(" (")[0]})' if t in('Figma',) else t for t,p,*_ in tools]
+head(Lc,m0,['Role family']+tl+['Per person per month (AUD)','Agent-seat tools per month (AUD)'])
+base={'Microsoft 365','Claude','Jira','Confluence'}
+eng={'Application Platform','DevOps','Software Engineering','Technology Infrastructure Platform','Data & Analytics','Computational Science','Testing'}
+ops={'Service Management','Information & Cyber Security','Technology Infrastructure Platform','Application Platform'}
+work={'Business Analysis','Agile Delivery','Product Management','Change Management','Architecture','Project Delivery','Technology Executive','Human Resource & Workforce Management','Learning & Development','Digital Product Development, Sales & Marketing'}
+def need(f,idx):
+  t,p=tools[idx][0],tools[idx][1]
+  if t in base: return 1
+  if t in('GitHub','GitHub Copilot'): return 1 if f in eng else 0
+  if t=='Figma' and 'Full' in p: return 1 if f=='Experience Design' else 0
+  if t=='Figma' and 'Collab' in p: return 1 if f in work else 0
+  if t=='Miro': return 1 if f in work|{'Experience Design'} else 0
+  if t=='Lucid': return 1 if f in {'Architecture','Business Analysis','Audio-Visual','Service Management'} else 0
+  if t=='ServiceNow': return 1 if f in ops|{'Audio-Visual'} else 0
+  if t=='PagerDuty': return 1 if f in {'DevOps','Information & Cyber Security','Technology Infrastructure Platform','Service Management'} else 0
+  if t=='Salesforce': return 1 if f=='Digital Product Development, Sales & Marketing' else 0
+  if t.startswith('Workday'): return 1 if f=='Human Resource & Workforce Management' else 0
+  return 0
+from openpyxl.utils import get_column_letter as CL
+nT=len(tools);lastT=CL(1+nT)
+for i,f in enumerate(fams,m0+1):
+  Lc.cell(i,1,f)
+  for j in range(nT):
+    c=Lc.cell(i,2+j,need(f,j));c.font=BLUE;c.alignment=Alignment(horizontal='center')
+  # price row as transposed: use SUMPRODUCT with TRANSPOSE-free approach: build explicit sum
+  terms='+'.join(f'{CL(2+j)}{i}*$E${pt0+j}' for j in range(nT))
+  Lc.cell(i,2+nT,f'={terms}').number_format=CUR
+  aterms='+'.join(f'{CL(2+j)}{i}*$E${pt0+j}' for j in range(nT) if tools[j][0] not in('Microsoft 365','Claude'))
+  Lc.cell(i,3+nT,f'={aterms}').number_format=CUR
+mf0,mf1=m0+1,m0+len(fams);PPc=CL(2+nT);APc=CL(3+nT)
+# D) org-wide platforms
+o0=mf1+3;Lc.cell(o0-1,1,'Org-wide platforms (annual, do not scale per person)').font=Font(name=AR,bold=True,color='0E4D57',size=12)
+head(Lc,o0,['Platform','Basis','Annual (USD)','','Annual (AUD)','Source / basis'])
+orgp=[('Datadog','500 hosts × (Infra Pro $15 + APM $31) × 12',276000,'Datadog list prices per host per month (2026)'),
+('Security stack (SIEM, EDR)','Splunk + CrowdStrike for ~1,000 users (est.)',450000,'Estimate; quote-based'),
+('Compliance automation','Vanta enterprise (est.)',60000,'Estimate; quote-based'),
+('Data catalogue','Atlan enterprise (est.)',120000,'Estimate; quote-based'),
+('Data platform','Snowflake / Databricks consumption (est.)',600000,'Estimate; usage-based'),
+('Cloud (AWS) for Muster Hub','Hosting, storage, logs (est.)',60000,'Estimate')]
+for i,(n,b,v,src) in enumerate(orgp,o0+1):
+  Lc.cell(i,1,n);Lc.cell(i,2,b);c=Lc.cell(i,3,v);c.font=BLUE;c.number_format='$#,##0';Lc.cell(i,5,f'=C{i}*{FX}*{ORGON}').number_format=CUR;Lc.cell(i,6,src).font=SUB
+og0,og1=o0+1,o0+len(orgp);Lc.cell(og1+1,1,'Org-wide total (AUD)').font=B;Lc.cell(og1+1,5,f'=SUM(E{og0}:E{og1})').number_format=CUR;Lc.cell(og1+1,5).font=B
+ORGT=f'$E${og1+1}'
+# E) AI model usage
+a0=og1+4;Lc.cell(a0-1,1,'AI model usage for agents (API tokens)').font=Font(name=AR,bold=True,color='0E4D57',size=12)
+ai=[('Cost per artefact (USD)',f'={TIN}/1000000*{PIN}+{TOUT}/1000000*{POUT}','$0.00'),
+('Artefacts per year, all agent copies',f"='Enterprise scale'!H{et}*{APM}*12",'#,##0'),
+('AI model cost per year (AUD)',f'=B{a0}*B{a0+1}*{FX}',CUR),
+('Claude seats for people working with agents (AUD per year, already in the totals below)',f"='Enterprise scale'!G{et}*$E${pt0+1}*12",CUR)]
+for i,(lab,fml,fmt) in enumerate(ai,a0):
+  Lc.cell(i,1,lab);c=Lc.cell(i,2,fml);c.number_format=fmt
+AIC=f'$B${a0+2}'
+# F) per-role licence cost
+p0=a0+7;Lc.cell(p0-1,1,'Licence cost by role, humans only vs humans + agents (AUD per year)').font=Font(name=AR,bold=True,color='0E4D57',size=12)
+head(Lc,p0,['Agent','Role family','Per person per month','Humans-only headcount','Humans-only licences','People with agents','Agent copies','Agent seat licences','Humans + agents licences'])
+for k_i,k in enumerate(order):
+  i=p0+1+k_i;er=5+k_i
+  Lc.cell(i,1,k);Lc.cell(i,2,A[k]['roleFamily'])
+  Lc.cell(i,3,f'=INDEX(${PPc}${mf0}:${PPc}${mf1},MATCH(B{i},$A${mf0}:$A${mf1},0))').number_format=CUR
+  Lc.cell(i,4,f"='Enterprise scale'!C{er}").font=GREEN
+  Lc.cell(i,5,f'=C{i}*D{i}*12').number_format=CUR
+  Lc.cell(i,6,f"='Enterprise scale'!G{er}").font=GREEN
+  Lc.cell(i,7,f"='Enterprise scale'!H{er}").font=GREEN
+  Lc.cell(i,8,f'=G{i}*{ASH}*INDEX(${APc}${mf0}:${APc}${mf1},MATCH(B{i},$A${mf0}:$A${mf1},0))*12').number_format=CUR
+  Lc.cell(i,9,f'=C{i}*F{i}*12+H{i}').number_format=CUR
+pl0,pl1=p0+1,p0+len(order);pt=pl1+2
+Lc.cell(pt,1,'Per-person and agent-seat licences');[Lc.cell(pt,c,f'=SUM({CL(c)}{pl0}:{CL(c)}{pl1})') for c in (4,5,6,7,8,9)]
+Lc.cell(pt+1,1,'Org-wide platforms');Lc.cell(pt+1,5,f'={ORGT}');Lc.cell(pt+1,9,f'={ORGT}')
+Lc.cell(pt+2,1,'AI model usage (agents)');Lc.cell(pt+2,5,0);Lc.cell(pt+2,9,f'={AIC}')
+Lc.cell(pt+3,1,'TOTAL LICENSING PER YEAR');Lc.cell(pt+3,5,f'=SUM(E{pt}:E{pt+2})');Lc.cell(pt+3,9,f'=SUM(I{pt}:I{pt+2})')
+Lc.cell(pt+4,1,'Licensing saving with agents');Lc.cell(pt+4,9,f'=E{pt+3}-I{pt+3}')
+for rr in range(pt,pt+5):
+  for cc in range(1,10): Lc.cell(rr,cc).font=B;Lc.cell(rr,cc).fill=TF
+  for cc in (5,8,9): Lc.cell(rr,cc).number_format=CUR
+LIC_H,LIC_A,LIC_S=f"Licensing!E{pt+3}",f"Licensing!I{pt+3}",f"Licensing!I{pt+4}"
+LIC_AI=f"Licensing!{AIC}"
+Lc.cell(pt+6,1,'Notes: list prices before discounts (enterprises usually negotiate 20-45% off). Claude Enterprise seats are counted for every person; agents are billed for API tokens. The earlier $12k per agent copy on the Enterprise scale tab is a separate all-in allowance; compare it with the AI model line here.').font=SUB
+Lc.freeze_panes='B5'
+widths(Lc,{'A':44,'B':40,'C':16,'D':12,'E':16,'F':14,'G':12,'H':16,'I':18})
+for j in range(nT+2): Lc.column_dimensions[CL(2+j)].width=max(Lc.column_dimensions[CL(2+j)].width or 0,13)
 # ---------- Overview (first)
 V=wb.create_sheet('Overview',0);title(V,'Muster: cost and estimates at a glance','All figures in AUD and calculated from the other tabs. Change assumptions on the Inputs tab.')
 rowsV=[('Build Muster (one-off)',None,None),
@@ -141,7 +260,12 @@ rowsV=[('Build Muster (one-off)',None,None),
 ('Humans + agents, per year (incl. platform)',f"='Enterprise scale'!G{et}",f"='Enterprise scale'!I{et}+'Enterprise scale'!I{et+1}",'people'),
 ('Agent copies running',f"='Enterprise scale'!H{et}",None,'copies'),
 ('Net saving per year',None,f"='Enterprise scale'!J{et+2}",None),
-('Saving as % of humans-only cost',None,f"='Enterprise scale'!J{et+3}",None)]
+('Saving as % of humans-only cost',None,f"='Enterprise scale'!J{et+3}",None),
+('Licensing (software and AI, per year, list prices)',None,None),
+('Humans only: tool licences and platforms',None,f"={LIC_H}",None),
+('Humans + agents: tool licences, platforms and AI usage',None,f"={LIC_A}",None),
+('of which AI model usage for agents',None,f"={LIC_AI}",None),
+('Net licensing saving with agents',None,f"={LIC_S}",None)]
 head(V,4,['Item','Count','Cost (AUD)','Unit'])
 r=5
 for lab,cnt,cost,*u in rowsV:
@@ -155,7 +279,7 @@ for lab,cnt,cost,*u in rowsV:
     for cc in range(1,5):V.cell(r,cc).font=Font(name=AR,bold=True,color='008000' if cc in(2,3) and V.cell(r,cc).value else '000000');V.cell(r,cc).fill=TF
   r+=1
 r+=1
-for t in ['How to read this workbook','Inputs: every assumption, in yellow. Change these and everything updates.','Build estimate: one-off cost of the artefact templates (by size and role family) and the platform.','Team cost (75 roles): one person per agent role, permanent and contractor.','Enterprise scale: a large team with and without agents doing part of the work.','Artefact list: all 500 artefacts with size, build days and cost.','Colour key: blue = input you can change · black = formula · green = linked from another tab.','Caveats: salaries and agent shares are estimates; an enterprise rollout would add security, access, audit and change costs beyond the build.']:
+for t in ['How to read this workbook','Inputs: every assumption, in yellow. Change these and everything updates.','Build estimate: one-off cost of the artefact templates (by size and role family) and the platform.','Team cost (75 roles): one person per agent role, permanent and contractor.','Enterprise scale: a large team with and without agents doing part of the work.','Licensing: tool licences per role family, org-wide platforms, agent seats and AI model usage.','Artefact list: all 500 artefacts with size, build days and cost.','Colour key: blue = input you can change · black = formula · green = linked from another tab.','Caveats: salaries and agent shares are estimates; an enterprise rollout would add security, access, audit and change costs beyond the build.']:
   V.cell(r,1,t).font=B if t.startswith('How') else SUB;r+=1
 widths(V,{'A':52,'B':12,'C':18,'D':10})
 for ws in wb: ws.sheet_view.showGridLines=False;styl(ws)
