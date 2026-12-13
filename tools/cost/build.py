@@ -42,22 +42,24 @@ inputs=[('Build estimate',None,None),
 ('Recruitment, one-off (% of base salary)',0.15,'Typical agency fee. Assumption.'),
 ('Contractor billable days per year',220,'Assumption.'),
 ('Enterprise scenario',None,None),
+('IT function size (people, humans only)',1040,'Total headcount of the technology function. Each role scales from its 1,040-person baseline. Try 200.'),
 ('Human review effort kept on agent work',0.20,'Share of the agent-done work a person still spends reviewing. Assumption.'),
 ('Agent copies per FTE of work handed to agents',2,'Several agent instances run in parallel. Assumption.'),
 ('Run cost per agent copy per year (AUD)',12000,'Model usage, connectors, compute, licences. Assumption.'),
-('Agent platform and AgentOps team per year (AUD)',900000,'Muster Hub hosting, monitoring and ~4 FTE to run it. Assumption.')]
+('Agent platform, fixed part per year (AUD)',300000,'Muster Hub hosting and minimum ~1.5 FTE to run it, whatever the size. Assumption.'),
+('Agent platform, extra per person in the IT function per year (AUD)',580,'Scales support and monitoring with size (~$900k total at 1,040 people). Assumption.')]
 NM={};r=4
 for lab,v,note in inputs:
   if v is None:
     I.cell(r,1,lab).font=Font(name=AR,bold=True,color='0E4D57',size=12);r+=1;continue
   I.cell(r,1,lab).font=N;c=I.cell(r,2,v);c.font=BLUE;c.fill=YF
-  c.number_format=PCT if isinstance(v,float) and v<1 else ('$#,##0' if '(AUD)' in lab else '0.0' if isinstance(v,float) else '0')
+  c.number_format=PCT if isinstance(v,float) and v<1 else ('$#,##0' if '(AUD)' in lab else '0.0' if isinstance(v,float) else '#,##0')
   I.cell(r,3,note).font=SUB;NM[lab]=f'Inputs!$B${r}';r+=1
 widths(I,{'A':48,'B':14,'C':95})
 g=lambda k:[v for kk,v in NM.items() if kk.startswith(k)][0]
 DR,SD,MD,LD=g('Day rate'),g('Days to build one S'),g('Days to build one M'),g('Days to build one L')
 OC,OH,RC,CD=g('Employer on-costs'),g('Overheads'),g('Recruitment'),g('Contractor billable')
-RV,AC,RUN,PLAT=g('Human review'),g('Agent copies'),g('Run cost'),g('Agent platform')
+RV,AC,RUN=g('Human review'),g('Agent copies'),g('Run cost');SIZE=g('IT function size');PLAT=f"({g('Agent platform, fixed')}+{g('Agent platform, extra')}*{SIZE})"
 # ---------- Artefact list
 L=wb.create_sheet('Artefact list');title(L,'Artefact list','Every artefact the 75 agents generate, with its build size. Days and cost are formulas.')
 head(L,4,['Role family','Agent','Artefact','Generating system','Size','Build days','Build cost (AUD)'])
@@ -110,12 +112,14 @@ for rr in range(5,tt+3):
 T.cell(tl+6,1,'Executive roles (CDO, CIO, CISO, CTO) are costed as permanent in the contractor column.').font=SUB
 T.freeze_panes='B5';widths(T,{'A':40,'B':42,'C':34,'D':15,'E':13,'F':12,'G':17,'H':15,'I':17})
 # ---------- Enterprise scale
-S=wb.create_sheet('Enterprise scale',3);title(S,'Enterprise scale: humans only vs humans + agents','A ~1,040-person enterprise technology function. Blue cells are estimates you can change.')
-head(S,4,['Agent','Equivalent human role','Enterprise headcount (humans only)','Loaded cost per person','Humans-only cost per year','Share of work agents can do','People needed with agents','Agent copies running','Humans + agents cost per year','Saving per year'])
+S=wb.create_sheet('Enterprise scale',3);title(S,'Enterprise scale: humans only vs humans + agents','Headcount per role scales from a 1,040-person baseline to the IT function size on the Inputs tab. FTE can be fractional (a role shared or part-time). Blue cells are estimates you can change.')
+head(S,4,['Agent','Equivalent human role','Headcount, humans only (FTE)','Loaded cost per person','Humans-only cost per year','Share of work agents can do','People needed with agents (FTE)','Agent copies running','Humans + agents cost per year','Saving per year','Baseline headcount at 1,040'])
 for i,k in enumerate(order,5):
   fte,a=F[k];tr=5+order.index(k)
-  S.append([k,R[k][0],fte,f"='Team cost (75 roles)'!G{tr}",f'=C{i}*D{i}',a,f'=MAX(1,ROUNDUP(C{i}*(1-F{i}*(1-{RV})),0))',f'=ROUNDUP(C{i}*F{i}*{AC},0)',f'=G{i}*D{i}+H{i}*{RUN}',f'=E{i}-I{i}'])
-  S.cell(i,3).font=BLUE;S.cell(i,6).font=BLUE;S.cell(i,4).font=GREEN;S.cell(i,6).number_format=PCT
+  S.append([k,R[k][0],f'=K{i}*{SIZE}/1040',f"='Team cost (75 roles)'!G{tr}",f'=C{i}*D{i}',a,f'=C{i}*(1-F{i}*(1-{RV}))',f'=C{i}*F{i}*{AC}',f'=G{i}*D{i}+H{i}*{RUN}',f'=E{i}-I{i}',fte])
+  for cc in (3,7,8): S.cell(i,cc).number_format='#,##0.0'
+  S.cell(i,11).font=BLUE
+  S.cell(i,6).font=BLUE;S.cell(i,4).font=GREEN;S.cell(i,6).number_format=PCT
 el=4+len(order);et=el+2
 S.cell(et,1,'TOTAL');[S.cell(et,c,f'=SUM({col}5:{col}{el})') for c,col in [(3,'C'),(5,'E'),(7,'G'),(8,'H'),(9,'I'),(10,'J')]]
 S.cell(et+1,1,'Agent platform and AgentOps team');S.cell(et+1,9,f'={PLAT}');S.cell(et+1,10,f'=-{PLAT}')
@@ -125,7 +129,8 @@ for rr in range(et,et+4):
   for cc in range(1,11): S.cell(rr,cc).font=B;S.cell(rr,cc).fill=TF
 for rr in range(5,et+3):
   for cc in (4,5,9,10): S.cell(rr,cc).number_format=CUR
-S.freeze_panes='B5';widths(S,{'A':40,'B':36,'C':14,'D':14,'E':17,'F':12,'G':13,'H':12,'I':17,'J':16})
+S.freeze_panes='B5';widths(S,{'A':40,'B':36,'C':14,'D':14,'E':17,'F':12,'G':13,'H':12,'I':17,'J':16,'K':13})
+for cc in (3,7,8): S.cell(et,cc).number_format='#,##0'
 # ---------- Licensing
 Lc=wb.create_sheet('Licensing',4);title(Lc,'Licensing: software and AI costs','Per-person tool licences by role family, org-wide platforms, agent accounts and AI model usage. Blue cells are prices or assumptions you can change.')
 # A) assumptions
@@ -196,7 +201,7 @@ for i,f in enumerate(fams,m0+1):
   Lc.cell(i,3+nT,f'={aterms}').number_format=CUR
 mf0,mf1=m0+1,m0+len(fams);PPc=CL(2+nT);APc=CL(3+nT)
 # D) org-wide platforms
-o0=mf1+3;Lc.cell(o0-1,1,'Org-wide platforms (annual, do not scale per person)').font=Font(name=AR,bold=True,color='0E4D57',size=12)
+o0=mf1+3;Lc.cell(o0-1,1,'Org-wide platforms (annual at 1,040 people; scaled to the IT function size, except Muster Hub hosting)').font=Font(name=AR,bold=True,color='0E4D57',size=12)
 head(Lc,o0,['Platform','Basis','Annual (USD)','','Annual (AUD)','Source / basis'])
 orgp=[('Datadog','500 hosts × (Infra Pro $15 + APM $31) × 12',276000,'Datadog list prices per host per month (2026)'),
 ('Security stack (SIEM, EDR)','Splunk + CrowdStrike for ~1,000 users (est.)',450000,'Estimate; quote-based'),
@@ -205,7 +210,7 @@ orgp=[('Datadog','500 hosts × (Infra Pro $15 + APM $31) × 12',276000,'Datadog 
 ('Data platform','Snowflake / Databricks consumption (est.)',600000,'Estimate; usage-based'),
 ('Cloud (AWS) for Muster Hub','Hosting, storage, logs (est.)',60000,'Estimate')]
 for i,(n,b,v,src) in enumerate(orgp,o0+1):
-  Lc.cell(i,1,n);Lc.cell(i,2,b);c=Lc.cell(i,3,v);c.font=BLUE;c.number_format='$#,##0';Lc.cell(i,5,f'=C{i}*{FX}*{ORGON}').number_format=CUR;Lc.cell(i,6,src).font=SUB
+  Lc.cell(i,1,n);Lc.cell(i,2,b);c=Lc.cell(i,3,v);c.font=BLUE;c.number_format='$#,##0';Lc.cell(i,5,f'=C{i}*{FX}*{ORGON}*'+('1' if n.startswith('Cloud') else f'{SIZE}/1040')).number_format=CUR;Lc.cell(i,6,src).font=SUB
 og0,og1=o0+1,o0+len(orgp);Lc.cell(og1+1,1,'Org-wide total (AUD)').font=B;Lc.cell(og1+1,5,f'=SUM(E{og0}:E{og1})').number_format=CUR;Lc.cell(og1+1,5).font=B
 ORGT=f'$E${og1+1}'
 # E) AI model usage
@@ -255,7 +260,7 @@ rowsV=[('Build Muster (one-off)',None,None),
 ('Permanent staff, per year',75,f"='Team cost (75 roles)'!G{tt}",'people'),
 ('First year incl. recruitment',None,f"='Team cost (75 roles)'!G{tt+2}",None),
 ('Contractors, per year',None,f"='Team cost (75 roles)'!I{tt}",None),
-('Enterprise scale (~1,040-person technology function)',None,None),
+('Enterprise scale (IT function size set on Inputs)',None,None),
 ('Humans only, per year',f"='Enterprise scale'!C{et}",f"='Enterprise scale'!E{et}",'people'),
 ('Humans + agents, per year (incl. platform)',f"='Enterprise scale'!G{et}",f"='Enterprise scale'!I{et}+'Enterprise scale'!I{et+1}",'people'),
 ('Agent copies running',f"='Enterprise scale'!H{et}",None,'copies'),
