@@ -423,29 +423,6 @@ function docOne(sl,it){const s=it.sample;const [cat,nav,head]=docCat(it.system);
 // ---------- deck
 let s=P.addSlide({masterName:'DIVIDER'});s.addText('Muster agent output mockups',{placeholder:'title'});
 s.addText(`${items.length} outputs across ${new Set(items.map(i=>i.agent)).size} SFIA agents, each shown as a mockup of the screen in the system that generates it. Generic placeholder content; tool names refer to the system, not its real interface.`,{placeholder:'body'});
-// ---------- summary: one overview + one page per role family
-{const FAMS=[...new Set(items.map(i=>i.role_family))];const byA={};items.forEach(i=>(byA[i.agent]??=[]).push(i));
- const PAL=['0E7C86','3B6EA8','6D5BA8','B5483A','C77D1A','2F6B45','5B6C75','0E4D57'];
- P.addSection({title:'Summary'});
- const ov=P.addSlide({masterName:'MOCK',sectionTitle:'Summary'});ov.addText('Summary: 75 agents and their artefacts',{placeholder:'title'});
- ov.addText(`${items.length} artefacts across ${Object.keys(byA).length} agents in ${FAMS.length} role families · each tile: role family, artefact count and agents`,{placeholder:'meta'});
- const cols=6,gw=9/cols,gh=(4.0)/Math.ceil(FAMS.length/cols);
- FAMS.forEach((f,i)=>{const x=0.5+(i%cols)*gw,y=1.2+Math.floor(i/cols)*gh;const ags=[...new Set(items.filter(t=>t.role_family===f).map(t=>t.agent))];const n=items.filter(t=>t.role_family===f).length;
-  const col=PAL[i%PAL.length];R(ov,x+0.04,y+0.04,gw-0.08,gh-0.08,col,col,{round:0.06});
-  T(ov,f,x+0.12,y+0.1,gw-0.24,0.36,{fontSize:8.5,bold:true,color:'FFFFFF'});
-  T(ov,[{text:String(n),options:{fontSize:20,bold:true,color:'FFFFFF',breakLine:true}},{text:`artefacts · ${ags.length} agent${ags.length>1?'s':''}`,options:{fontSize:7,color:'E6F0F1'}}],x+0.12,y+0.42,gw-0.24,gh-0.55,{valign:'bottom'});});
- ov.addNotes('muster-summary: overview');
- FAMS.forEach((f,fi)=>{const ags=[...new Set(items.filter(t=>t.role_family===f).map(t=>t.agent))];
-  const sl=P.addSlide({masterName:'MOCK',sectionTitle:'Summary'});sl.addText(f,{placeholder:'title'});
-  sl.addText(`${ags.length} agent${ags.length>1?'s':''} · ${items.filter(t=>t.role_family===f).length} artefacts`,{placeholder:'meta'});
-  const n=ags.length,c=n<=2?n:n<=4?2:n<=6?3:4,rws=Math.ceil(n/c),cw=9/c,ch=4.0/rws;const col=PAL[fi%PAL.length];
-  ags.forEach((a,i)=>{const x=0.5+(i%c)*cw,y=1.2+Math.floor(i/c)*ch;const L=byA[a];
-   R(sl,x+0.05,y+0.05,cw-0.1,ch-0.1,'F4F7F8','DCE4E7',{round:0.05});R(sl,x+0.05,y+0.05,cw-0.1,0.34,col,col,{round:0.05});
-   T(sl,`${a}  (${L.length})`,x+0.14,y+0.09,cw-0.28,0.27,{fontSize:8.5,bold:true,color:'FFFFFF',valign:'middle'});
-   const fs=Math.max(6,Math.min(9,(ch-0.55)/L.length*52));
-   T(sl,L.map((t,k)=>({text:`${t.output}  —  ${primary(t.system)}`,options:{bullet:true,breakLine:k<L.length-1}})),x+0.14,y+0.45,cw-0.28,ch-0.55,{fontSize:fs,color:'1F2A30',paraSpaceAfter:1});});
-  sl.addNotes('muster-summary: '+f);});
-}
 let fam=null;const STATS=[];
 for(const it of items){
  if(it.role_family!==fam){fam=it.role_family;P.addSection({title:fam});const d=P.addSlide({masterName:'DIVIDER',sectionTitle:fam});d.addText(fam,{placeholder:'title'});
